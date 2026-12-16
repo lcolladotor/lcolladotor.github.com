@@ -5,9 +5,9 @@
     <link>https://lcolladotor.github.io/tag/google/</link>
       <atom:link href="https://lcolladotor.github.io/tag/google/index.xml" rel="self" type="application/rss+xml" />
     <description>Google</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Tue, 02 Apr 2019 00:00:00 +0000</lastBuildDate>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 02 Apr 2019 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://lcolladotor.github.io/media/icon_hu2b32c4ab415f12f472f73c7b0301b0d1_19400_512x512_fill_lanczos_center_3.png</url>
+      <url>https://lcolladotor.github.io/media/logo_hu_658310d2c2bab7bd.png</url>
       <title>Google</title>
       <link>https://lcolladotor.github.io/tag/google/</link>
     </image>
@@ -17,15 +17,20 @@
       <link>https://lcolladotor.github.io/2019/04/02/how-to-write-academic-documents-with-googledocs/</link>
       <pubDate>Tue, 02 Apr 2019 00:00:00 +0000</pubDate>
       <guid>https://lcolladotor.github.io/2019/04/02/how-to-write-academic-documents-with-googledocs/</guid>
-      <description>&lt;p&gt;These past months I’ve been mostly working on one &lt;em&gt;huge&lt;/em&gt; project which might be close to an end, hopefully! This project involves a massive manuscript with many supplementary figures and tables. Today we sent it out to other members in our team, and to celebrate, I’m now writing more 😅: though this is a blog post. I’m allowing myself to do so before I dive into the pile of tasks I haven’t completed&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. So I’m going to share with you the tools I’ve been using since 2018 or so for writing academic documents shared via &lt;a href=&#34;https://docs.google.com/document/u/0/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Google Docs&lt;/a&gt;. You can use these tools for manuscripts&lt;sup id=&#34;fnref:2&#34;&gt;&lt;a href=&#34;#fn:2&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;2&lt;/a&gt;&lt;/sup&gt;, capstone projects&lt;sup id=&#34;fnref:3&#34;&gt;&lt;a href=&#34;#fn:3&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;3&lt;/a&gt;&lt;/sup&gt;, and well, basically any document where you want to do any of the following:&lt;/p&gt;
+      <description>&lt;p&gt;These past months I’ve been mostly working on one &lt;em&gt;huge&lt;/em&gt; project which might be close to an end, hopefully! This project involves a massive manuscript with many supplementary figures and tables. Today we sent it out to other members in our team, and to celebrate, I’m now writing more 😅: though this is a blog post. I’m allowing myself to do so before I dive into the pile of tasks I haven’t completed&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. So I’m going to share with you the tools I’ve been using since 2018 or so for writing academic documents shared via 
+. You can use these tools for manuscripts&lt;sup id=&#34;fnref:2&#34;&gt;&lt;a href=&#34;#fn:2&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;2&lt;/a&gt;&lt;/sup&gt;, capstone projects&lt;sup id=&#34;fnref:3&#34;&gt;&lt;a href=&#34;#fn:3&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;3&lt;/a&gt;&lt;/sup&gt;, and well, basically any document where you want to do any of the following:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Automatic figure/table numbering&lt;/li&gt;
 &lt;li&gt;Insert math equations&lt;/li&gt;
 &lt;li&gt;Cite the literature&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Yes, you can do both with &lt;code&gt;LaTeX&lt;/code&gt; and you can collaborate with others using &lt;a href=&#34;https://www.overleaf.com&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Overleaf&lt;/a&gt;, but it’s really hard to convince others to use &lt;code&gt;LaTeX&lt;/code&gt; in my experience.&lt;/p&gt;
+&lt;p&gt;Yes, you can do both with &lt;code&gt;LaTeX&lt;/code&gt; and you can collaborate with others using 
+, but it’s really hard to convince others to use &lt;code&gt;LaTeX&lt;/code&gt; in my experience.&lt;/p&gt;
 &lt;h3 id=&#34;citations&#34;&gt;Citations&lt;/h3&gt;
-&lt;p&gt;There are many tools out there for you to organize the literature items you are reading or keeping tabs on. Some of them are &lt;a href=&#34;https://www.zotero.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Zotero&lt;/a&gt; and &lt;a href=&#34;https://www.mendeley.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Mendeley&lt;/a&gt;, which you might have heard about. The one that I highly recommend for writing documents with Google Docs is &lt;a href=&#34;https://f1000.com/work/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;F1000Workspace&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;There are many tools out there for you to organize the literature items you are reading or keeping tabs on. Some of them are 
+ and 
+, which you might have heard about. The one that I highly recommend for writing documents with Google Docs is 
+.&lt;/p&gt;
 &lt;h4 id=&#34;get-an-account&#34;&gt;Get an account&lt;/h4&gt;
 &lt;p&gt;First, you need to make an account. Worried about paying? Don’t worry, the accounts are &lt;strong&gt;free&lt;/strong&gt;&lt;sup id=&#34;fnref:4&#34;&gt;&lt;a href=&#34;#fn:4&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;4&lt;/a&gt;&lt;/sup&gt;!&lt;/p&gt;
 &lt;img src=&#34;http://lcolladotor.github.io/post/2019-04-02-how-to-write-academic-documents-with-googledocs_files/Screen%20Shot%202019-04-02%20at%205.37.26%20PM.png&#34; width=&#34;600&#34; /&gt;
@@ -36,9 +41,11 @@
 &lt;img src=&#34;http://lcolladotor.github.io/post/2019-04-02-how-to-write-academic-documents-with-googledocs_files/Screen%20Shot%202019-04-02%20at%205.36.54%20PM.png&#34; width=&#34;600&#34; /&gt;
 &lt;p&gt;Once you open your project page, at the top left you’ll see a big blue button called &lt;code&gt;Import References&lt;/code&gt;. Click on it.&lt;/p&gt;
 &lt;img src=&#34;http://lcolladotor.github.io/post/2019-04-02-how-to-write-academic-documents-with-googledocs_files/Screen%20Shot%202019-04-02%20at%205.43.57%20PM.png&#34; width=&#34;400&#34; /&gt;
-&lt;p&gt;As you can see, F1000Workspace allows you to import references from many different sources. I typically import using identifiers, either a &lt;code&gt;DOI&lt;/code&gt; or a &lt;code&gt;PMID&lt;/code&gt; one. They also have a browser add-on that you can use to import references into your library when using websites such as &lt;a href=&#34;https://www.ncbi.nlm.nih.gov/pubmed&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;PubMed&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;As you can see, F1000Workspace allows you to import references from many different sources. I typically import using identifiers, either a &lt;code&gt;DOI&lt;/code&gt; or a &lt;code&gt;PMID&lt;/code&gt; one. They also have a browser add-on that you can use to import references into your library when using websites such as 
+.&lt;/p&gt;
 &lt;h4 id=&#34;insert-references-into-a-google-doc&#34;&gt;Insert references into a Google Doc&lt;/h4&gt;
-&lt;p&gt;On your Google Chrome browser, install the F1000Workspace Google Docs add-on available &lt;a href=&#34;https://chrome.google.com/webstore/detail/f1000/daojhpgpccggokldfgfdmeckecckheej?utm_source=permalink&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;. Next, open up your Google Doc and you’ll see that &lt;code&gt;F1000&lt;/code&gt; appears in your toolbar. If you click on it, the F1000 interface will open on the right sidebar.&lt;/p&gt;
+&lt;p&gt;On your Google Chrome browser, install the F1000Workspace Google Docs add-on available 
+. Next, open up your Google Doc and you’ll see that &lt;code&gt;F1000&lt;/code&gt; appears in your toolbar. If you click on it, the F1000 interface will open on the right sidebar.&lt;/p&gt;
 &lt;img src=&#34;http://lcolladotor.github.io/post/2019-04-02-how-to-write-academic-documents-with-googledocs_files/Screen%20Shot%202019-04-02%20at%205.54.46%20PM.png&#34; width=&#34;300&#34; /&gt;
 &lt;p&gt;That interface lets you link your Google Doc to a particular F1000Workspace project, which I recommend doing. You can then go to &lt;code&gt;Insert citations&lt;/code&gt; and start searching your project citations. I typically search by name or by the identifier, which is particularly useful if I just added the reference to the project via the identifier on a separate browser tab.&lt;/p&gt;
 &lt;img src=&#34;http://lcolladotor.github.io/post/2019-04-02-how-to-write-academic-documents-with-googledocs_files/Screen%20Shot%202019-04-02%20at%205.54.10%20PM.png&#34; width=&#34;300&#34; /&gt;
@@ -50,19 +57,39 @@
 &lt;h4 id=&#34;notes&#34;&gt;Notes&lt;/h4&gt;
 &lt;p&gt;Well, not really. You’ll likely keep adding many citations as you keep working on your document. One thing that I’ve noticed is that the F1000Workspace add-on has a bit of trouble under “suggesting” mode or when the citation was inserted as a suggestion. So I recommend that you accept the suggestion first, then use “editing” mode for updating your bibliography file. It’s always good to keep an eye on what the add-on is doing so you can notice anything weird and undo it with ctrl + z (cmd + z in macOS).&lt;/p&gt;
 &lt;p&gt;And hey, did you know that F1000Workspace also works with Microsoft Word?&lt;/p&gt;
-&lt;p&gt;For more details, check the &lt;a href=&#34;https://f1000.com/work/#/faq/google-docs-add-on&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;FAQs&lt;/a&gt;.&lt;/p&gt;
-&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
-  &lt;iframe src=&#34;https://player.vimeo.com/video/153753002&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;vimeo video&#34; webkitallowfullscreen mozallowfullscreen allowfullscreen&gt;&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
-  &lt;iframe src=&#34;https://player.vimeo.com/video/141798183&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;vimeo video&#34; webkitallowfullscreen mozallowfullscreen allowfullscreen&gt;&lt;/iframe&gt;
-&lt;/div&gt;
+&lt;p&gt;For more details, check the 
+.&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;		&amp;lt;div
+				style=&amp;quot;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&amp;quot;&amp;gt;
+			&amp;lt;iframe
+				src=&amp;quot;https://player.vimeo.com/video/153753002?dnt=0&amp;quot;
+					style=&amp;quot;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&amp;quot; allow=&amp;quot;fullscreen&amp;quot;&amp;gt;
+			&amp;lt;/iframe&amp;gt;
+		&amp;lt;/div&amp;gt;
+
+
+
+		&amp;lt;div
+				style=&amp;quot;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&amp;quot;&amp;gt;
+			&amp;lt;iframe
+				src=&amp;quot;https://player.vimeo.com/video/141798183?dnt=0&amp;quot;
+					style=&amp;quot;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&amp;quot; allow=&amp;quot;fullscreen&amp;quot;&amp;gt;
+			&amp;lt;/iframe&amp;gt;
+		&amp;lt;/div&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;
 &lt;h3 id=&#34;automatic-figure-numbering&#34;&gt;Automatic figure numbering&lt;/h3&gt;
-&lt;p&gt;Now that we have figured out citations in Google Docs, lets learn how to cross reference figures, tables, equations, and whatever else you want. This is something that &lt;code&gt;LaTeX&lt;/code&gt; users are familiar with but that you can’t do out of the box in Google Docs or Microsoft Word (as far as I know). Luckily others have made add-ons that solve this problem. The one I use, and so do other 11,197 people as of today, is &lt;code&gt;Cross Reference&lt;/code&gt; available from the &lt;a href=&#34;https://chrome.google.com/webstore/detail/cross-reference/hknkaiempgninehdhkgekoeoilkapgob?utm_source=permalink&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Google Chrome Store&lt;/a&gt; for free.&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;This add-on allows the user to label equations, figures and tables and refer to them within the text. It now also allows users to create labels for any element. These elements are numbered automatically and references are updated to match. If their order changes, references update to match. If one is removed, references to it are highlighted in red in the text. The text and style of references and labels can be customised.&lt;/p&gt;
+&lt;p&gt;Now that we have figured out citations in Google Docs, lets learn how to cross reference figures, tables, equations, and whatever else you want. This is something that &lt;code&gt;LaTeX&lt;/code&gt; users are familiar with but that you can’t do out of the box in Google Docs or Microsoft Word (as far as I know). Luckily others have made add-ons that solve this problem. The one I use, and so do other 11,197 people as of today, is &lt;code&gt;Cross Reference&lt;/code&gt; available from the 
+ for free.&lt;/p&gt;
+
+
+
+  
+  &lt;blockquote class=&#34;border-l-4 border-neutral-300 dark:border-neutral-600 pl-4 italic text-neutral-600 dark:text-neutral-400 my-6&#34;&gt;
+    &lt;p&gt;This add-on allows the user to label equations, figures and tables and refer to them within the text. It now also allows users to create labels for any element. These elements are numbered automatically and references are updated to match. If their order changes, references update to match. If one is removed, references to it are highlighted in red in the text. The text and style of references and labels can be customised.&lt;/p&gt;
 &lt;p&gt;Insert labels and references as hyperlinks. Instead of a URL, add a code recognised by Cross Reference, then an underscore, then your choice of name.&lt;/p&gt;
-&lt;/blockquote&gt;
+
+  &lt;/blockquote&gt;
+
 &lt;h4 id=&#34;configuration&#34;&gt;Configuration&lt;/h4&gt;
 &lt;p&gt;Once you install &lt;code&gt;Cross Reference&lt;/code&gt;, you’ll see it listed under the &lt;code&gt;Add-ons&lt;/code&gt; menu in your Google Doc.&lt;/p&gt;
 &lt;img src=&#34;http://lcolladotor.github.io/post/2019-04-02-how-to-write-academic-documents-with-googledocs_files/Screen%20Shot%202019-04-02%20at%206.12.03%20PM.png&#34; width=&#34;400&#34; /&gt;
@@ -77,34 +104,34 @@
 &lt;p&gt;Then the same thing for the reference. In this case, the code for the reference is &lt;code&gt;#fig&lt;/code&gt;. The codes have to be at least 3 characters long for the references and 5 characters long for the labels.&lt;/p&gt;
 &lt;p&gt;In my documents I typically add configurations for supplementary figures and tables using:&lt;/p&gt;
 &lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;type&lt;/th&gt;
-&lt;th&gt;code: label&lt;/th&gt;
-&lt;th&gt;code: reference&lt;/th&gt;
-&lt;th&gt;text&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;Supplementary Figure&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;#sfigu&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;#sfi&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;Figure S&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;Supplementary Table&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;#stabl&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;#sta&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;Table S&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;Supplementary File&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;#supfi&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;#sup&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;Supplementary File&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;type&lt;/th&gt;
+					&lt;th&gt;code: label&lt;/th&gt;
+					&lt;th&gt;code: reference&lt;/th&gt;
+					&lt;th&gt;text&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;Supplementary Figure&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;#sfigu&lt;/code&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;#sfi&lt;/code&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;Figure S&lt;/code&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;Supplementary Table&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;#stabl&lt;/code&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;#sta&lt;/code&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;Table S&lt;/code&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;Supplementary File&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;#supfi&lt;/code&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;#sup&lt;/code&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;Supplementary File&lt;/code&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;h4 id=&#34;usage&#34;&gt;Usage&lt;/h4&gt;
 &lt;p&gt;Now that you have configured &lt;code&gt;Cross Reference&lt;/code&gt; you can start using it. Lets say that I want to write the text &lt;code&gt;We did many things (Figure S1)&lt;/code&gt; where &lt;code&gt;Figure S1&lt;/code&gt; links to my overview figure whose description starts &lt;code&gt;Figure S1. Overview of my project&lt;/code&gt;. Since we are talking about the overview figure, lets use &lt;code&gt;_overview&lt;/code&gt; as the unique identifier for this figure. As this is a supplementary figure, the label code is &lt;code&gt;#sfigu&lt;/code&gt; and the reference code is &lt;code&gt;#sfi&lt;/code&gt;. Meaning that we must write the label code once in the figure description using &lt;code&gt;#sfigu_overview&lt;/code&gt; and we can reference to it as many times as we want using &lt;code&gt;#sfi_overview&lt;/code&gt;.&lt;/p&gt;
@@ -116,10 +143,18 @@
 &lt;p&gt;The number used for the item your reference depends on what order the reference codes are listed in the Google Doc. To check that the numbering order is correct (Table S1 appears in the text before Table S2, etc), I recommend opening your google document in two separate tabs. In one tab, you start reading your document from the top. If you encounter items out of order, then on tab two you can switch them around. That way you don’t have to scroll around and waste time, which is a more cumbersome problem as the document gets longer.&lt;/p&gt;
 &lt;p&gt;Overall, this process that takes a bit of time and can break due to a typo. So I highly recommend that you update your cross references as soon as you make a new one, so you can easily trace any typos and fix them easily. If you don’t, then it can become very hard to track down what went wrong.&lt;/p&gt;
 &lt;h3 id=&#34;equations&#34;&gt;Equations&lt;/h3&gt;
-&lt;p&gt;Finally, lets say that you want to insert equations. You can insert some equations with Google Docs, but you might want more fine control. If you use &lt;code&gt;LaTeX&lt;/code&gt; I recommend the &lt;code&gt;Auto-LaTeX Equations&lt;/code&gt; add-on available from the &lt;a href=&#34;https://chrome.google.com/webstore/detail/auto-latex-equations/iaainhiejkciadlhlodaajgbffkebdog?utm_source=permalink&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Google Chrome Store&lt;/a&gt; for free.&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;This add-on lets you automatically convert every LaTeX equation in your document into beautiful images! Simply enclose your math equations within $$ &amp;hellip; $$ and click the button in the sidebar, and all of your equations will be rendered in LaTeX!&lt;/p&gt;
-&lt;/blockquote&gt;
+&lt;p&gt;Finally, lets say that you want to insert equations. You can insert some equations with Google Docs, but you might want more fine control. If you use &lt;code&gt;LaTeX&lt;/code&gt; I recommend the &lt;code&gt;Auto-LaTeX Equations&lt;/code&gt; add-on available from the 
+ for free.&lt;/p&gt;
+
+
+
+  
+  &lt;blockquote class=&#34;border-l-4 border-neutral-300 dark:border-neutral-600 pl-4 italic text-neutral-600 dark:text-neutral-400 my-6&#34;&gt;
+    &lt;p&gt;This add-on lets you automatically convert every LaTeX equation in your document into beautiful images! Simply enclose your math equations within &lt;/p&gt;
+$$ ... $$&lt;p&gt; and click the button in the sidebar, and all of your equations will be rendered in LaTeX!&lt;/p&gt;
+
+  &lt;/blockquote&gt;
+
 &lt;p&gt;It’s as simple as it sounds. What this add-on does is that it takes your &lt;code&gt;LaTeX&lt;/code&gt; equation code, renders an image with the equation, and then inserts it back into your Google Doc. It also enables you to restore the &lt;code&gt;LaTeX&lt;/code&gt; equation code so you can edit it if you find a typo.&lt;/p&gt;
 &lt;h3 id=&#34;wrapping-up&#34;&gt;Wrapping up&lt;/h3&gt;
 &lt;p&gt;I hope that you’ll find this blog post / tutorial useful when writing your own academic documents. These tools have saved me so much time when writing academic documents in collaboration with others. I don’t want to imagine having to re-number all the references manually whenever we added each of the 48 supplementary figures, 17 supplementary tables, and 11 equations to the project we are about to complete 😱.&lt;/p&gt;
@@ -127,10 +162,14 @@
 &lt;p&gt;The authors of F1000Workspace, Cross Reference and Auto-LaTeX equations add-ons have made my life much easier. THANK YOU!!!&lt;/p&gt;
 &lt;p&gt;This blog post was made possible thanks to:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://bioconductor.org/packages/3.17/BiocStyle&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;BiocStyle&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Oles_2023&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bioconductor.org/packages/BiocStyle&#39;&gt;Oleś, 2023&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=blogdown&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;blogdown&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Xie_2017&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bookdown.org/yihui/blogdown/&#39;&gt;Xie, Hill, and Thomas, 2017&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=knitcitations&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;knitcitations&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Boettiger_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=knitcitations&#39;&gt;Boettiger, 2021&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=sessioninfo&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;sessioninfo&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Wickham_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=sessioninfo&#39;&gt;Wickham, Chang, Flight, Müller et al., 2021&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Oles_2023&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bioconductor.org/packages/BiocStyle&#39;&gt;Oleś, 2023&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Xie_2017&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bookdown.org/yihui/blogdown/&#39;&gt;Xie, Hill, and Thomas, 2017&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Boettiger_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=knitcitations&#39;&gt;Boettiger, 2021&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Wickham_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=sessioninfo&#39;&gt;Wickham, Chang, Flight, Müller et al., 2021&lt;/a&gt;)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
 &lt;p&gt;
@@ -230,13 +269,17 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;hr&gt;
 &lt;ol&gt;
 &lt;li id=&#34;fn:1&#34;&gt;
-&lt;p&gt;Including answering some questions on the &lt;a href=&#34;https://support.bioconductor.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bioconductor support forum&lt;/a&gt;, finishing another manuscript, etc.&amp;#160;&lt;a href=&#34;#fnref:1&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Including answering some questions on the 
+, finishing another manuscript, etc.&amp;#160;&lt;a href=&#34;#fnref:1&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li id=&#34;fn:2&#34;&gt;
-&lt;p&gt;Like this &lt;a href=&#34;https://www.biorxiv.org/content/early/2018/09/26/426213&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;one&lt;/a&gt; or this other &lt;a href=&#34;https://www.biorxiv.org/content/early/2018/09/29/428391&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;one&lt;/a&gt;.&amp;#160;&lt;a href=&#34;#fnref:2&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Like this 
+ or this other 
+.&amp;#160;&lt;a href=&#34;#fnref:2&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li id=&#34;fn:3&#34;&gt;
-&lt;p&gt;Like my former student &lt;a href=&#34;https://amy-peterson.github.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Amy Peterson&lt;/a&gt; did in 2018.&amp;#160;&lt;a href=&#34;#fnref:3&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Like my former student 
+ did in 2018.&amp;#160;&lt;a href=&#34;#fnref:3&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li id=&#34;fn:4&#34;&gt;
 &lt;p&gt;For up to 3 projects.&amp;#160;&lt;a href=&#34;#fnref:4&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
@@ -251,7 +294,10 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
       <link>https://lcolladotor.github.io/2014/02/05/how-to-upload-files-to-dropbox-and-google-docs-from-r/</link>
       <pubDate>Wed, 05 Feb 2014 00:00:00 +0000</pubDate>
       <guid>https://lcolladotor.github.io/2014/02/05/how-to-upload-files-to-dropbox-and-google-docs-from-r/</guid>
-      <description>&lt;p&gt;Have you ever wondered whether you can upload files from &lt;code&gt;R&lt;/code&gt; to &lt;a href=&#34;https://www.dropbox.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Dropbox&lt;/a&gt; and/or &lt;a href=&#34;docs.google.com&#34;&gt;Google Docs&lt;/a&gt;? I recently asked myself this question while making my most recent &lt;a href=&#34;http://www.rstudio.com/shiny/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Shiny&lt;/a&gt; app (more later).&lt;/p&gt;
+      <description>&lt;p&gt;Have you ever wondered whether you can upload files from &lt;code&gt;R&lt;/code&gt; to 
+ and/or 
+? I recently asked myself this question while making my most recent 
+ app (more later).&lt;/p&gt;
 &lt;p&gt;The answer is yes, you can upload files from &lt;code&gt;R&lt;/code&gt; to these cloud services!&lt;/p&gt;
 &lt;h2 id=&#34;dropbox&#34;&gt;Dropbox&lt;/h2&gt;
 &lt;p&gt;As far as I know, the best &lt;code&gt;R&lt;/code&gt; package for uploading files to Dropbox is &lt;code&gt;rDrop&lt;/code&gt; (&lt;span class=&#34;showtooltip&#34; title=&#34;Ram K and Temple Lang D (2012). rDrop: Dropbox R interface.. R package version 0.3-0.&#34;&gt;&lt;a href=&#34;http://github.com/karthikram/rDrop&#34;&gt;Ram &amp;amp; Temple Lang, 2012&lt;/a&gt;&lt;/span&gt;). The whole setup is very well explained in it&amp;rsquo;s GitHub repository (&lt;span class=&#34;showtooltip&#34; title=&#34;karthik (2014). &#39;karthik/rDrop.&#39; .&#34;&gt;&lt;a href=&#34;https://github.com/karthik/rDrop&#34;&gt;Karthik&lt;/a&gt;&lt;/span&gt;). Basically you have to:&lt;/p&gt;
@@ -293,7 +339,8 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;##  [9] &amp;#34;icon&amp;#34;         &amp;#34;root&amp;#34;         &amp;#34;mime_type&amp;#34;    &amp;#34;size&amp;#34;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-r&#34; data-lang=&#34;r&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;n&#34;&gt;done&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;$&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;path&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-fallback&#34; data-lang=&#34;fallback&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;## [1] &amp;#34;/public/x.rda&amp;#34;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;You can now actually download the &amp;ldquo;x.rda&amp;rdquo; file from &lt;a href=&#34;https://dl.dropboxusercontent.com/u/261002456/x.rda&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;. That&amp;rsquo;s in case that you also wanted to share the file, and is obviously optional.&lt;/p&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;You can now actually download the &amp;ldquo;x.rda&amp;rdquo; file from 
+. That&amp;rsquo;s in case that you also wanted to share the file, and is obviously optional.&lt;/p&gt;
 &lt;p&gt;Note that you can get the link from withing &lt;code&gt;R&lt;/code&gt; and don&amp;rsquo;t even need to use the Dropbox site.&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-r&#34; data-lang=&#34;r&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nf&#34;&gt;dropbox_share&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;dropbox_credentials&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;file&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;&amp;#34;public/x.rda&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-fallback&#34; data-lang=&#34;fallback&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;## $url
@@ -322,7 +369,8 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-fallback&#34; data-lang=&#34;fallback&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;##  [1] &amp;#34;revision&amp;#34;     &amp;#34;rev&amp;#34;          &amp;#34;thumb_exists&amp;#34; &amp;#34;bytes&amp;#34;       
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;##  [5] &amp;#34;modified&amp;#34;     &amp;#34;client_mtime&amp;#34; &amp;#34;path&amp;#34;         &amp;#34;is_dir&amp;#34;      
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;##  [9] &amp;#34;icon&amp;#34;         &amp;#34;root&amp;#34;         &amp;#34;mime_type&amp;#34;    &amp;#34;size&amp;#34;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;You can view the result &lt;a href=&#34;https://dl.dropboxusercontent.com/u/261002456/dropboxFig.pdf&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;You can view the result 
+.&lt;/p&gt;
 &lt;h2 id=&#34;google-docs&#34;&gt;Google Docs&lt;/h2&gt;
 &lt;p&gt;From what I found, it seems to me that &lt;code&gt;RGoogleDocs&lt;/code&gt; (&lt;span class=&#34;showtooltip&#34; title=&#34;Lang DT (2014). RGoogleDocs: Primitive interface to Google Documents from R. R package version 0.7-0.&#34;&gt;&lt;a href=&#34;&#34;&gt;Temple Lang&lt;/a&gt;&lt;/span&gt;) is the package you&amp;rsquo;ll want to use for interacting with Google Docs from R. The manual (&lt;span class=&#34;showtooltip&#34; title=&#34;(2014). &#39;An simple R interface to Google Documents.&#39; .&#34;&gt;&lt;a href=&#34;http://www.omegahat.org/RGoogleDocs/run.html&#34;&gt;Temple Lang&lt;/a&gt;&lt;/span&gt;) explains all what you pretty much need to know. You should know though that you can only upload certain types of files.&lt;/p&gt;
 &lt;p&gt;For example, you can upload a text file as shown below.&lt;/p&gt;
@@ -349,16 +397,21 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-r&#34; data-lang=&#34;r&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;## Upload the file&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;n&#34;&gt;done&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;&amp;lt;-&lt;/span&gt; &lt;span class=&#34;nf&#34;&gt;uploadDoc&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;content&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;text&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;con&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;con&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;name&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;&amp;#34;testFile.txt&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;type&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;&amp;#34;txt&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;You can view the file &lt;a href=&#34;https://docs.google.com/document/d/1QCInrPitTJrmXiyA6TlNuQIEhi344MQl1C3zqqoqAVY/edit?usp=sharing&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;You can view the file 
+.&lt;/p&gt;
 &lt;h2 id=&#34;conclusions&#34;&gt;Conclusions&lt;/h2&gt;
 &lt;p&gt;&lt;code&gt;rDrop&lt;/code&gt; (&lt;span class=&#34;showtooltip&#34; title=&#34;Ram K and Temple Lang D (2012). rDrop: Dropbox R interface.. R package version 0.3-0.&#34;&gt;&lt;a href=&#34;http://github.com/karthikram/rDrop&#34;&gt;Ram &amp;amp; Temple Lang, 2012&lt;/a&gt;&lt;/span&gt;) is very cool and easy to use. Compared to Google Docs, you have much greater flexibility on the type of files you can upload. I guess that will change in the future if there is a Google Drive from &lt;code&gt;R&lt;/code&gt; package.&lt;/p&gt;
 &lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
 &lt;p&gt;Citations made with &lt;code&gt;knitcitations&lt;/code&gt; (&lt;span class=&#34;showtooltip&#34; title=&#34;Boettiger C (2014). knitcitations: Citations for knitr markdown files. R package version 0.5-0.&#34;&gt;&lt;a href=&#34;http://CRAN.R-project.org/package=knitcitations&#34;&gt;Boettiger, 2014&lt;/a&gt;&lt;/span&gt;).&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;karthik,  karthik/rDrop.  &lt;em&gt;GitHub&lt;/em&gt;  &lt;a href=&#34;https://github.com/karthik/rDrop&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://github.com/karthik/rDrop&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;An simple R interface to Google Documents.  &lt;a href=&#34;http://www.omegahat.org/RGoogleDocs/run.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;http://www.omegahat.org/RGoogleDocs/run.html&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Carl Boettiger,   (2014) knitcitations: Citations for knitr markdown files.  &lt;a href=&#34;http://CRAN.R-project.org/package=knitcitations&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;http://CRAN.R-project.org/package=knitcitations&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Karthik Ram, Duncan  Temple Lang,   (2012) rDrop: Dropbox R interface..  &lt;a href=&#34;http://github.com/karthikram/rDrop&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;http://github.com/karthikram/rDrop&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;karthik,  karthik/rDrop.  &lt;em&gt;GitHub&lt;/em&gt;  
+&lt;/li&gt;
+&lt;li&gt;An simple R interface to Google Documents.  
+&lt;/li&gt;
+&lt;li&gt;Carl Boettiger,   (2014) knitcitations: Citations for knitr markdown files.  
+&lt;/li&gt;
+&lt;li&gt;Karthik Ram, Duncan  Temple Lang,   (2012) rDrop: Dropbox R interface..  
+&lt;/li&gt;
 &lt;li&gt;Duncan Lang,  RGoogleDocs: Primitive interface to Google Documents from R.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&#34;reproducibility&#34;&gt;Reproducibility&lt;/h3&gt;
@@ -381,7 +434,8 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;## loaded via a namespace (and not attached):&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;## [1] evaluate_0.5.1 formatR_0.10   httr_0.2       tools_3.0.2   &lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;## [5] XML_3.95-0.2   xtable_1.7-1&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Check other topics on &lt;a href=&#34;https://twitter.com/search?q=%23rstats&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;#rstats&lt;/a&gt;.&lt;/p&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Check other topics on 
+.&lt;/p&gt;
 </description>
     </item>
     

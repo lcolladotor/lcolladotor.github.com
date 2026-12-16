@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>De novo assembly | L. Collado-Torres</title>
+    <title>De Novo Assembly | L. Collado-Torres</title>
     <link>https://lcolladotor.github.io/tag/de-novo-assembly/</link>
       <atom:link href="https://lcolladotor.github.io/tag/de-novo-assembly/index.xml" rel="self" type="application/rss+xml" />
-    <description>De novo assembly</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Thu, 26 Jan 2012 00:00:00 +0000</lastBuildDate>
+    <description>De Novo Assembly</description>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 26 Jan 2012 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://lcolladotor.github.io/media/icon_hu2b32c4ab415f12f472f73c7b0301b0d1_19400_512x512_fill_lanczos_center_3.png</url>
-      <title>De novo assembly</title>
+      <url>https://lcolladotor.github.io/media/logo_hu_658310d2c2bab7bd.png</url>
+      <title>De Novo Assembly</title>
       <link>https://lcolladotor.github.io/tag/de-novo-assembly/</link>
     </image>
     
@@ -39,9 +39,15 @@
 &lt;p&gt;Another important difference between GAGE and say Assemblaton, is that the for GAGE an in-house team ran the assemblers instead of asking the authors of each program to fine tune their results. If you had asked me a year ago, I would surely had supported the idea of asking the authors to run their programs. After all, even if you read all the documentation it&amp;#8217;s the authors who know the best tricks on how to use their assemblers (or should be very good users). Yet, I can see the point that in reality it&amp;#8217;s not the authors who run their code for each application. It&amp;#8217;s a person or team of bioinformaticians (or a biologist struggling to death with UNIX) that has read the manual &amp;amp; papers (hopefully) from a few tools and decided which is his favorite one. During this process they probably ran a few of the assemblers with a small parameter scan and compared the results. The GAGE pipeline is very similar and hence feels much real. They obviously did this process in a more rigorous way and made sure the conditions allowed comparing the assemblers.&lt;/p&gt;
 &lt;p&gt;One of the steps common to all of their &lt;em&gt;recipes&lt;/em&gt; was to run &lt;a href=&#34;http://www.ncbi.nlm.nih.gov/pubmed/21114842&#34;&gt;Quake: quality-aware detection and correction of sequencing errors.&lt;/a&gt; I didn&amp;#8217;t know about this specific tool before, but I did know about the idea. Basically, you plot the distribution of the k-mers multiplicity from your data and do something to those that are possible errors (those k-mers that are unique or have very low multiplicity compared to the expected value); most commonly you try to correct them and if you can&amp;#8217;t, you discard them. That&amp;#8217;s a very broad explanation and I&amp;#8217;m sure that interested readers will download the original paper. &lt;/p&gt;
 &lt;p&gt;Anyhow, the point is that they cleaned the data sets prior to using any assembler. I couldn&amp;#8217;t agree more to the sentence:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;High-quality data can produce dramatic differences in the results&lt;/p&gt;
-&lt;/blockquote&gt;
+
+
+
+  
+  &lt;blockquote class=&#34;border-l-4 border-neutral-300 dark:border-neutral-600 pl-4 italic text-neutral-600 dark:text-neutral-400 my-6&#34;&gt;
+    &lt;p&gt;High-quality data can produce dramatic differences in the results&lt;/p&gt;
+
+  &lt;/blockquote&gt;
+
 &lt;p&gt;Running some kind of preprocessing cleaning tool should help, but you can&amp;#8217;t do miracles with crappy data. &lt;/p&gt;
 &lt;p&gt;This post is getting huge, so I&amp;#8217;ll jump to some points I&amp;#8217;d like to highlight though it&amp;#8217;ll still be very long.&lt;/p&gt;
 &lt;p&gt;First, I&amp;#8217;m amazed by the simple concept that is &amp;#8220;N50 corrected&amp;#8221;. It does look complicated to calculate, but the idea of splitting contigs when an error (at least a 5 bp indel) is found (they have Sanger-sequence reference genomes for 3 of them) before calculating the N50 size is just great. It&amp;#8217;s simple and very effective. By using this statistic and comparing it to the original N50 size you can clearly detect &lt;em&gt;aggressive&lt;/em&gt; assemblers that don&amp;#8217;t mind adding errors vs highly conservative ones. Then, comparing &amp;#8220;N50 corrected&amp;#8221; vs the number of errors (as in figure 6) is VERY informative. I just love that figure!&lt;/p&gt;
@@ -49,13 +55,19 @@
 &lt;p&gt;Second, no matter which assembler you use, your result is going to contain lots of errors. There is no way around it, it&amp;#8217;s a fact! Hm&amp;#8230; unless you want tiny contigs (very conservative assemblers) which aren&amp;#8217;t really useful. I think that it&amp;#8217;ll be important to stress this out to consumers of the technology instead of fueling their wild dreams of high-quality finished (not draft) de novo assemblies. &lt;/p&gt;
 &lt;p&gt;Third, de &lt;em&gt;novo&lt;/em&gt; genome assembly (specially for large genomes) is still a complicated endeavor. You shouldn&amp;#8217;t take it lightly!&lt;/p&gt;
 &lt;p&gt;As you might have noticed, I found this paper (and the talk) to be very stimulating and interesting. And as I forgot to do so during the talk, &lt;strong&gt;thank you Salzberg et al. for taking a huge step in the right direction&lt;/strong&gt;. It&amp;#8217;ll surely help those working on the field and that at some point asked themselves:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;ul&gt;
+
+
+
+  
+  &lt;blockquote class=&#34;border-l-4 border-neutral-300 dark:border-neutral-600 pl-4 italic text-neutral-600 dark:text-neutral-400 my-6&#34;&gt;
+    &lt;ul&gt;
 &lt;li&gt;What will an assembly based on short reads look like?&lt;/li&gt;
 &lt;li&gt;Which assembly software will produce the best results?&lt;/li&gt;
 &lt;li&gt;What parameters should be used when running the software?&lt;/li&gt;
 &lt;/ul&gt;
-&lt;/blockquote&gt;
+
+  &lt;/blockquote&gt;
+
 &lt;p&gt;A couple more notes:&lt;/p&gt;
 &lt;ul&gt;&lt;li&gt;It&amp;#8217;s sad, but &lt;a href=&#34;http://www.ebi.ac.uk/~zerbino/velvet/&#34;&gt;Velvet&lt;/a&gt; didn&amp;#8217;t perform as well as I hoped. I had been convinced for a while that it is one of the best assemblers out there. Plus I&amp;#8217;m surprised that it couldn&amp;#8217;t run on a 256&amp;#160;GB machine for the bumble bee data set.&lt;/li&gt;
 &lt;li&gt;Take a look at the E-size statistic on the methods section of the paper. It&amp;#8217;s interesting that it correlates well with N50 size. At times, I haven&amp;#8217;t been too eager to select a best assembly on N50 size as it might not be one of the longest assemblies and I felt like I was wasting data. But it is a very reasonable summary statistic for such a hard problem.&lt;/li&gt;

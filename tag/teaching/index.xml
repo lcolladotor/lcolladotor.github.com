@@ -5,9 +5,9 @@
     <link>https://lcolladotor.github.io/tag/teaching/</link>
       <atom:link href="https://lcolladotor.github.io/tag/teaching/index.xml" rel="self" type="application/rss+xml" />
     <description>Teaching</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Fri, 07 Mar 2025 00:00:00 +0000</lastBuildDate>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 07 Mar 2025 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://lcolladotor.github.io/media/icon_hu2b32c4ab415f12f472f73c7b0301b0d1_19400_512x512_fill_lanczos_center_3.png</url>
+      <url>https://lcolladotor.github.io/media/logo_hu_658310d2c2bab7bd.png</url>
       <title>Teaching</title>
       <link>https://lcolladotor.github.io/tag/teaching/</link>
     </image>
@@ -17,13 +17,25 @@
       <link>https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/</link>
       <pubDate>Fri, 07 Mar 2025 00:00:00 +0000</pubDate>
       <guid>https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/</guid>
-      <description>&lt;div class=&#34;alert alert-note&#34;&gt;
-  &lt;div&gt;
-    Notes from a second semester introductory class to the world of omics research techniques at LCG-UNAM. That is, my undergrad alma mater. Thank you for the invitation!
+      <description>&lt;div class=&#34;callout flex px-4 py-3 mb-6 rounded-md border-l-4 bg-blue-100 dark:bg-blue-900 border-blue-500&#34; 
+     data-callout=&#34;note&#34; 
+     data-callout-metadata=&#34;&#34;&gt;
+  &lt;span class=&#34;callout-icon pr-3 pt-1 text-blue-600 dark:text-blue-300&#34;&gt;
+    &lt;svg height=&#34;24&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34; viewBox=&#34;0 0 24 24&#34;&gt;&lt;path fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; stroke-width=&#34;1.5&#34; d=&#34;m16.862 4.487l1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L6.832 19.82a4.5 4.5 0 0 1-1.897 1.13l-2.685.8l.8-2.685a4.5 4.5 0 0 1 1.13-1.897zm0 0L19.5 7.125&#34;/&gt;&lt;/svg&gt;
+  &lt;/span&gt;
+  &lt;div class=&#34;callout-content dark:text-neutral-300&#34;&gt;
+    &lt;div class=&#34;callout-title font-semibold mb-1&#34;&gt;Note&lt;/div&gt;
+    &lt;div class=&#34;callout-body&#34;&gt;Notes from a second semester introductory class to the world of omics research techniques at LCG-UNAM. That is, my undergrad alma mater. Thank you for the invitation!&lt;/div&gt;
   &lt;/div&gt;
 &lt;/div&gt;
-&lt;p&gt;&lt;a href=&#34;https://bsky.app/profile/vaalarias.bsky.social&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Valentina Arias Ojeda&lt;/a&gt; is as teaching assistant for the class &amp;ldquo;Omics Research Techniques&amp;rdquo;, taught by &lt;a href=&#34;https://www.ibt.unam.mx/perfil/1596/dra-constance-genevieve-jeanne-henriette-auvynet&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Dr. Constance Auvynet&lt;/a&gt; at &lt;a href=&#34;https://www.lcg.unam.mx/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LCG-UNAM&lt;/a&gt;. They invited me to teach a class on single cell RNA-seq and spatially-resolved transcriptomics. Valentina introduced me and then I mentioned a bit of &lt;a href=&#34;https://lcolladotor.github.io/#teaching&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;my teaching history&lt;/a&gt;, starting from my first teaching experience where I made &lt;a href=&#34;https://lcolladotor.github.io/courses/Courses/B/index_en.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;a website available in both English and Spanish&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;I decided to teach today&amp;rsquo;s class as a collective &lt;a href=&#34;https://lcolladotor.github.io/bioc_team_ds/data-science-guidance-sessions.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&amp;ldquo;Data Science guidance session&amp;rdquo;&lt;/a&gt;. However, unlike a regular DSgs, we first needed to come up with a list of questions or concepts that they wanted to learn more about. Here I used a technique I learned as a teaching assistant for the 140.620 series on &lt;em&gt;Statistical Methods in Public Health&lt;/em&gt; at JHU. That is, write on the board the questions, then try to group them up into different categories. Our full list of questions was:&lt;/p&gt;
+&lt;p&gt;
+ is as teaching assistant for the class &amp;ldquo;Omics Research Techniques&amp;rdquo;, taught by 
+ at 
+. They invited me to teach a class on single cell RNA-seq and spatially-resolved transcriptomics. Valentina introduced me and then I mentioned a bit of 
+, starting from my first teaching experience where I made 
+.&lt;/p&gt;
+&lt;p&gt;I decided to teach today&amp;rsquo;s class as a collective 
+. However, unlike a regular DSgs, we first needed to come up with a list of questions or concepts that they wanted to learn more about. Here I used a technique I learned as a teaching assistant for the 140.620 series on &lt;em&gt;Statistical Methods in Public Health&lt;/em&gt; at JHU. That is, write on the board the questions, then try to group them up into different categories. Our full list of questions was:&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;RNA-seq
 &lt;ul&gt;
@@ -86,12 +98,12 @@
 
 
 &lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;&#34; srcset=&#34;
-               /2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0190_hu71111ddc9714c6f77551feb7a7f87dc4_453617_5dd53fe7bf5d6993889bbee26f9eb21a.webp 400w,
-               /2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0190_hu71111ddc9714c6f77551feb7a7f87dc4_453617_d5e974d7b9fbe5203a435264519ef2a2.webp 760w,
-               /2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0190_hu71111ddc9714c6f77551feb7a7f87dc4_453617_1200x1200_fit_q75_h2_lanczos.webp 1200w&#34;
-               src=&#34;https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0190_hu71111ddc9714c6f77551feb7a7f87dc4_453617_5dd53fe7bf5d6993889bbee26f9eb21a.webp&#34;
+  &lt;div class=&#34;flex justify-center	&#34;&gt;
+    &lt;div class=&#34;w-full&#34; &gt;
+          &lt;img alt=&#34;&#34; 
+               srcset=&#34;https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0190_hu_bacf7104c01f18bf.webp 320w, https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0190_hu_37b7d19c5436e6fb.webp 480w, https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0190_hu_f0ed5680995dfee6.webp 760w&#34;
+               sizes=&#34;(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 80vw, 760px&#34;
+               src=&#34;https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0190_hu_bacf7104c01f18bf.webp&#34;
                width=&#34;760&#34;
                height=&#34;570&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -99,28 +111,51 @@
 &lt;/p&gt;
 &lt;h2 id=&#34;rna-seq&#34;&gt;RNA-seq&lt;/h2&gt;
 &lt;script defer class=&#34;speakerdeck-embed&#34; data-slide=&#34;2&#34; data-id=&#34;2c3377401c934bb9abd859b644bb9455&#34; data-ratio=&#34;1.7772511848341233&#34; src=&#34;//speakerdeck.com/assets/embed.js&#34;&gt;&lt;/script&gt;
-&lt;p&gt;I used this slide with an image from &lt;a href=&#34;https://x.com/mikejg84&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Gandal&lt;/a&gt; et al DOI &lt;a href=&#34;https://doi.org/10.1016/j.biopsych.2020.06.005&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;10.1016/j.biopsych.2020.06.005&lt;/a&gt; that shows many types of RNA molecules. Many are mostly interested in mRNA: &lt;a href=&#34;https://en.wikipedia.org/wiki/Messenger_RNA&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;messenger RNA&lt;/a&gt;. Though other RNA molecules can be of interest, such as &lt;a href=&#34;https://en.wikipedia.org/wiki/MicroRNA&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;microRNAs&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;I used this slide with an image from 
+ et al DOI 
+ that shows many types of RNA molecules. Many are mostly interested in mRNA: 
+. Though other RNA molecules can be of interest, such as 
+.&lt;/p&gt;
 &lt;p&gt;For microarrays, I explained how they are probe-based assays where a company designs the probes, prints them on a glass screen, and how the data is generated through high resolution images (photos) of the glass screen. To do this, you have to know the gene annotation (where genes are located in the genome) in order to design the probes. Microarrays are cheaper than RNA-seq and have been used a lot for DNA genotyping, where we are interested in a set of 2.5 million or so locations in the genome that commonly vary between individuals.&lt;/p&gt;
-&lt;p&gt;RNA-seq really came to be popular or well, possible, with the advent of next generation sequencing. The idea is that you can sequence the RNA molecules in a sample and then align the sequences to the genome to know where they came from. This is more expensive than microarrays but it has the advantage that you don&amp;rsquo;t need to know the gene annotation beforehand. This is because you can align the sequences to the genome and then count how many sequences align to each gene. You can also study isoforms (transcripts), instead of genes. A quick Google search led me &lt;a href=&#34;https://biology.stackexchange.com/questions/37002/please-explain-what-a-gene-isoform-is-in-lay-terms&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt; as I wanted to show them an illustration of a gene with multiple transcripts, some of them with very small differences between them. We also looked at &lt;a href=&#34;https://www.gencodegenes.org/human/releases.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Gencode&amp;rsquo;s release history&lt;/a&gt; to highlight that the gene annotation is not static and frequently updated.&lt;/p&gt;
-&lt;p&gt;For a quick intro to next generation sequencing or high-throughput sequencing (these were synonyms in 2006 to 2011 or so), I went back to a course I taught for UNAM PhD students shortly after finishing my undergrad. From &lt;a href=&#34;https://lcolladotor.github.io/courses/PDCB-HTS.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://lcolladotor.github.io/courses/PDCB-HTS.html&lt;/a&gt;, we looked at the &lt;a href=&#34;https://lcolladotor.github.io/courses/Courses/PDCB-HTS/lectures/02_HTStech01/02_Understanding_the_Tech_01.pptx&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;slide deck for &amp;ldquo;2. Understanding the technology&amp;rdquo;&lt;/a&gt;. Particularly slides 39 to 42 where I briefly explained Illumina short read sequencing.&lt;/p&gt;
-&lt;p&gt;In relation to ribosomal RNAs, I explained the two most common RNA-seq protocols: polyA+ and ribo-depletion (RiboZeroGold). I used a &lt;a href=&#34;https://doi.org/10.1101/2024.02.09.579665&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;preprint we wrote in 2024 where Figure 1B&lt;/a&gt; shows the two RNA-seq library types but also the different RNA extraction protocols (often something people ignore).&lt;/p&gt;
+&lt;p&gt;RNA-seq really came to be popular or well, possible, with the advent of next generation sequencing. The idea is that you can sequence the RNA molecules in a sample and then align the sequences to the genome to know where they came from. This is more expensive than microarrays but it has the advantage that you don&amp;rsquo;t need to know the gene annotation beforehand. This is because you can align the sequences to the genome and then count how many sequences align to each gene. You can also study isoforms (transcripts), instead of genes. A quick Google search led me 
+ as I wanted to show them an illustration of a gene with multiple transcripts, some of them with very small differences between them. We also looked at 
+ to highlight that the gene annotation is not static and frequently updated.&lt;/p&gt;
+&lt;p&gt;For a quick intro to next generation sequencing or high-throughput sequencing (these were synonyms in 2006 to 2011 or so), I went back to a course I taught for UNAM PhD students shortly after finishing my undergrad. From 
+, we looked at the 
+. Particularly slides 39 to 42 where I briefly explained Illumina short read sequencing.&lt;/p&gt;
+&lt;p&gt;In relation to ribosomal RNAs, I explained the two most common RNA-seq protocols: polyA+ and ribo-depletion (RiboZeroGold). I used a 
+ shows the two RNA-seq library types but also the different RNA extraction protocols (often something people ignore).&lt;/p&gt;
 &lt;p&gt;&lt;a href=&#34;https://doi.org/10.1101/2024.02.09.579665&#34;&gt;&lt;img src=&#34;https://www.biorxiv.org/content/biorxiv/early/2024/04/07/2024.02.09.579665/F1.large.jpg?width=800&amp;height=600&amp;carousel=1&#34; width=&#34;600px&#34;&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Figure 1D highlights how different the data using principal components (PC1 separates library type, PC2 separates RNA extractions), and Figure 1E shows within a given RNA extraction, how genes are differentially quantified by the two library types.&lt;/p&gt;
-&lt;p&gt;For noise in RNA-seq, we looked at my &lt;a href=&#34;https://doi.org/10.1093/biostatistics/kxt053&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;derfinder&lt;/code&gt;&lt;/a&gt; PhD paper. Figure 1 actually is a reminder of how transcripts can have very small differences between them. Figure 2 has coverage curves for RNA-seq data. We used &lt;code&gt;derfinder&lt;/code&gt; when we studied human brain expression changes across age groups including prenatal samples DOI &lt;a href=&#34;https://doi.org/10.1038/nn.3898&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;10.1038/nn.3898&lt;/a&gt;. Through that work we concluded that the human brain transcriptome was incomplete. I mentioned also how polyA and RiboZeroGold data will have different coverage profiles (RiboZeroGold will show coverage for introns as some pre-mRNAs are going to be sequenced). I also described the &lt;code&gt;totalAssignedGene&lt;/code&gt; metric that &lt;a href=&#34;https://research.libd.org/SPEAQeasy/outputs.html#coldata-of-rse-objects&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;SPEAQeasy&lt;/code&gt;&lt;/a&gt; generates: the fraction of reads assigned to genes from the total number of reads that were aligned to the genome. We&amp;rsquo;ve used &lt;code&gt;totalAssignedGene&lt;/code&gt; to identify poor quality samples in some studies.&lt;/p&gt;
-&lt;p&gt;I also briefly mentioned that an advantage of RNA-seq is the possibility of assembling transcripts using tools like &lt;a href=&#34;https://ccb.jhu.edu/software/stringtie/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;StringTie&lt;/code&gt;&lt;/a&gt; developed by some of my collaborators. They ran &lt;code&gt;StringTie&lt;/code&gt; on the ~10,000 GTEx RNA-seq samples to build &lt;a href=&#34;https://ccb.jhu.edu/chess/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CHESS&lt;/a&gt;. Eventually from ~26 million transcripts they filtered the list and found ~160,000 transcripts DOI &lt;a href=&#34;https://doi.org/10.1186/s13059-023-03088-4&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;10.1186/s13059-023-03088-4&lt;/a&gt;. There are many challenges on how you decide what is a &lt;em&gt;real&lt;/em&gt; transcript versus noise. Do you trust more a transcript with 100 reads but only in one sample or a transcript with 5 reads per sample that is present in 10% of your samples?&lt;/p&gt;
+&lt;p&gt;For noise in RNA-seq, we looked at my 
+ PhD paper. Figure 1 actually is a reminder of how transcripts can have very small differences between them. Figure 2 has coverage curves for RNA-seq data. We used &lt;code&gt;derfinder&lt;/code&gt; when we studied human brain expression changes across age groups including prenatal samples DOI 
+. Through that work we concluded that the human brain transcriptome was incomplete. I mentioned also how polyA and RiboZeroGold data will have different coverage profiles (RiboZeroGold will show coverage for introns as some pre-mRNAs are going to be sequenced). I also described the &lt;code&gt;totalAssignedGene&lt;/code&gt; metric that 
+ generates: the fraction of reads assigned to genes from the total number of reads that were aligned to the genome. We&amp;rsquo;ve used &lt;code&gt;totalAssignedGene&lt;/code&gt; to identify poor quality samples in some studies.&lt;/p&gt;
+&lt;p&gt;I also briefly mentioned that an advantage of RNA-seq is the possibility of assembling transcripts using tools like 
+ developed by some of my collaborators. They ran &lt;code&gt;StringTie&lt;/code&gt; on the ~10,000 GTEx RNA-seq samples to build 
+. Eventually from ~26 million transcripts they filtered the list and found ~160,000 transcripts DOI 
+. There are many challenges on how you decide what is a &lt;em&gt;real&lt;/em&gt; transcript versus noise. Do you trust more a transcript with 100 reads but only in one sample or a transcript with 5 reads per sample that is present in 10% of your samples?&lt;/p&gt;
 &lt;p&gt;As for secondary structures in RNA, I explained how RNA-seq protocols involve a step where RNA is cut into fragments of about 300 to 500 base pairs. That&amp;rsquo;s one way to deal with RNA secondary structures. Though I don&amp;rsquo;t remember if there are other steps that help avoid issues with RNA tangling. And it might be something that we forget about: some RNAs that are more likely to fold might not be as well represented in RNA-seq data.&lt;/p&gt;
 &lt;h2 id=&#34;scrna-seq&#34;&gt;scRNA-seq&lt;/h2&gt;
 &lt;p&gt;For scRNA-seq, I used parts of this explanatory video from 10x Genomics. I paused it a few times to highlight the GEMs, the fluidics for getting cells into droplets, and how each droplet has a cell barcode (a unique DNA sequence), and there&amp;rsquo;s about 750,000 of them on a given experiment.&lt;/p&gt;
 &lt;iframe width=&#34;560&#34; height=&#34;315&#34; src=&#34;https://www.youtube.com/embed/4NAS1qTJmYA?si=pf-iNv02m9T0BLn0&#34; title=&#34;YouTube video player&#34; frameborder=&#34;0&#34; allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; allowfullscreen&gt;&lt;/iframe&gt;
 &lt;p&gt;In the end you generate DNA that you can sequence with Illumina sequencers. Actually, many other protocols are all about generating DNA for the molecules of interest, then sequencing those DNA molecules with Illumina. For example, ChIP-seq, ATAC-seq, etc.&lt;/p&gt;
 &lt;h2 id=&#34;spatially-resolved-transcriptomics&#34;&gt;Spatially resolved transcriptomics&lt;/h2&gt;
-&lt;p&gt;To explain spatially-resolved transcriptomics, I showed the students &lt;a href=&#34;https://lcolladotor.github.io/2024/05/23/humanpilot-first-spatially-resolved-transcriptomics-study-using-visium/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;my blog post&lt;/a&gt; (with English and Spanish videos) explaining the first 10x Genomics Visium paper which we wrote DOI &lt;a href=&#34;https://doi.org/10.1038/s41593-020-00787-0&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;10.1038/s41593-020-00787-0&lt;/a&gt;. I highlighted how Visium uses &amp;ldquo;spatial barcodes&amp;rdquo;, akin to the scRNA-seq barcodes we saw previously. These DNA sequences label the nearly 5,000 spots present on a Visium slide. Here&amp;rsquo;s a short 10x Genomics intro to Visium video.&lt;/p&gt;
+&lt;p&gt;To explain spatially-resolved transcriptomics, I showed the students 
+ (with English and Spanish videos) explaining the first 10x Genomics Visium paper which we wrote DOI 
+. I highlighted how Visium uses &amp;ldquo;spatial barcodes&amp;rdquo;, akin to the scRNA-seq barcodes we saw previously. These DNA sequences label the nearly 5,000 spots present on a Visium slide. Here&amp;rsquo;s a short 10x Genomics intro to Visium video.&lt;/p&gt;
 &lt;iframe width=&#34;560&#34; height=&#34;315&#34; src=&#34;https://www.youtube.com/embed/VwNk4d-0RJc?si=poZAaCY3VmjHQIZA&#34; title=&#34;YouTube video player&#34; frameborder=&#34;0&#34; allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; allowfullscreen&gt;&lt;/iframe&gt;
-&lt;p&gt;For the tissue we were studying (human brain DLPFC), we found that each Visium spot contained on average 3 cells. With spatial omics you find how cells are grouped spatially, which can be informative unlike what we obtain with scRNA-seq (individual cell expression profiles with no spatial information) or bulk RNA-seq (like blending together a bunch of cells and getting the overall mean expression profile). Spot deconvolution, which we benchmarked a bit at DOI &lt;a href=&#34;https://doi.org/10.1126/science.adh1938&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;10.1126/science.adh1938&lt;/a&gt;, and bulk RNA-seq deconvolution which we&amp;rsquo;ve also benchmarked at DOI &lt;a href=&#34;https://doi.org/10.1101/2024.02.09.579665&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;10.1101/2024.02.09.579665&lt;/a&gt;, are some computational methods that allow integrating multiple flavors of RNA-seq together. Dai et al also wrote a really nice benchmark paper for second generation bulk RNA-seq deconvolution methods using scRNA-seq data as the reference: DOI &lt;a href=&#34;https://doi.org/10.1126/sciadv.adh2588&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;10.1126/sciadv.adh2588&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;For the tissue we were studying (human brain DLPFC), we found that each Visium spot contained on average 3 cells. With spatial omics you find how cells are grouped spatially, which can be informative unlike what we obtain with scRNA-seq (individual cell expression profiles with no spatial information) or bulk RNA-seq (like blending together a bunch of cells and getting the overall mean expression profile). Spot deconvolution, which we benchmarked a bit at DOI 
+, and bulk RNA-seq deconvolution which we&amp;rsquo;ve also benchmarked at DOI 
+, are some computational methods that allow integrating multiple flavors of RNA-seq together. Dai et al also wrote a really nice benchmark paper for second generation bulk RNA-seq deconvolution methods using scRNA-seq data as the reference: DOI 
+.&lt;/p&gt;
 &lt;p&gt;I also highlighted how with bulk RNA-seq some LIBD datasets have 80 million paired-end reads of 100 base-pairs each (as about $1,000 USD per sample). Ultimately, the read length (in base pairs) multiplied by the number of reads determines how much money you are doing to spend sequencing. 10x Genomics recommends 50,000 reads per cell for scRNA-seq or per spot for Visium. A Visium capture area has 5,000 spots, aka, that&amp;rsquo;s 250 million reads per Visium capture area. You do spend about 2,000 to 2,500 USD per Visium capture area just for Illumina sequencing without including other 10x Genomics reagents. Also, the options you have per cell or per spot are limited as you went from 80 million reads to 50 thousand (a 1,600x reduction!). So scRNA-seq and Visium are much more sparse than bulk RNA-seq. Some scRNA-seq protocols are also 3&amp;rsquo; biased, meaning that you only sequence the 3&amp;rsquo; end of the RNA molecules. Some have developed ways of quantifying transcripts despited these biases, but it&amp;rsquo;s still an active area of research. Overall though, the data generation costs for each assay sometimes determines what assays one can use. However, if others have shared relevant data, then you can re-use that data and don&amp;rsquo;t have to generate all yourself.&lt;/p&gt;
-&lt;p&gt;In terms of the best methods for RNA-seq sequencing and associated assays, I mentioned that one way to check this is by looking at the valuation of these companies and their stock prices. These companies frequently acquire smaller companies, sue each other, etc. Some of them have been impacted by recent trade wars, for example &lt;a href=&#34;https://www.reuters.com/business/healthcare-pharmaceuticals/china-bans-imports-illuminas-gene-sequencers-2025-03-04/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;em&gt;China bans imports of Illumina&amp;rsquo;s gene sequencers right after Trump tariff action&lt;/em&gt;&lt;/a&gt;. This was partially done because two genomics Chinese companies were accused by the US on grounds of national security. Overall, Illumina and 10x Genomics are among the biggest players in the field. There are other large companies, and many small ones (20 or so employees), some of which aim to be acquired by the big ones.&lt;/p&gt;
+&lt;p&gt;In terms of the best methods for RNA-seq sequencing and associated assays, I mentioned that one way to check this is by looking at the valuation of these companies and their stock prices. These companies frequently acquire smaller companies, sue each other, etc. Some of them have been impacted by recent trade wars, for example 
+. This was partially done because two genomics Chinese companies were accused by the US on grounds of national security. Overall, Illumina and 10x Genomics are among the biggest players in the field. There are other large companies, and many small ones (20 or so employees), some of which aim to be acquired by the big ones.&lt;/p&gt;
 &lt;h2 id=&#34;data-analysis&#34;&gt;Data Analysis&lt;/h2&gt;
-&lt;p&gt;I&amp;rsquo;ll see these same second semester students a year from now when they take the fourth semester class on introduction to RNA-seq data analysis with R and &lt;a href=&#34;https://bioconductor.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bioconductor&lt;/a&gt; that &lt;a href=&#34;https://lcolladotor.github.io/rnaseq_LCG-UNAM_2025/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;I&amp;rsquo;ve taught the last five years&lt;/a&gt;. As a quick teaser, I mentioned that Bioconductor is a great repository of open source software for the analysis of high throughput biological data: microrrays 23 or so years ago and nowdays scRNA-seq and spatial omics. It&amp;rsquo;s also mandatory to write user guides (vignette documents) on all Bioconductor software. This makes it much easier to learn how to use the software and it&amp;rsquo;s a distinctive factor that separates Bioconductor from other software repositories.&lt;/p&gt;
+&lt;p&gt;I&amp;rsquo;ll see these same second semester students a year from now when they take the fourth semester class on introduction to RNA-seq data analysis with R and 
+ that 
+. As a quick teaser, I mentioned that Bioconductor is a great repository of open source software for the analysis of high throughput biological data: microrrays 23 or so years ago and nowdays scRNA-seq and spatial omics. It&amp;rsquo;s also mandatory to write user guides (vignette documents) on all Bioconductor software. This makes it much easier to learn how to use the software and it&amp;rsquo;s a distinctive factor that separates Bioconductor from other software repositories.&lt;/p&gt;
 &lt;p&gt;From my team&amp;rsquo;s recent TL DR (too long, did not read) presentation I showed a few slides.&lt;/p&gt;
 &lt;blockquote class=&#34;bluesky-embed&#34; data-bluesky-uri=&#34;at://did:plc:h7p2smbyfobkpcs7dbgvhmeh/app.bsky.feed.post/3lhz4wurwpc2n&#34; data-bluesky-cid=&#34;bafyreiarms7jqajwka2ebetelb5pz2f5waen6rxqsdndezhoqezxvrciwq&#34;&gt;&lt;p lang=&#34;en&#34;&gt;Check our recent video &amp;quot;[2025-01-29] R/Bioconductor-powered Team Data Science: TLDR version 2025&amp;quot;
 youtu.be/alL-g2roXxM
@@ -132,9 +167,14 @@ youtu.be/alL-g2roXxM
 &lt;script defer class=&#34;speakerdeck-embed&#34; data-slide=&#34;12&#34; data-id=&#34;21f0f91a68b14806a2f489a371f29e94&#34; data-ratio=&#34;1.7772511848341233&#34; src=&#34;//speakerdeck.com/assets/embed.js&#34;&gt;&lt;/script&gt;
 &lt;p&gt;Analyzing that data can be computationally demanding in terms of requiring GPUs and/or high-memory compute nodes.&lt;/p&gt;
 &lt;script defer class=&#34;speakerdeck-embed&#34; data-slide=&#34;18&#34; data-id=&#34;21f0f91a68b14806a2f489a371f29e94&#34; data-ratio=&#34;1.7772511848341233&#34; src=&#34;//speakerdeck.com/assets/embed.js&#34;&gt;&lt;/script&gt;
-&lt;p&gt;Ultimately, there can be a need to uniformly process publicly available RNA-seq data to democratize access to this data such that researchers without access to high performant compute environments are also able to analyze these valuable datasets. I worked on this through the &lt;code&gt;recount2&lt;/code&gt; and &lt;code&gt;recount3&lt;/code&gt; DOI &lt;a href=&#34;https://doi.org/10.1186/s13059-021-02533-6&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;10.1186/s13059-021-02533-6&lt;/a&gt; projects. I&amp;rsquo;ll teach them more about this next year.&lt;/p&gt;
+&lt;p&gt;Ultimately, there can be a need to uniformly process publicly available RNA-seq data to democratize access to this data such that researchers without access to high performant compute environments are also able to analyze these valuable datasets. I worked on this through the &lt;code&gt;recount2&lt;/code&gt; and &lt;code&gt;recount3&lt;/code&gt; DOI 
+ projects. I&amp;rsquo;ll teach them more about this next year.&lt;/p&gt;
 &lt;h2 id=&#34;miscellaneous&#34;&gt;Miscellaneous&lt;/h2&gt;
-&lt;p&gt;I ended with highlighting the resources from the &lt;a href=&#34;https://comunidadbioinfo.github.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Community of Bioinformatics Software Developers (CDSB in Spanish)&lt;/a&gt; and the &lt;a href=&#34;https://research.libd.org/rstatsclub/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LIBD RStats Club&lt;/a&gt;. There students can find videos from full week-long workshops such as the &lt;a href=&#34;https://www.youtube.com/playlist?list=PLwa0ZAE6DJg6j0QEgtgzQwi5xsz6po22E&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;2021 scRNA-seq analysis course&lt;/a&gt; and many other videos from &lt;a href=&#34;https://docs.google.com/spreadsheets/d/1is8dZSd0FZ9Qi1Zvq1uRhm-P1McnJRd_zxdAfCRoMfA/edit?usp=sharing&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LIBD RStats Club schedule&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;I ended with highlighting the resources from the 
+ and the 
+. There students can find videos from full week-long workshops such as the 
+ and many other videos from 
+.&lt;/p&gt;
 &lt;p&gt;I also highlighted how one has to spend work hours trying to learn new methods instead of relying on doing so on your free time. Finally, I highlighted how I like to learn in public. How sharing what you know can be helpful not just to others, but yourself.&lt;/p&gt;
 &lt;p&gt;
 
@@ -153,21 +193,28 @@ youtu.be/alL-g2roXxM
 
 
 &lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;&#34; srcset=&#34;
-               /2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0191_huea4d5e1bf37601b02eaf78149c4e05e8_681547_2c7abc2441dc53d652026159ddfb81d7.webp 400w,
-               /2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0191_huea4d5e1bf37601b02eaf78149c4e05e8_681547_380ee9b7747031b755568ab8e3eb9e04.webp 760w,
-               /2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0191_huea4d5e1bf37601b02eaf78149c4e05e8_681547_1200x1200_fit_q75_h2_lanczos.webp 1200w&#34;
-               src=&#34;https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0191_huea4d5e1bf37601b02eaf78149c4e05e8_681547_2c7abc2441dc53d652026159ddfb81d7.webp&#34;
+  &lt;div class=&#34;flex justify-center	&#34;&gt;
+    &lt;div class=&#34;w-full&#34; &gt;
+          &lt;img alt=&#34;&#34; 
+               srcset=&#34;https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0191_hu_cf31e6ddc5ce02b0.webp 320w, https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0191_hu_f2e51633089829b.webp 480w, https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0191_hu_973f0244abcc949e.webp 760w&#34;
+               sizes=&#34;(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 80vw, 760px&#34;
+               src=&#34;https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0191_hu_cf31e6ddc5ce02b0.webp&#34;
                width=&#34;760&#34;
                height=&#34;570&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;/p&gt;
-&lt;p&gt;It&amp;rsquo;s always great to be back at LCG-UNAM, my undergrad alma mater. I also enjoy interacting with current students. Here I&amp;rsquo;m with Valentina and &lt;a href=&#34;https://bsky.app/profile/bernardochombo.bsky.social&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bernardo&lt;/a&gt;, both of whom are working as teaching assistants and finishing their third year. Next up is their final year which is a research year. I&amp;rsquo;m looking forward to learning about that they end up choosing to work on and to witness their careers flourish.&lt;/p&gt;
-&lt;div class=&#34;alert alert-note&#34;&gt;
-  &lt;div&gt;
-    &lt;a href=&#34;https://www.one-tab.com/page/qrgMQDQbQ9-BGSsmPIyvrA&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Here are all the links that I showed in class today&lt;/a&gt;.
+&lt;p&gt;It&amp;rsquo;s always great to be back at LCG-UNAM, my undergrad alma mater. I also enjoy interacting with current students. Here I&amp;rsquo;m with Valentina and 
+, both of whom are working as teaching assistants and finishing their third year. Next up is their final year which is a research year. I&amp;rsquo;m looking forward to learning about that they end up choosing to work on and to witness their careers flourish.&lt;/p&gt;
+&lt;div class=&#34;callout flex px-4 py-3 mb-6 rounded-md border-l-4 bg-blue-100 dark:bg-blue-900 border-blue-500&#34; 
+     data-callout=&#34;note&#34; 
+     data-callout-metadata=&#34;&#34;&gt;
+  &lt;span class=&#34;callout-icon pr-3 pt-1 text-blue-600 dark:text-blue-300&#34;&gt;
+    &lt;svg height=&#34;24&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34; viewBox=&#34;0 0 24 24&#34;&gt;&lt;path fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; stroke-width=&#34;1.5&#34; d=&#34;m16.862 4.487l1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L6.832 19.82a4.5 4.5 0 0 1-1.897 1.13l-2.685.8l.8-2.685a4.5 4.5 0 0 1 1.13-1.897zm0 0L19.5 7.125&#34;/&gt;&lt;/svg&gt;
+  &lt;/span&gt;
+  &lt;div class=&#34;callout-content dark:text-neutral-300&#34;&gt;
+    &lt;div class=&#34;callout-title font-semibold mb-1&#34;&gt;Note&lt;/div&gt;
+    &lt;div class=&#34;callout-body&#34;&gt;.&lt;/div&gt;
   &lt;/div&gt;
 &lt;/div&gt;
 </description>
@@ -178,14 +225,22 @@ youtu.be/alL-g2roXxM
       <link>https://lcolladotor.github.io/2023/04/16/czi-lat-am-meeting-2023-some-questions-i-have-before-the-meeting/</link>
       <pubDate>Sun, 16 Apr 2023 00:00:00 +0000</pubDate>
       <guid>https://lcolladotor.github.io/2023/04/16/czi-lat-am-meeting-2023-some-questions-i-have-before-the-meeting/</guid>
-      <description>&lt;p&gt;I&amp;rsquo;m excited for the opportunity to participate at the &lt;a href=&#34;https://twitter.com/search?q=%23CZILatAmMtg&amp;amp;src=typed_query&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;#CZILatAmMtg&lt;/a&gt; in 2023 organized by &lt;a href=&#34;https://twitter.com/cziscience&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CZI Science&lt;/a&gt;. I&amp;rsquo;m also thankful to those who nominated me, and in particular to &lt;a href=&#34;https://twitter.com/AleMedinaRivera&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alejandra Medina Rivera&lt;/a&gt;. I believe that one of the reasons I&amp;rsquo;m here is for my volunteer work at the &lt;a href=&#34;https://comunidadbioinfo.github.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Community of Bioinformatics Software Developers&lt;/a&gt; in Mexico (CDSB), where &lt;a href=&#34;https://comunidadbioinfo.github.io/#people&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;many&lt;/a&gt; have made very important contributions. Some also know me from my time in the &lt;a href=&#34;http://bioconductor.org/about/community-advisory-board/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bioconductor Community Advisory Board&lt;/a&gt;, from which I stepped down earlier this year once my 3 year term ended.&lt;/p&gt;
+      <description>&lt;p&gt;I&amp;rsquo;m excited for the opportunity to participate at the 
+ in 2023 organized by 
+. I&amp;rsquo;m also thankful to those who nominated me, and in particular to 
+. I believe that one of the reasons I&amp;rsquo;m here is for my volunteer work at the 
+ in Mexico (CDSB), where 
+ have made very important contributions. Some also know me from my time in the 
+, from which I stepped down earlier this year once my 3 year term ended.&lt;/p&gt;
 &lt;p&gt;Having said that, I have been sharing with some other event attendees that I do feel burned out. I had envisioned that at CDSB we would train and empower those who would eventually replace us. And we&amp;rsquo;ve had quite a bit of success in doing so (3/7 CDSB board members are not founders). However, it&amp;rsquo;s been limited to a few key new volunteers, who then they risk burning out themselves. Since I want CDSB to continue on for many more years to come, I sometimes feel like I should again involve myself on organizing CDSB events. Doing so would involve volunteering on my free time. Given my position as a principal investigator, I actually spend more extra hours on activities related to that job, so I don&amp;rsquo;t have much free time to give. There are also other non-academic interests I want to pursue.&lt;/p&gt;
 &lt;p&gt;Naturally, I want to chat with others that organize short courses through their own organizations to learn how they plan to pass on the torch and see if those ideas can apply to CDSB as well as renew my own fire. Maybe others don&amp;rsquo;t plan to pass on the torch for many years as organizing these short courses becomes part of their main job. At CDSB (and LCG-UNAM) courses, I like the path of having students in year 1, that become teaching assistants in year 2, that then teach a portion of the course in year 3, then can organize part of or a full course in year 4. But that&amp;rsquo;s a long ramp, and I think that I failed to anticipate what would happen after year 4. Like there needs to be more structure to help them continue this cycle and reach a point where they can apply for grants without the names of the founders. I also failed to notice that founders would need to be involved for a longer period of time, until we reach a larger critical mass of highly trained volunteers, which at time point can fully replace us and keep CDSB going for more years to come.&lt;/p&gt;
 &lt;p&gt;However, I also have other questions and topics I want to discuss with others. For example, I&amp;rsquo;m really curious to learn about justifications others use to convince their employers to let them spend work time on these type of initiatives.&lt;/p&gt;
 &lt;p&gt;Some arguments I&amp;rsquo;ve used are:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;We are training the future staff we want to recruit. I learned this from a former &lt;a href=&#34;https://www.sacnas.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;SACNAS&lt;/a&gt; president and it was useful to argue for time to teach (in my case in Mexico) without having to take vacations time to do so for a week or two per year.&lt;/li&gt;
-&lt;li&gt;This is one I used recently in the context of the &lt;a href=&#34;http://research.libd.org/rstatsclub/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LIBD rstats club&lt;/a&gt; I organize at work: &amp;ldquo;YouTube analytics tell me that we&amp;rsquo;ve had 4,621 views in the last 365 days for a total watch time of 280.7 hours. That&amp;rsquo;s an average of 5.4 hours per week, which is 13.5% of a 40 hour work week that we saved a full time employee on average per week this last year. For example, for a base salary of $x$ or $y$ that&amp;rsquo;s &amp;gt;10,000 or &amp;gt;20,000 USD in savings per year taking into account fringe costs. These videos remain in perpetuity, and while some might become outdated, they are definitely an asset for the institute.&amp;rdquo;&lt;/li&gt;
+&lt;li&gt;We are training the future staff we want to recruit. I learned this from a former 
+ president and it was useful to argue for time to teach (in my case in Mexico) without having to take vacations time to do so for a week or two per year.&lt;/li&gt;
+&lt;li&gt;This is one I used recently in the context of the 
+ I organize at work: &amp;ldquo;YouTube analytics tell me that we&amp;rsquo;ve had 4,621 views in the last 365 days for a total watch time of 280.7 hours. That&amp;rsquo;s an average of 5.4 hours per week, which is 13.5% of a 40 hour work week that we saved a full time employee on average per week this last year. For example, for a base salary of $x$ or $y$ that&amp;rsquo;s &amp;gt;10,000 or &amp;gt;20,000 USD in savings per year taking into account fringe costs. These videos remain in perpetuity, and while some might become outdated, they are definitely an asset for the institute.&amp;rdquo;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;I&amp;rsquo;m also curious to hear what arguments others use to convince their employers to let them apply to grants that limit indirect costs. For example, US-based institutions depend on those indirect costs to function, and will not like it if you apply for a grant that will limit your effort available for other grants if that grant provides, let&amp;rsquo;s say, less than 25% or 50% of the indirect costs other grants provide. Direct costs are like research costs and salary support for your team. Like if you are doing so well that you get funding for 100% of your effort, then of course institutions would like it for you to have the max indirect costs rate possible. Though well, a grant with a lower indirect costs rate is better than no grant if you don&amp;rsquo;t have 100% funded effort.&lt;/p&gt;
 &lt;p&gt;Maybe something funding bodies could do is request that a small portion of the grantees time is used to teach communities in need for these opportunities (here we are talking about Latin America, but it could be other ones). Another idea is that they could reward with a higher indirect cost rate those institutions that allow grantees to do this during work hours. These ideas might have no legs, but maybe they could. We&amp;rsquo;ll see.&lt;/p&gt;
@@ -199,8 +254,9 @@ youtu.be/alL-g2roXxM
       <link>https://lcolladotor.github.io/2020/03/16/research-scientist-an-academic-career-launch-pad/</link>
       <pubDate>Mon, 16 Mar 2020 00:00:00 +0000</pubDate>
       <guid>https://lcolladotor.github.io/2020/03/16/research-scientist-an-academic-career-launch-pad/</guid>
-      <description>&lt;img src=&#34;http://lcolladotor.github.io/authors/admin/avatar_hub730ffb954e879fe0ab174cacb839b41_1326712_270x270_fill_lanczos_center_2.png&#34; align=&#34;center&#34; /&gt;
-&lt;p&gt;After a long start to 2020 including the past four very busy weeks, I&amp;rsquo;m happy to announce that today March 16th 2020 I accepted a position as &lt;strong&gt;Research Scientist&lt;/strong&gt; at the &lt;a href=&#34;https://www.libd.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Lieber Institute for Brain Development&lt;/a&gt; in Baltimore, MD, USA.&lt;/p&gt;
+      <description>&lt;img src=&#34;https://lcolladotor.github.io/media/lcolladotor_avatar.jpg&#34; width=&#34;270&#34; align=&#34;center&#34; /&gt;
+&lt;p&gt;After a long start to 2020 including the past four very busy weeks, I&amp;rsquo;m happy to announce that today March 16th 2020 I accepted a position as &lt;strong&gt;Research Scientist&lt;/strong&gt; at the 
+ in Baltimore, MD, USA.&lt;/p&gt;
 &lt;iframe src=&#34;https://giphy.com/embed/jRZXsVd7xbBAIF08eH&#34; width=&#34;480&#34; height=&#34;270&#34; frameBorder=&#34;0&#34; class=&#34;giphy-embed&#34; allowFullScreen&gt;&lt;/iframe&gt;&lt;p&gt;&lt;a href=&#34;https://giphy.com/gifs/basketsfx-sign-autograph-there-jRZXsVd7xbBAIF08eH&#34;&gt;via GIPHY&lt;/a&gt;&lt;/p&gt;
 &lt;h3 id=&#34;what-will-i-do-as-a-research-scientist-at-libd&#34;&gt;What will I do as a Research Scientist at LIBD?&lt;/h3&gt;
 &lt;p&gt;At LIBD we currently have the following scientific ranks:&lt;/p&gt;
@@ -213,20 +269,34 @@ youtu.be/alL-g2roXxM
 &lt;li&gt;Investigator (+ Lead and Senior)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Research Scientists carry out research, do so scholarly, are tasked with being creative, are encouraged to seek funding, and can have supervisory and mentor roles.&lt;/p&gt;
-&lt;p&gt;In my agreement with LIBD, I will remain affiliated with the Data Science Team I led by &lt;a href=&#34;http://aejaffe.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Andrew E Jaffe&lt;/a&gt; while also having the opportunity to interact with and collaborate with fantastic biologists, data scientists, and researchers at LIBD, Johns Hopkins University, and beyond. Furthermore, I will officially help mentor LIBD scientists in data science and R tools. LIBD will support me while I build a small team around my research interests and prepare my first set of grant submissions. There will be a transition period and many things I need to learn: from requesting a budget to writing a job ad, as well as many details about grant requests. But ultimately, LIBD offered me a launch pad for an academic career.&lt;/p&gt;
+&lt;p&gt;In my agreement with LIBD, I will remain affiliated with the Data Science Team I led by 
+ while also having the opportunity to interact with and collaborate with fantastic biologists, data scientists, and researchers at LIBD, Johns Hopkins University, and beyond. Furthermore, I will officially help mentor LIBD scientists in data science and R tools. LIBD will support me while I build a small team around my research interests and prepare my first set of grant submissions. There will be a transition period and many things I need to learn: from requesting a budget to writing a job ad, as well as many details about grant requests. But ultimately, LIBD offered me a launch pad for an academic career.&lt;/p&gt;
 &lt;iframe src=&#34;https://giphy.com/embed/xiN0BXMETVsx0AxTXt&#34; width=&#34;315&#34; height=&#34;480&#34; frameBorder=&#34;0&#34; class=&#34;giphy-embed&#34; allowFullScreen&gt;&lt;/iframe&gt;&lt;p&gt;&lt;a href=&#34;https://giphy.com/gifs/usnationalarchives-night-nasa-xiN0BXMETVsx0AxTXt&#34;&gt;via GIPHY&lt;/a&gt;&lt;/p&gt;
 &lt;h3 id=&#34;details&#34;&gt;Details&lt;/h3&gt;
 &lt;p&gt;One of my first tasks will be to refine the details of my role. For example, right now on the teaching side of things I&amp;rsquo;m imagining doing the following:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;Lead a weekly &lt;a href=&#34;http://research.libd.org/rstatsclub/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LIBD rstats club&lt;/a&gt; meeting where I can go over topics common to several users.&lt;/li&gt;
+&lt;li&gt;Lead a weekly 
+ meeting where I can go over topics common to several users.&lt;/li&gt;
 &lt;li&gt;Hold one-on-one data science guidance sessions, similar to the MPH capstone sessions I did during my teaching assistant years at JHBSPH.&lt;/li&gt;
-&lt;li&gt;Occasionally lead internal workshops, which could benefit from workshops I prepare for &lt;a href=&#34;https://comunidadbioinfo.github.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CDSB&lt;/a&gt; and elsewhere.&lt;/li&gt;
-&lt;li&gt;Get &lt;a href=&#34;https://education.rstudio.com/trainers/#info&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;certified by RStudio&lt;/a&gt; and attend more R conferences &amp;amp; workshops.&lt;/li&gt;
+&lt;li&gt;Occasionally lead internal workshops, which could benefit from workshops I prepare for 
+ and elsewhere.&lt;/li&gt;
+&lt;li&gt;Get 
+ and attend more R conferences &amp;amp; workshops.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;From the scientific side, I will also learn more about the biological questions my LIBD colleagues are working on. These hypothesis-driven projects will provide me a new set of challenges and I will perform what me and my &lt;a href=&#34;https://www.lcg.unam.mx/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LCG-UNAM&lt;/a&gt; classmates were trained to do: to function as a bridge between multiple fields. I will also keep learning from my JHU colleagues and working with them as I refine my ideas. Currently, this is how I have framed my research interests:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;My research aims to better understand the roots and signatures of disease (particularly psychiatric disorders) by zooming in across dimensions of gene activity: from studying gene expression at all feature levels (genes to exons to exon-exon junctions and un-annotated regions of expression), to using different gene expression measurement technologies (bulk RNA-seq, single cell/nuclei RNA-seq to spatial transcriptomics) that provide finer biological resolution and localization of gene expression. I&amp;rsquo;m interested in both hypothesis-driven projects as well as building general resources such as &lt;a href=&#34;https://jhubiostatistics.shinyapps.io/recount/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;recount2&lt;/a&gt; that enable us to contextualize our findings across all of the public human gene expression landscape. I use the &lt;a href=&#34;https://cran.r-project.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;R programming language&lt;/a&gt; for nearly all my work and like to organize my code in R packages that I share mostly through the &lt;a href=&#34;http://bioconductor.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bioconductor project&lt;/a&gt;.&lt;/p&gt;
-&lt;/blockquote&gt;
+&lt;p&gt;From the scientific side, I will also learn more about the biological questions my LIBD colleagues are working on. These hypothesis-driven projects will provide me a new set of challenges and I will perform what me and my 
+ classmates were trained to do: to function as a bridge between multiple fields. I will also keep learning from my JHU colleagues and working with them as I refine my ideas. Currently, this is how I have framed my research interests:&lt;/p&gt;
+
+
+
+  
+  &lt;blockquote class=&#34;border-l-4 border-neutral-300 dark:border-neutral-600 pl-4 italic text-neutral-600 dark:text-neutral-400 my-6&#34;&gt;
+    &lt;p&gt;My research aims to better understand the roots and signatures of disease (particularly psychiatric disorders) by zooming in across dimensions of gene activity: from studying gene expression at all feature levels (genes to exons to exon-exon junctions and un-annotated regions of expression), to using different gene expression measurement technologies (bulk RNA-seq, single cell/nuclei RNA-seq to spatial transcriptomics) that provide finer biological resolution and localization of gene expression. I&amp;rsquo;m interested in both hypothesis-driven projects as well as building general resources such as 
+ that enable us to contextualize our findings across all of the public human gene expression landscape. I use the 
+ for nearly all my work and like to organize my code in R packages that I share mostly through the 
+.&lt;/p&gt;
+
+  &lt;/blockquote&gt;
+
 &lt;p&gt;
 
 
@@ -244,12 +314,13 @@ youtu.be/alL-g2roXxM
 
 
 &lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://lcolladotor.github.io/post/2020-03-16-research-scientist-an-academic-career-launch-pad_files/marvin-meyer-SYTO3xs06fU-unsplash.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;div class=&#34;flex justify-center	&#34;&gt;
+    &lt;div class=&#34;w-full&#34; &gt;&lt;img src=&#34;http://lcolladotor.github.io/post/2020-03-16-research-scientist-an-academic-career-launch-pad_files/marvin-meyer-SYTO3xs06fU-unsplash.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 {width=800px}&lt;/p&gt;
 &lt;p&gt;&lt;a style=&#34;background-color:black;color:white;text-decoration:none;padding:4px 6px;font-family:-apple-system, BlinkMacSystemFont, &amp;quot;San Francisco&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, Helvetica, Ubuntu, Roboto, Noto, &amp;quot;Segoe UI&amp;quot;, Arial, sans-serif;font-size:12px;font-weight:bold;line-height:1.2;display:inline-block;border-radius:3px&#34; href=&#34;https://unsplash.com/@marvelous?utm_medium=referral&amp;amp;utm_campaign=photographer-credit&amp;amp;utm_content=creditBadge&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; title=&#34;Download free do whatever you want high-resolution photos from Marvin Meyer&#34;&gt;&lt;span style=&#34;display:inline-block;padding:2px 3px&#34;&gt;&lt;svg xmlns=&#34;http://www.w3.org/2000/svg&#34; style=&#34;height:12px;width:auto;position:relative;vertical-align:middle;top:-2px;fill:white&#34; viewBox=&#34;0 0 32 32&#34;&gt;&lt;title&gt;unsplash-logo&lt;/title&gt;&lt;path d=&#34;M10 9V0h12v9H10zm12 5h10v18H0V14h10v9h12v-9z&#34;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/span&gt;&lt;span style=&#34;display:inline-block;padding:2px 3px&#34;&gt;Marvin Meyer&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;As for building my team, I know that overall one of the challenges everyone faces is recruiting talent. I&amp;rsquo;ll give this complicated process a shot by tapping into my network which includes many immigrants. I will also expand my network online and through conferences. Furthermore, I am committed to my outreach projects such as &lt;a href=&#34;https://comunidadbioinfo.github.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CDSB&lt;/a&gt; but will synergize them even more: re-use training materials, potentially recruit team members, and help me expand my network. In the meantime, if you are interested in working with me or my colleagues, please let me know!&lt;/p&gt;
+&lt;p&gt;As for building my team, I know that overall one of the challenges everyone faces is recruiting talent. I&amp;rsquo;ll give this complicated process a shot by tapping into my network which includes many immigrants. I will also expand my network online and through conferences. Furthermore, I am committed to my outreach projects such as 
+ but will synergize them even more: re-use training materials, potentially recruit team members, and help me expand my network. In the meantime, if you are interested in working with me or my colleagues, please let me know!&lt;/p&gt;
 &lt;h3 id=&#34;final-decision&#34;&gt;Final decision&lt;/h3&gt;
 &lt;p&gt;The decision I had to make was challenging, but in the end, I decided to stay at LIBD because they offered me a path to become a principal investigator in academia which it&amp;rsquo;s something I want to explore and see where it leads me. I will also formally be someone&amp;rsquo;s boss and gain managerial experience, work much closer with biologists in hypothesis-driven projects, and overall gain more experience and skills. My brother&amp;rsquo;s job tasks changed last week, to which I told him: &amp;ldquo;welcome to the real world&amp;rdquo;. Well, I guess that&amp;rsquo;s how it&amp;rsquo;ll be for me too.&lt;/p&gt;
 &lt;h3 id=&#34;acknowledgments&#34;&gt;Acknowledgments&lt;/h3&gt;
@@ -257,10 +328,14 @@ youtu.be/alL-g2roXxM
 &lt;iframe src=&#34;https://giphy.com/embed/jafcQpzkQK8HX58GKj&#34; width=&#34;480&#34; height=&#34;270&#34; frameBorder=&#34;0&#34; class=&#34;giphy-embed&#34; allowFullScreen&gt;&lt;/iframe&gt;&lt;p&gt;&lt;a href=&#34;https://giphy.com/gifs/pbs-season-5-gbbo-jafcQpzkQK8HX58GKj&#34;&gt;via GIPHY&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;This blog post was made possible thanks to:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://bioconductor.org/packages/3.17/BiocStyle&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;BiocStyle&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Oles_2023&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bioconductor.org/packages/BiocStyle&#39;&gt;Oleś, 2023&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=blogdown&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;blogdown&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Xie_2017&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bookdown.org/yihui/blogdown/&#39;&gt;Xie, Hill, and Thomas, 2017&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=knitcitations&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;knitcitations&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Boettiger_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=knitcitations&#39;&gt;Boettiger, 2021&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=sessioninfo&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;sessioninfo&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Wickham_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=sessioninfo&#39;&gt;Wickham, Chang, Flight, Müller et al., 2021&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Oles_2023&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bioconductor.org/packages/BiocStyle&#39;&gt;Oleś, 2023&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Xie_2017&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bookdown.org/yihui/blogdown/&#39;&gt;Xie, Hill, and Thomas, 2017&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Boettiger_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=knitcitations&#39;&gt;Boettiger, 2021&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Wickham_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=sessioninfo&#39;&gt;Wickham, Chang, Flight, Müller et al., 2021&lt;/a&gt;)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
 &lt;p&gt;&lt;a id=&#39;bib-Boettiger_2021&#39;&gt;&lt;/a&gt;&lt;a href=&#34;#cite-Boettiger_2021&#34;&gt;[1]&lt;/a&gt;&lt;cite&gt;
@@ -359,16 +434,23 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;p&gt;Recently the team I work with has had a few new members and I’ve been thinking lately of ways we could try to help them. The team leader was traveling this week, which gave me the opportunity to come up with a new type of session and test it out. That’s the origin of this &lt;em&gt;learning from our search history&lt;/em&gt; idea. We tested it today and I’m quite happy with the results so far, so I thought it would be useful to document what we did and share it with others.&lt;/p&gt;
 &lt;h3 id=&#34;motivation&#34;&gt;Motivation&lt;/h3&gt;
 &lt;h4 id=&#34;the-theory&#34;&gt;The theory&lt;/h4&gt;
-&lt;p&gt;As I show in the slides below, in our group we follow the &lt;a href=&#34;https://blogs.akamai.com/2013/10/you-must-try-and-then-you-must-ask.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;em&gt;you must try, and then you must ask&lt;/em&gt;&lt;/a&gt; framework although with a little different interpretation. The basic goal is to search independently for a period of time (say 15 minutes), but then ask others for help if you are still stuck beyond that point.&lt;/p&gt;
+&lt;p&gt;As I show in the slides below, in our group we follow the 
+ framework although with a little different interpretation. The basic goal is to search independently for a period of time (say 15 minutes), but then ask others for help if you are still stuck beyond that point.&lt;/p&gt;
 &lt;script async class=&#34;speakerdeck-embed&#34; data-id=&#34;a99280d748df4a88bf328e1bcaa8e95b&#34; data-ratio=&#34;1.29456384323641&#34; src=&#34;//speakerdeck.com/assets/embed.js&#34;&gt;&lt;/script&gt;
-&lt;p&gt;In other words, you have to be able to find some answers yourself since that’s part of our job using resources that range from &lt;a href=&#34;https://www.google.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Google Search&lt;/a&gt;, to the &lt;a href=&#34;https://support.bioconductor.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bioconductor Support&lt;/a&gt;, to the &lt;a href=&#34;https://community.rstudio.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;RStudio Community&lt;/a&gt;, among other websites. However, we also acknowledge that some questions have difficult answers. Maybe a Stack Overflow thread has multiple answers and not necessarily the top voted question has the answer you are looking for. So instead of spending too much energy, we also tell our members to avoid getting into a rabbit hole for hours. That’s where asking for help comes to play. And you can ask for help from any community you belong to: those involved in the project through Slack, our full team, other scientists in our university, communities we belong to like the &lt;a href=&#34;https://twitter.com/search?q=%23rstats&amp;amp;src=typed_query&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;em&gt;rstats&lt;/em&gt; community on Twitter&lt;/a&gt;, the Bioconductor users community at large, etc.&lt;/p&gt;
-&lt;p&gt;I did mention that it’s ideal to think about the person who will be helping you answer your question. Small reproducible examples, versions of the software you used, sharing your code on GitHub &lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;, the commands you used and the order you used them in can all be valuable for resolving different types of problems. &lt;a href=&#34;https://twitter.com/JennyBryan&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Jenny Bryan&lt;/a&gt; has talked much more about this subject, for example in this &lt;a href=&#34;https://resources.rstudio.com/webinars/help-me-help-you-creating-reproducible-examples-jenny-bryan&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;2018 webinar&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;In other words, you have to be able to find some answers yourself since that’s part of our job using resources that range from 
+, to the 
+, to the 
+, among other websites. However, we also acknowledge that some questions have difficult answers. Maybe a Stack Overflow thread has multiple answers and not necessarily the top voted question has the answer you are looking for. So instead of spending too much energy, we also tell our members to avoid getting into a rabbit hole for hours. That’s where asking for help comes to play. And you can ask for help from any community you belong to: those involved in the project through Slack, our full team, other scientists in our university, communities we belong to like the 
+, the Bioconductor users community at large, etc.&lt;/p&gt;
+&lt;p&gt;I did mention that it’s ideal to think about the person who will be helping you answer your question. Small reproducible examples, versions of the software you used, sharing your code on GitHub &lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;, the commands you used and the order you used them in can all be valuable for resolving different types of problems. 
+ has talked much more about this subject, for example in this 
+.&lt;/p&gt;
 &lt;h4 id=&#34;in-practice&#34;&gt;In practice&lt;/h4&gt;
 &lt;p&gt;Trying for a while then asking for help is all good in practice. However, &lt;strong&gt;asking for help is very challenging&lt;/strong&gt;. It’s scary, you open yourself because you show what you don’t know to other people, and sadly historically many questions have been met with negative feedback on the Internet. Thus, they can make you feel dumb, stupid and many other negative emotions.&lt;/p&gt;
-&lt;p&gt;I do think that asking for help can be worth it and even wrote a &lt;a href=&#34;http://lcolladotor.github.io/2018/11/12/asking-for-help-is-challenging-but-is-typically-worth-it/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;previous blog post on this subject&lt;/a&gt;. Some reasons why it’s worth it include being able to move on with your work &lt;sup id=&#34;fnref:2&#34;&gt;&lt;a href=&#34;#fn:2&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;2&lt;/a&gt;&lt;/sup&gt;, you might learn something new, and if you follow the strategies for helping others help you, you might even figure out the answer yourself.&lt;/p&gt;
+&lt;p&gt;I do think that asking for help can be worth it and even wrote a 
+. Some reasons why it’s worth it include being able to move on with your work &lt;sup id=&#34;fnref:2&#34;&gt;&lt;a href=&#34;#fn:2&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;2&lt;/a&gt;&lt;/sup&gt;, you might learn something new, and if you follow the strategies for helping others help you, you might even figure out the answer yourself.&lt;/p&gt;
 &lt;p&gt;Now, we all ask for help regardless of how long we have been writing code. Here’s an example tweet that conveys the same message. There are thousands of such tweets online.&lt;/p&gt;
-&lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p lang=&#34;en&#34; dir=&#34;ltr&#34;&gt;I conduct approximately 3948234 programming-related Google searches per day. So does every other developer I know, whether they have 5 weeks of experience or 5 years. Help normalize this practice by tweeting your daily searches with &lt;a href=&#34;https://x.com/hashtag/devgoogle?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#devgoogle&lt;/a&gt;! &lt;a href=&#34;https://t.co/XfNVUZlhC5&#34;&gt;https://t.co/XfNVUZlhC5&lt;/a&gt;&lt;/p&gt;&amp;mdash; Lyzi Diamond (@lyzidiamond) &lt;a href=&#34;https://x.com/lyzidiamond/status/1085227527587561472?ref_src=twsrc%5Etfw&#34;&gt;January 15, 2019&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src=&#34;https://platform.x.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
+&lt;blockquote class=&#34;twitter-tweet&#34; data-dnt=&#34;true&#34;&gt;&lt;a href=&#34;https://twitter.com/lyzidiamond/status/1085227527587561472&#34;&gt;View this post by @lyzidiamond on X&lt;/a&gt;&lt;/blockquote&gt;
 &lt;h4 id=&#34;we-are-diverse&#34;&gt;We are diverse&lt;/h4&gt;
 &lt;img src=&#34;http://lcolladotor.github.io/media/amy_mph.jpg&#34; width=&#34;600&#34; /&gt;
 &lt;p&gt;The team (shown as of May 2018) we work at is very diverse because we all:&lt;/p&gt;
@@ -383,7 +465,8 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;p&gt;But also because we seek help in different ways &lt;sup id=&#34;fnref:3&#34;&gt;&lt;a href=&#34;#fn:3&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;3&lt;/a&gt;&lt;/sup&gt; and we learn differently.&lt;/p&gt;
 &lt;p&gt;This means that we have a lot to learn from each other 😊🤓.&lt;/p&gt;
 &lt;h3 id=&#34;learn-from-each-other-exercise&#34;&gt;Learn from each other exercise&lt;/h3&gt;
-&lt;p&gt;At &lt;a href=&#34;http://bit.ly/learnfromsearch&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;bit.ly/learnfromsearch&lt;/a&gt; you can find a copy of the Google Spreadsheet with the information you need for your team.&lt;/p&gt;
+&lt;p&gt;At 
+ you can find a copy of the Google Spreadsheet with the information you need for your team.&lt;/p&gt;
 &lt;h4 id=&#34;some-rules&#34;&gt;Some rules&lt;/h4&gt;
 &lt;p&gt;First, we need to make sure that everyone will feel save to ask questions. That’s why I:&lt;/p&gt;
 &lt;ul&gt;
@@ -407,7 +490,8 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;li&gt;learn from how we all find help,&lt;/li&gt;
 &lt;li&gt;build a supportive environment where we feel comfortable asking for help.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Thus in the end, we are enabling our team to fully follow the &lt;a href=&#34;https://blogs.akamai.com/2013/10/you-must-try-and-then-you-must-ask.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;em&gt;you must try, and then you must ask&lt;/em&gt;&lt;/a&gt; framework.&lt;/p&gt;
+&lt;p&gt;Thus in the end, we are enabling our team to fully follow the 
+ framework.&lt;/p&gt;
 &lt;h3 id=&#34;test-session&#34;&gt;Test session&lt;/h3&gt;
 &lt;p&gt;The first and only session so far went approximately like this:&lt;/p&gt;
 &lt;ul&gt;
@@ -419,14 +503,30 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;li&gt;Min 58-60: quick wrap up.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id=&#34;my-search-example&#34;&gt;My search example&lt;/h4&gt;
-&lt;p&gt;At &lt;a href=&#34;http://bit.ly/learnfromsearch&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;bit.ly/learnfromsearch&lt;/a&gt; I left some examples (anonymized). Mine was about increasing the point size of the output of a plot made with &lt;code&gt;scater::plotReducedDim()&lt;/code&gt; which returns a &lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=ggplot2&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ggplot2&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Wickham_2016&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://ggplot2.tidyverse.org&#39;&gt;Wickham, 2016&lt;/a&gt;) object. Hence why I searched in Google for &lt;code&gt;ggplot2 increase point size&lt;/code&gt; which lead me to the &lt;a href=&#34;https://ggplot2.tidyverse.org/reference/geom_point.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;geom_point()&lt;/code&gt;&lt;/a&gt; reference website. I then tried using &lt;code&gt;+ geom_point(size = 20)&lt;/code&gt; but that broke the color mapping. I was about to dive into the GitHub code for &lt;em&gt;&lt;a href=&#34;https://bioconductor.org/packages/3.17/scater&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;scater&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-McCarthy_2017&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://doi.org/10.1093/bioinformatics/btw777&#39;&gt;McCarthy, Campbell, Lun, and Willis, 2017&lt;/a&gt;) as this my go-to behavior for many similar quests, but I decided to check the help page using &lt;code&gt;?scater::plotReducedDim&lt;/code&gt;.&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;… Additional arguments for visualization, see ?“scater-plot-args” for details.&lt;/p&gt;
-&lt;/blockquote&gt;
+&lt;p&gt;At 
+ I left some examples (anonymized). Mine was about increasing the point size of the output of a plot made with &lt;code&gt;scater::plotReducedDim()&lt;/code&gt; which returns a &lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Wickham_2016&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://ggplot2.tidyverse.org&#39;&gt;Wickham, 2016&lt;/a&gt;) object. Hence why I searched in Google for &lt;code&gt;ggplot2 increase point size&lt;/code&gt; which lead me to the 
+ reference website. I then tried using &lt;code&gt;+ geom_point(size = 20)&lt;/code&gt; but that broke the color mapping. I was about to dive into the GitHub code for &lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-McCarthy_2017&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://doi.org/10.1093/bioinformatics/btw777&#39;&gt;McCarthy, Campbell, Lun, and Willis, 2017&lt;/a&gt;) as this my go-to behavior for many similar quests, but I decided to check the help page using &lt;code&gt;?scater::plotReducedDim&lt;/code&gt;.&lt;/p&gt;
+
+
+
+  
+  &lt;blockquote class=&#34;border-l-4 border-neutral-300 dark:border-neutral-600 pl-4 italic text-neutral-600 dark:text-neutral-400 my-6&#34;&gt;
+    &lt;p&gt;… Additional arguments for visualization, see ?“scater-plot-args” for details.&lt;/p&gt;
+
+  &lt;/blockquote&gt;
+
 &lt;p&gt;The documentation for &lt;code&gt;...&lt;/code&gt; lead me to &lt;code&gt;?&amp;quot;scater-plot-args&amp;quot;&lt;/code&gt; where I finally found the &lt;code&gt;point_size&lt;/code&gt; argument&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;point_size: Numeric scalar, specifying the size of the points. Defaults to NULL.&lt;/p&gt;
-&lt;/blockquote&gt;
+
+
+
+  
+  &lt;blockquote class=&#34;border-l-4 border-neutral-300 dark:border-neutral-600 pl-4 italic text-neutral-600 dark:text-neutral-400 my-6&#34;&gt;
+    &lt;p&gt;point_size: Numeric scalar, specifying the size of the points. Defaults to NULL.&lt;/p&gt;
+
+  &lt;/blockquote&gt;
+
 &lt;p&gt;and that solved my problem.&lt;/p&gt;
 &lt;p&gt;So what used to look like this:&lt;/p&gt;
 &lt;img src=&#34;http://lcolladotor.github.io/post/2020-02-12-learning-from-our-search-history_files/Screen%20Shot%202020-02-12%20at%209.54.41%20PM.png&#34; width=&#34;400&#34; /&gt;
@@ -461,17 +561,25 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;h3 id=&#34;acknowledgments&#34;&gt;Acknowledgments&lt;/h3&gt;
 &lt;p&gt;This blog post was made possible thanks to:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://bioconductor.org/packages/3.17/BiocStyle&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;BiocStyle&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Oles_2023&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bioconductor.org/packages/BiocStyle&#39;&gt;Oleś, 2023&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=blogdown&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;blogdown&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Xie_2017&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bookdown.org/yihui/blogdown/&#39;&gt;Xie, Hill, and Thomas, 2017&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=ggplot2&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ggplot2&lt;/a&gt;&lt;/em&gt; (&lt;a href=&#39;https://ggplot2.tidyverse.org&#39;&gt;Wickham, 2016&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=knitcitations&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;knitcitations&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Boettiger_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=knitcitations&#39;&gt;Boettiger, 2021&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://bioconductor.org/packages/3.17/scater&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;scater&lt;/a&gt;&lt;/em&gt; (&lt;a href=&#39;https://doi.org/10.1093/bioinformatics/btw777&#39;&gt;McCarthy, Campbell, Lun, and Willis, 2017&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=sessioninfo&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;sessioninfo&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Wickham_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=sessioninfo&#39;&gt;Wickham, Chang, Flight, Müller et al., 2021&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://bioconductor.org/packages/3.17/SummarizedExperiment&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;SummarizedExperiment&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Morgan_2023&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bioconductor.org/packages/SummarizedExperiment&#39;&gt;Morgan, Obenchain, Hester, and Pagès, 2023&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Oles_2023&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bioconductor.org/packages/BiocStyle&#39;&gt;Oleś, 2023&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Xie_2017&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bookdown.org/yihui/blogdown/&#39;&gt;Xie, Hill, and Thomas, 2017&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; (&lt;a href=&#39;https://ggplot2.tidyverse.org&#39;&gt;Wickham, 2016&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Boettiger_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=knitcitations&#39;&gt;Boettiger, 2021&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; (&lt;a href=&#39;https://doi.org/10.1093/bioinformatics/btw777&#39;&gt;McCarthy, Campbell, Lun, and Willis, 2017&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Wickham_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=sessioninfo&#39;&gt;Wickham, Chang, Flight, Müller et al., 2021&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Morgan_2023&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bioconductor.org/packages/SummarizedExperiment&#39;&gt;Morgan, Obenchain, Hester, and Pagès, 2023&lt;/a&gt;)&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;I would also like to acknowledge the general inspiration I’ve gotten from &lt;a href=&#34;https://twitter.com/apreshill&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alison Hill&lt;/a&gt;’s educational work. Once the &lt;code&gt;rstudio::conf(2020)&lt;/code&gt; videos are available, check the work her intern &lt;a href=&#34;https://twitter.com/dcossyle&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Desirée de Leon&lt;/a&gt; showcased which is related to the following tweet.&lt;/p&gt;
-&lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p lang=&#34;en&#34; dir=&#34;ltr&#34;&gt;Ever seen a giraffe that can fit in a teacup? Time to share the first draft of the R and stats project that Hasse Wallum and I have been working on for some time. More to come! &lt;a href=&#34;https://x.com/hashtag/rstats?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#rstats&lt;/a&gt; 🦒 &lt;a href=&#34;https://t.co/SOlBzop8vz&#34;&gt;https://t.co/SOlBzop8vz&lt;/a&gt;&lt;/p&gt;&amp;mdash; Desirée De Leon (@dcossyle) &lt;a href=&#34;https://x.com/dcossyle/status/1161679518777712641?ref_src=twsrc%5Etfw&#34;&gt;August 14, 2019&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src=&#34;https://platform.x.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
+&lt;p&gt;I would also like to acknowledge the general inspiration I’ve gotten from 
+’s educational work. Once the &lt;code&gt;rstudio::conf(2020)&lt;/code&gt; videos are available, check the work her intern 
+ showcased which is related to the following tweet.&lt;/p&gt;
+&lt;blockquote class=&#34;twitter-tweet&#34; data-dnt=&#34;true&#34;&gt;&lt;a href=&#34;https://twitter.com/dcossyle/status/1161679518777712641&#34;&gt;View this post by @dcossyle on X&lt;/a&gt;&lt;/blockquote&gt;
 &lt;p&gt;P.S. &lt;em&gt;dinámica&lt;/em&gt; in Spanish is used for a set of exercises that have a specific purpose in mind. I now realize that &lt;em&gt;dynamic&lt;/em&gt; doesn’t hold the same meaning. Oh well 🤷🏾&lt;/p&gt;
 &lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
 &lt;p&gt;
@@ -678,50 +786,80 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
       <link>https://lcolladotor.github.io/2018/04/19/latin-american-r-bioconductor-developers-workshop-2018/</link>
       <pubDate>Thu, 19 Apr 2018 00:00:00 +0000</pubDate>
       <guid>https://lcolladotor.github.io/2018/04/19/latin-american-r-bioconductor-developers-workshop-2018/</guid>
-      <description>&lt;p&gt;Today I’m excited to invite you to attend the &lt;a href=&#34;https://comunidadbioinfo.github.io/post/r-bioconductor-developers-workshop-2018/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Latin American R/BioConductor Developers Workshop 2018&lt;/a&gt;! It’ll be held in Cuernavaca, Mexico from July 30th to August 3rd, 2018. You can find the &lt;a href=&#34;https://support.bioconductor.org/p/108108&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;official announcement in the Bioconductor support website&lt;/a&gt;. Let me share with you why I’m excited about this workshop.&lt;/p&gt;
+      <description>&lt;p&gt;Today I’m excited to invite you to attend the 
+! It’ll be held in Cuernavaca, Mexico from July 30th to August 3rd, 2018. You can find the 
+. Let me share with you why I’m excited about this workshop.&lt;/p&gt;
 &lt;img src=&#34;http://bioconductor.org/images/logo_bioconductor.gif&#34;&gt;
-&lt;p&gt;At &lt;a href=&#34;https://bioconductor.org/help/course-materials/2017/BioC2017/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;BioC2017&lt;/a&gt;, &lt;a href=&#34;http://alejandroreyes.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alejandro Reyes&lt;/a&gt; and I talked for a while about the low representation of Latin Americans through out the years that either of us have attended the BioC meetings&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. We wanted to see more Latin faces in person but also in the Bioconductor Support Website and among package contributors. We brainstormed for a while and a at dinner with Bioconductor core members we simply ran with our ideas: we brought up the subject and were pleasantly rewarded with support from the Bioconductor team (Alejandro did most of the convincing!). That is, if we organized a conference/workshop, they would help us by sending someone to be one of the instructors.&lt;/p&gt;
+&lt;p&gt;At 
+, 
+ and I talked for a while about the low representation of Latin Americans through out the years that either of us have attended the BioC meetings&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. We wanted to see more Latin faces in person but also in the Bioconductor Support Website and among package contributors. We brainstormed for a while and a at dinner with Bioconductor core members we simply ran with our ideas: we brought up the subject and were pleasantly rewarded with support from the Bioconductor team (Alejandro did most of the convincing!). That is, if we organized a conference/workshop, they would help us by sending someone to be one of the instructors.&lt;/p&gt;
 &lt;p&gt;Previously, Alejandro and I had already discussed why we like the Bioc meetings so much. One of the keys is that the Bioc meetings have always had events for different levels of R users. That is, you can attend the conference each year and learn something new (that’s how I got my career started). So you can progress from learning R, to mastering several R packages, to contributing R packages to Bioconductor, to brainstorming future directions for the Bioconductor project&lt;sup id=&#34;fnref:2&#34;&gt;&lt;a href=&#34;#fn:2&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;2&lt;/a&gt;&lt;/sup&gt;. Additionally, the Bioc meetings have scientific talks in the mornings so that you can learn new scientific and R developments in a single conference. We’ve seen this model adapted in other Bioc events like BiocAsia, the European Bioconductor Meeting, etc. It would be ideal if we got to that point, but we wanted to start smaller with a focus on developing R packages.&lt;/p&gt;
-&lt;p&gt;Separately, &lt;a href=&#34;https://www.linkedin.com/in/heladia-salgado-bb122954/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Heladia Salgado&lt;/a&gt;, Romualdo Zayas and others from CCG-UNAM&lt;sup id=&#34;fnref:3&#34;&gt;&lt;a href=&#34;#fn:3&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;3&lt;/a&gt;&lt;/sup&gt; and NNB-UNAM&lt;sup id=&#34;fnref:4&#34;&gt;&lt;a href=&#34;#fn:4&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;4&lt;/a&gt;&lt;/sup&gt; have organized the &lt;a href=&#34;http://congresos.nnb.unam.mx/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;“Talleres Internacionales de Bioinformática”&lt;/a&gt;&lt;sup id=&#34;fnref:5&#34;&gt;&lt;a href=&#34;#fn:5&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;5&lt;/a&gt;&lt;/sup&gt; (TIBs) for years now. Actually, I was a student in 2006 and gave a lecture in the summer 2010 event. At the TIBs they’ve had an introductory R class for a few years now where &lt;a href=&#34;https://www.linkedin.com/in/selenefernandez/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Selene Fernandez-Valverde&lt;/a&gt; and &lt;a href=&#34;http://liigh.unam.mx/amedina/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alejandra Medina-Rivera&lt;/a&gt; have participated as instructors. Among the feedback they’ve received is the desire for a more advanced R course.&lt;/p&gt;
-&lt;p&gt;Alejandro and I talked to Alejandra Medina-Rivera who shared our enthusiasm for Bioconductor. As a PI in Mexico, Alejandra knows very well how sparse are the R/Bioconductor courses that she can send her students to. By the way, Alejandra is the one who first invited me to attend BioC2008!&lt;sup id=&#34;fnref:6&#34;&gt;&lt;a href=&#34;#fn:6&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;6&lt;/a&gt;&lt;/sup&gt; We quickly started an email thread with Heladia and basically, the pieces started to fall in the right places. Heladia, Delfino Garcia-Alonso, Daniela Ledezma, Laura Gómez, Shirley Alquicira, Thalia Uranga Martínez, among others have been instrumental in organizing the workshop. Heladia, Alejandra and others also secured crucial funding from &lt;a href=&#34;http://www.ccg.unam.mx/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CCG-UNAM&lt;/a&gt; and &lt;a href=&#34;http://liigh.unam.mx/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LIIGH-UNAM&lt;/a&gt;. Together we were able to invite and get all the logistics so that &lt;a href=&#34;https://www.roswellpark.org/martin-morgan&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Martin Morgan&lt;/a&gt;, &lt;a href=&#34;http://www.heatherturner.net/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Heather Turner&lt;/a&gt;, &lt;a href=&#34;http://www.somos.unicamp.br/professores/view/4722&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Benilton Carvalho&lt;/a&gt;, Selene Fernandez-Valverde, &lt;a href=&#34;http://www.teresa-ortiz.com/eng&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;María Teresa Ortiz&lt;/a&gt; and &lt;a href=&#34;http://mastrettayanes-lab.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alicia Mastretta Yanes&lt;/a&gt; could all help us teach part of the workshop and/or present their work.&lt;/p&gt;
+&lt;p&gt;Separately, 
+, Romualdo Zayas and others from CCG-UNAM&lt;sup id=&#34;fnref:3&#34;&gt;&lt;a href=&#34;#fn:3&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;3&lt;/a&gt;&lt;/sup&gt; and NNB-UNAM&lt;sup id=&#34;fnref:4&#34;&gt;&lt;a href=&#34;#fn:4&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;4&lt;/a&gt;&lt;/sup&gt; have organized the 
+&lt;sup id=&#34;fnref:5&#34;&gt;&lt;a href=&#34;#fn:5&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;5&lt;/a&gt;&lt;/sup&gt; (TIBs) for years now. Actually, I was a student in 2006 and gave a lecture in the summer 2010 event. At the TIBs they’ve had an introductory R class for a few years now where 
+ and 
+ have participated as instructors. Among the feedback they’ve received is the desire for a more advanced R course.&lt;/p&gt;
+&lt;p&gt;Alejandro and I talked to Alejandra Medina-Rivera who shared our enthusiasm for Bioconductor. As a PI in Mexico, Alejandra knows very well how sparse are the R/Bioconductor courses that she can send her students to. By the way, Alejandra is the one who first invited me to attend BioC2008!&lt;sup id=&#34;fnref:6&#34;&gt;&lt;a href=&#34;#fn:6&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;6&lt;/a&gt;&lt;/sup&gt; We quickly started an email thread with Heladia and basically, the pieces started to fall in the right places. Heladia, Delfino Garcia-Alonso, Daniela Ledezma, Laura Gómez, Shirley Alquicira, Thalia Uranga Martínez, among others have been instrumental in organizing the workshop. Heladia, Alejandra and others also secured crucial funding from 
+ and 
+. Together we were able to invite and get all the logistics so that 
+, 
+, 
+, Selene Fernandez-Valverde, 
+ and 
+ could all help us teach part of the workshop and/or present their work.&lt;/p&gt;
 &lt;p&gt;Briefly, these are some of the reasons why they are amazing:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Martin: Bioconductor project leader.&lt;/li&gt;
 &lt;li&gt;Heather: extensive experience teaching R and bioinformatics.&lt;/li&gt;
-&lt;li&gt;Benilton: he helped organize a similar workshop in 2015: &lt;a href=&#34;http://lab.foundation/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LAb Foundation Brasil&lt;/a&gt;. Also an academic relative of Alejandro and myself.&lt;/li&gt;
-&lt;li&gt;Selene: &lt;a href=&#34;https://www.fondationloreal.com/categories/for-women-in-science/lang/en&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;L’Oréal-UNESCO For Women in Science&lt;/a&gt;, has taught at TIBs before.&lt;/li&gt;
-&lt;li&gt;Teresa: &lt;a href=&#34;https://www.meetup.com/rladiescdmx/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;RLadiesCDMX&lt;/a&gt; plus just look at her awesome &lt;a href=&#34;https://github.com/tereom?tab=repositories&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;GitHub&lt;/a&gt; profile!&lt;/li&gt;
-&lt;li&gt;Alicia: she has taught an intro to bioinformatics and reproducible genetic analyses course, plus check her &lt;a href=&#34;https://github.com/AliciaMstt?tab=repositories&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;GitHub&lt;/a&gt; profile!&lt;/li&gt;
+&lt;li&gt;Benilton: he helped organize a similar workshop in 2015: 
+. Also an academic relative of Alejandro and myself.&lt;/li&gt;
+&lt;li&gt;Selene: 
+, has taught at TIBs before.&lt;/li&gt;
+&lt;li&gt;Teresa: 
+ plus just look at her awesome 
+ profile!&lt;/li&gt;
+&lt;li&gt;Alicia: she has taught an intro to bioinformatics and reproducible genetic analyses course, plus check her 
+ profile!&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;If you check the &lt;a href=&#34;https://comunidadbioinfo.github.io/post/r-bioconductor-developers-workshop-2018/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;workshop schedule&lt;/a&gt; we have, you’ll notice that we will have several sessions devoted to actually writing R packages. So the course will cover both the theory and the practice side of things. If you attend the workshop, you’ll have plenty of opportunities to network with your peers and to learn from other R developers. You should be super excited now!! ^^ Plus we have a &lt;a href=&#34;https://github.com/ComunidadBioInfo/R-BioConductor-Developers-Workshop-2018/blob/master/R-Bioconductor-2018_Program.rmd#code-of-conduct&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;code of conduct&lt;/a&gt; (en &lt;a href=&#34;https://comunidadbioinfo.github.io/codigo-de-conducta/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Español&lt;/a&gt;) to ensure that the conference will be welcoming to everyone.&lt;/p&gt;
+&lt;p&gt;If you check the 
+ we have, you’ll notice that we will have several sessions devoted to actually writing R packages. So the course will cover both the theory and the practice side of things. If you attend the workshop, you’ll have plenty of opportunities to network with your peers and to learn from other R developers. You should be super excited now!! ^^ Plus we have a 
+ (en 
+) to ensure that the conference will be welcoming to everyone.&lt;/p&gt;
 &lt;p&gt;This is also a reminder that you have to keep trying. Back in 2009 or 2010 I had gotten an offer of support from Bioc for sending someone to Cuernavaca, but due to funding circumstances it fell through. Like I said, all the pieces fell in the right places this time. Plus Heladia Salgado has made it all possible!&lt;/p&gt;
-&lt;p&gt;2018 is looking like a good year for R courses in Latin America. For example, there’s &lt;a href=&#34;http://latin-r.com/en&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LatinR&lt;/a&gt; and &lt;a href=&#34;https://www.meetup.com/rladies-buenos-aires/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Buenos Aires RLadies&lt;/a&gt; plus our workshop! Fingers crossed, I’ll be able to attend the workshop in 2019!&lt;/p&gt;
-&lt;p&gt;Again, I’m excited to invite you to attend the &lt;a href=&#34;https://comunidadbioinfo.github.io/post/r-bioconductor-developers-workshop-2018/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Latin American R/BioConductor Developers Workshop 2018&lt;/a&gt;! Regardless of whether you can attend it, help us spread the word:&lt;/p&gt;
+&lt;p&gt;2018 is looking like a good year for R courses in Latin America. For example, there’s 
+ and 
+ plus our workshop! Fingers crossed, I’ll be able to attend the workshop in 2019!&lt;/p&gt;
+&lt;p&gt;Again, I’m excited to invite you to attend the 
+! Regardless of whether you can attend it, help us spread the word:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;Bioc Support website: &lt;a href=&#34;https://support.bioconductor.org/p/108108/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://support.bioconductor.org/p/108108/&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Bioc twitter: &lt;a href=&#34;https://twitter.com/Bioconductor/status/986943878535303168&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://twitter.com/Bioconductor/status/986943878535303168&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Bioc Support website: 
+&lt;/li&gt;
+&lt;li&gt;Bioc twitter: 
+&lt;/li&gt;
 &lt;/ul&gt;
-&lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p lang=&#34;en&#34; dir=&#34;ltr&#34;&gt;&lt;a href=&#34;https://x.com/hashtag/rstats?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#rstats&lt;/a&gt; / &lt;a href=&#34;https://x.com/Bioconductor?ref_src=twsrc%5Etfw&#34;&gt;@Bioconductor&lt;/a&gt; Latin American BioC Developers Workshop 2018 &lt;a href=&#34;https://t.co/eoL4O4V5xT&#34;&gt;https://t.co/eoL4O4V5xT&lt;/a&gt;&lt;/p&gt;&amp;mdash; Bioconductor (@Bioconductor) &lt;a href=&#34;https://x.com/Bioconductor/status/986943878535303168?ref_src=twsrc%5Etfw&#34;&gt;April 19, 2018&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src=&#34;https://platform.x.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
+&lt;blockquote class=&#34;twitter-tweet&#34; data-dnt=&#34;true&#34;&gt;&lt;a href=&#34;https://twitter.com/Bioconductor/status/986943878535303168&#34;&gt;View this post by @Bioconductor on X&lt;/a&gt;&lt;/blockquote&gt;
 &lt;ul&gt;
-&lt;li&gt;Tweet by Alejandro Reyes: &lt;a href=&#34;https://twitter.com/areyesq/status/986943887976656896&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://twitter.com/areyesq/status/986943887976656896&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Tweet by Alejandro Reyes: 
+&lt;/li&gt;
 &lt;/ul&gt;
-&lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p lang=&#34;en&#34; dir=&#34;ltr&#34;&gt;If you are a programmer and want to become a &lt;a href=&#34;https://x.com/Bioconductor?ref_src=twsrc%5Etfw&#34;&gt;@Bioconductor&lt;/a&gt; developer, join the Latin American Developers Workshop in Cuernavaca, Mexico, from Jul 30 to Aug 3. More info here: &lt;a href=&#34;https://t.co/TAcfqYSiM6&#34;&gt;https://t.co/TAcfqYSiM6&lt;/a&gt; &lt;a href=&#34;https://x.com/hashtag/rstats?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#rstats&lt;/a&gt; &lt;a href=&#34;https://x.com/CDSBMexico?ref_src=twsrc%5Etfw&#34;&gt;@CDSBMexico&lt;/a&gt; &lt;a href=&#34;https://x.com/ccg_unam?ref_src=twsrc%5Etfw&#34;&gt;@ccg_unam&lt;/a&gt;&lt;/p&gt;&amp;mdash; Alejandro Reyes (@areyesq) &lt;a href=&#34;https://x.com/areyesq/status/986943887976656896?ref_src=twsrc%5Etfw&#34;&gt;April 19, 2018&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src=&#34;https://platform.x.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
+&lt;blockquote class=&#34;twitter-tweet&#34; data-dnt=&#34;true&#34;&gt;&lt;a href=&#34;https://twitter.com/areyesq/status/986943887976656896&#34;&gt;View this post by @areyesq on X&lt;/a&gt;&lt;/blockquote&gt;
 &lt;ul&gt;
-&lt;li&gt;Tweet by LCG UNAM: &lt;a href=&#34;https://twitter.com/lcgunam/status/986691090920230913&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://twitter.com/lcgunam/status/986691090920230913&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Tweet by LCG UNAM: 
+&lt;/li&gt;
 &lt;/ul&gt;
-&lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p lang=&#34;ca&#34; dir=&#34;ltr&#34;&gt;Talleres Internacionales de Bioinformática 2018 y Latin American R/Bioconductor Developers Workshop 30jul-3ago &lt;a href=&#34;https://x.com/ccg_unam?ref_src=twsrc%5Etfw&#34;&gt;@ccg_unam&lt;/a&gt; &lt;a href=&#34;https://x.com/unammorelos?ref_src=twsrc%5Etfw&#34;&gt;@unammorelos&lt;/a&gt; &lt;a href=&#34;https://x.com/UNAM_MX?ref_src=twsrc%5Etfw&#34;&gt;@unam_mx&lt;/a&gt; &lt;a href=&#34;https://t.co/oHWKjbrDrb&#34;&gt;https://t.co/oHWKjbrDrb&lt;/a&gt;&lt;a href=&#34;https://x.com/hashtag/RegistroAbierto?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#RegistroAbierto&lt;/a&gt; &lt;a href=&#34;https://t.co/bdmOREzhuy&#34;&gt;pic.twitter.com/bdmOREzhuy&lt;/a&gt;&lt;/p&gt;&amp;mdash; LCG UNAM (@lcgunam) &lt;a href=&#34;https://x.com/lcgunam/status/986691090920230913?ref_src=twsrc%5Etfw&#34;&gt;April 18, 2018&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src=&#34;https://platform.x.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
+&lt;blockquote class=&#34;twitter-tweet&#34; data-dnt=&#34;true&#34;&gt;&lt;a href=&#34;https://twitter.com/lcgunam/status/986691090920230913&#34;&gt;View this post by @lcgunam on X&lt;/a&gt;&lt;/blockquote&gt;
 &lt;ul&gt;
-&lt;li&gt;CDSBMexico twitter: &lt;a href=&#34;https://twitter.com/CDSBMexico/status/986672270964871169&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://twitter.com/CDSBMexico/status/986672270964871169&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;CDSBMexico twitter: 
+&lt;/li&gt;
 &lt;/ul&gt;
-&lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p lang=&#34;es&#34; dir=&#34;ltr&#34;&gt;Te invitamos a los Talleres Internacionales de Bioinformática 2018&lt;a href=&#34;https://t.co/dsSekSp4U8&#34;&gt;https://t.co/dsSekSp4U8&lt;/a&gt; &lt;a href=&#34;https://t.co/UN1wmOF9SX&#34;&gt;pic.twitter.com/UN1wmOF9SX&lt;/a&gt;&lt;/p&gt;&amp;mdash; ComunidadBioInfo (@CDSBMexico) &lt;a href=&#34;https://x.com/CDSBMexico/status/986672270964871169?ref_src=twsrc%5Etfw&#34;&gt;April 18, 2018&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src=&#34;https://platform.x.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
+&lt;blockquote class=&#34;twitter-tweet&#34; data-dnt=&#34;true&#34;&gt;&lt;a href=&#34;https://twitter.com/CDSBMexico/status/986672270964871169&#34;&gt;View this post by @CDSBMexico on X&lt;/a&gt;&lt;/blockquote&gt;
 &lt;ul&gt;
-&lt;li&gt;CDSBMexico facebook: &lt;a href=&#34;https://www.facebook.com/events/215830399185346/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://www.facebook.com/events/215830399185346/&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Website: &lt;a href=&#34;https://comunidadbioinfo.github.io/post/r-bioconductor-developers-workshop-2018/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://comunidadbioinfo.github.io/post/r-bioconductor-developers-workshop-2018/&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Registration form: &lt;a href=&#34;http://congresos.nnb.unam.mx/TIB2018/registro/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;http://congresos.nnb.unam.mx/TIB2018/registro/&lt;/a&gt; (select “Latin American R/BioConductor Developers Workshop 2018”)&lt;/li&gt;
+&lt;li&gt;CDSBMexico facebook: 
+&lt;/li&gt;
+&lt;li&gt;Website: 
+&lt;/li&gt;
+&lt;li&gt;Registration form: 
+ (select “Latin American R/BioConductor Developers Workshop 2018”)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;div class=&#34;footnotes&#34; role=&#34;doc-endnotes&#34;&gt;
 &lt;hr&gt;
@@ -757,12 +895,14 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
       <description>&lt;p&gt;A couple weeks ago I was given the opportunity to teach a 1 hr 30 min slot of an introduction to &lt;code&gt;R&lt;/code&gt; course. In the past, I&amp;rsquo;ve taught lectures for similar courses, and I ended up asking myself what would be the best short topic to teach and how to teach it.&lt;/p&gt;
 &lt;h2 id=&#34;best-short-topic&#34;&gt;Best short topic&lt;/h2&gt;
 &lt;p&gt;There are two ways to answer the first question, one boring and one more interesting. The boring answer is that the course instructor selected the topic. The interesting one goes like this. I have taken short &lt;code&gt;R&lt;/code&gt; courses before and taught others, and it&amp;rsquo;s always overwhelming for the students. You get to cover many concepts, get familiarized with &lt;code&gt;R&lt;/code&gt;&amp;rsquo;s syntax, and in the end without lots of practice it&amp;rsquo;s very challenging to retain much of the information. I think that students love it when they learn how to do something simple that could be the first building block for many of their projects. In parallel, I think that one of the coolest &lt;code&gt;R&lt;/code&gt; topics you can learn in an hour is how to create reproducible documents with &lt;code&gt;rmarkdown&lt;/code&gt; &lt;a id=&#39;cite-rmarkdown&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;http://CRAN.R-project.org/package=rmarkdown&#39;&gt;Allaire, Cheng, Xie, McPherson, et al., 2015&lt;/a&gt;).&lt;/p&gt;
-&lt;p&gt;Learning how to use a single function, &lt;code&gt;render()&lt;/code&gt; in this case, is as simple as it gets. And using the &lt;a href=&#34;http://www.rstudio.com/products/rstudio/#Desktop&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;RStudio Desktop&lt;/a&gt; is even simpler. Of course, it can easily get complicated. For example, on a new computer you need to install all the LaTeX dependencies if you want to create PDF files. That task can take some time and maybe scare away some new users. But PDF files are really a plus in this case since you can start creating HTML and Word documents. Other complications arise when a user is interested in more control over formatting the file, but like I said earlier, all you need is a simple building block and &lt;code&gt;rmarkdown&lt;/code&gt; is clearly one of them.&lt;/p&gt;
+&lt;p&gt;Learning how to use a single function, &lt;code&gt;render()&lt;/code&gt; in this case, is as simple as it gets. And using the 
+ is even simpler. Of course, it can easily get complicated. For example, on a new computer you need to install all the LaTeX dependencies if you want to create PDF files. That task can take some time and maybe scare away some new users. But PDF files are really a plus in this case since you can start creating HTML and Word documents. Other complications arise when a user is interested in more control over formatting the file, but like I said earlier, all you need is a simple building block and &lt;code&gt;rmarkdown&lt;/code&gt; is clearly one of them.&lt;/p&gt;
 &lt;p&gt;This is why the final answer to the first question was teaching how to use &lt;code&gt;rmarkdown&lt;/code&gt; to create reproducible reports (HTML, Word files) using &lt;code&gt;R&lt;/code&gt;.&lt;/p&gt;
 &lt;h2 id=&#34;how-to-teach-it&#34;&gt;How to teach it&lt;/h2&gt;
 &lt;p&gt;Teaching a short topic to a beginner&amp;rsquo;s audience is no easy feat. In the past I&amp;rsquo;ve made lectures that have the code for every single step and many links to resources where students can learn some details. That is, I&amp;rsquo;ve created the lectures in such a way that a student can later use them as reference and follow them without an instructor explaining them.&lt;/p&gt;
 &lt;p&gt;That&amp;rsquo;s a strategy that I think works on the long run. However, it makes the actual lecture boring and very limited in interactivity. At the JHSPH biostat computing club, other students have chosen to use a lot of images, funny to witty quotes, and asked listeners to voice their opinions. I&amp;rsquo;ve come to enjoy those presentations and I decided to create my lecture following that trend.&lt;/p&gt;
-&lt;p&gt;I started off with a series of questions about reproducible research and asked students to voice their opinions and to define a few key concepts. A couple were aware of the difference between reproducibility and replicability, but most were not. I also questioned them and presented them verbally with some famous cases, so they could realize that it&amp;rsquo;s a fairly complicated matter. Next I presented some answers and definitions from the &lt;a href=&#34;https://osf.io/s9tya/wiki/home/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;em&gt;Implementing Reproducible Research&lt;/em&gt;&lt;/a&gt; book.&lt;/p&gt;
+&lt;p&gt;I started off with a series of questions about reproducible research and asked students to voice their opinions and to define a few key concepts. A couple were aware of the difference between reproducibility and replicability, but most were not. I also questioned them and presented them verbally with some famous cases, so they could realize that it&amp;rsquo;s a fairly complicated matter. Next I presented some answers and definitions from the 
+ book.&lt;/p&gt;
 &lt;p&gt;Specifically talking about &lt;code&gt;R&lt;/code&gt;, I showed the students several documents I&amp;rsquo;ve created in the past and asked whether they thought that they could reproduce the results or not. Basically, I wanted to highlight that when using &lt;code&gt;R&lt;/code&gt;, you really need the session information if you want to reproduce something. Specially if the analysis involves packages under heavy development.&lt;/p&gt;
 &lt;p&gt;After having motivating the need for reproducible documents, I briefly showed what &lt;code&gt;rmarkdown&lt;/code&gt; is with some images from RStudio shown below.&lt;/p&gt;
 &lt;p&gt;
@@ -782,8 +922,8 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 
 
 &lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://rmarkdown.rstudio.com/images/markdownOverview.png&#34; alt=&#34;Markdown overview&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;div class=&#34;flex justify-center	&#34;&gt;
+    &lt;div class=&#34;w-full&#34; &gt;&lt;img src=&#34;http://rmarkdown.rstudio.com/images/markdownOverview.png&#34; alt=&#34;Markdown overview&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;/p&gt;
 &lt;p&gt;
@@ -803,11 +943,12 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 
 
 &lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://rmarkdown.rstudio.com/images/markdownChunk.png&#34; alt=&#34;Markdown and R&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;div class=&#34;flex justify-center	&#34;&gt;
+    &lt;div class=&#34;w-full&#34; &gt;&lt;img src=&#34;http://rmarkdown.rstudio.com/images/markdownChunk.png&#34; alt=&#34;Markdown and R&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;/p&gt;
-&lt;p&gt;That gave the students a general idea of how these documents look when you are writing them. But the most important part was showing them examples of how the resulting documents look like. That is, I showed them some complicated projects so they could imagine doing one themselves. The examples included some books, but given the audience I think that the one that motivated them most was Alyssa Frazee&amp;rsquo;s &lt;code&gt;polyester&lt;/code&gt; reproducible paper (check the &lt;a href=&#34;https://github.com/leekgroup/polyester_code/blob/master/polyester_manuscript.Rmd&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;source here&lt;/a&gt;). I also showed them some of the cool stuff you can create with HTML documents: basically adding interactive elements.&lt;/p&gt;
+&lt;p&gt;That gave the students a general idea of how these documents look when you are writing them. But the most important part was showing them examples of how the resulting documents look like. That is, I showed them some complicated projects so they could imagine doing one themselves. The examples included some books, but given the audience I think that the one that motivated them most was Alyssa Frazee&amp;rsquo;s &lt;code&gt;polyester&lt;/code&gt; reproducible paper (check the 
+). I also showed them some of the cool stuff you can create with HTML documents: basically adding interactive elements.&lt;/p&gt;
 &lt;p&gt;From there, we left the presentation and I demo&amp;rsquo;ed how to use RStudio to write &lt;code&gt;rmarkdown&lt;/code&gt; documents, the Markdown syntax, where to find help, etc.&lt;/p&gt;
 &lt;p&gt;
 
@@ -826,17 +967,22 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 
 
 &lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://dgdc5.digitalgameslearning.org/dgdc_5th/wp-content/uploads/lc.png&#34; alt=&#34;Lets code&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;div class=&#34;flex justify-center	&#34;&gt;
+    &lt;div class=&#34;w-full&#34; &gt;&lt;img src=&#34;http://dgdc5.digitalgameslearning.org/dgdc_5th/wp-content/uploads/lc.png&#34; alt=&#34;Lets code&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;/p&gt;
 &lt;p&gt;By this point, I think the lecture was quite complete and the students were motivated. However, from my past experience, I&amp;rsquo;ve come to realize that students will easily forget a topic if they don&amp;rsquo;t practice doing it. That is why even before making the lecture I spent quite a bit of time designing two practice labs. Both labs involved creating a &lt;code&gt;rmarkdown&lt;/code&gt; document.&lt;/p&gt;
-&lt;p&gt;The first lab included some cool illusion plots which involved a lot of &lt;code&gt;R&lt;/code&gt; code. The code wasn&amp;rsquo;t the point, but simply learning some of the basics such as what is a code chunk, some of Markdown&amp;rsquo;s syntax, specifying some code chunk options, adding the session information, and using inline &lt;code&gt;R&lt;/code&gt; code to show the date when the document was made. Ahh, and of course, uploading your HTML document to &lt;a href=&#34;http://rpubs.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;RPubs&lt;/a&gt; (see &lt;a href=&#34;http://rpubs.com/lcollado/illussion2015&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;mine&lt;/a&gt;). I know that not everyone is a fan of RPubs, but I imagined that students would get super excited that they made something that they could then show their colleagues and friends. And some did!&lt;/p&gt;
+&lt;p&gt;The first lab included some cool illusion plots which involved a lot of &lt;code&gt;R&lt;/code&gt; code. The code wasn&amp;rsquo;t the point, but simply learning some of the basics such as what is a code chunk, some of Markdown&amp;rsquo;s syntax, specifying some code chunk options, adding the session information, and using inline &lt;code&gt;R&lt;/code&gt; code to show the date when the document was made. Ahh, and of course, uploading your HTML document to 
+ (see 
+). I know that not everyone is a fan of RPubs, but I imagined that students would get super excited that they made something that they could then show their colleagues and friends. And some did!&lt;/p&gt;
 &lt;p&gt;Sadly, we didn&amp;rsquo;t have enough time for the second lab. I did explain to the students what it was about, but they didn&amp;rsquo;t have time to do it themselves. For this second document, I wanted the students to learn how to create a document reporting some results where all the numbers in the text are written by &lt;code&gt;R&lt;/code&gt; instead of copy-pasting them.&lt;/p&gt;
 &lt;h2 id=&#34;conclusions&#34;&gt;Conclusions&lt;/h2&gt;
 &lt;p&gt;As you can see, I enjoyed thinking what to teach and specially how to teach a short topic to beginner &lt;code&gt;R&lt;/code&gt; students. Thanks to having one of the later sessions, I could teach them how to use &lt;code&gt;rmarkdown&lt;/code&gt; in a way that hopefully left them highly motivated to do it themselves. I hope that most of them will take that they learned in that module and others and apply them in their day to day work.&lt;/p&gt;
 &lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
-&lt;p&gt;You can find the lecture itself &lt;a href=&#34;http://www.aejaffe.com/summerR_2015/modules/module12.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt; but like I said earlier, it was designed for class and not for being used as a reference. However, the &lt;a href=&#34;http://www.aejaffe.com/summerR_2015/labs/module12_lab.R&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;lab&lt;/a&gt; and it&amp;rsquo;s &lt;a href=&#34;http://www.aejaffe.com/summerR_2015/labs/mapping_module_labkey.R&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;key&lt;/a&gt; might be more useful.&lt;/p&gt;
+&lt;p&gt;You can find the lecture itself 
+ but like I said earlier, it was designed for class and not for being used as a reference. However, the 
+ and it&amp;rsquo;s 
+ might be more useful.&lt;/p&gt;
 &lt;p&gt;Citations made with &lt;code&gt;knitcitations&lt;/code&gt; &lt;a id=&#39;cite-knitcitations&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;http://CRAN.R-project.org/package=knitcitations&#39;&gt;Boettiger, 2015&lt;/a&gt;).&lt;/p&gt;
 &lt;p&gt;&lt;a id=&#39;bib-rmarkdown&#39;&gt;&lt;/a&gt;&lt;a href=&#34;#cite-rmarkdown&#34;&gt;[1]&lt;/a&gt;&lt;cite&gt;
 J. Allaire, J. Cheng, Y. Xie, J. McPherson, et al.
@@ -851,7 +997,10 @@ R package version 1.0.6.
 2015.
 URL: &lt;a href=&#34;http://CRAN.R-project.org/package=knitcitations&#34;&gt;http://CRAN.R-project.org/package=knitcitations&lt;/a&gt;.&lt;/cite&gt;&lt;/p&gt;
 &lt;h3 id=&#34;want-more&#34;&gt;Want more?&lt;/h3&gt;
-&lt;p&gt;Check other &lt;a href=&#34;https://twitter.com/jhubiostat&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;@jhubiostat&lt;/a&gt; student blogs at &lt;a href=&#34;http://bmorebiostat.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bmore Biostats&lt;/a&gt; as well as topics on &lt;a href=&#34;https://twitter.com/search?q=%23rstats&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;#rstats&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Check other 
+ student blogs at 
+ as well as topics on 
+.&lt;/p&gt;
 </description>
     </item>
     
@@ -860,47 +1009,59 @@ URL: &lt;a href=&#34;http://CRAN.R-project.org/package=knitcitations&#34;&gt;htt
       <link>https://lcolladotor.github.io/2013/11/08/my-strategy-for-quickly-grading-homeworks/</link>
       <pubDate>Fri, 08 Nov 2013 00:00:00 +0000</pubDate>
       <guid>https://lcolladotor.github.io/2013/11/08/my-strategy-for-quickly-grading-homeworks/</guid>
-      <description>&lt;p&gt;For the past year and a half &lt;a href=&#34;http://www.biostat.jhsph.edu/~lcollado/teaching.html#.Un2BnJTF2Ql&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;I have been a teaching assistant&lt;/a&gt; (TA) for the Statistical Methods in Public Health I to IV (140.621 to 140.624) courses. As part of being a TA for these courses, we have to grade between 30 and 50 homeworks every two weeks or so: four problem sets per eight week terms. For example, I now have to grade 37 homeworks:&lt;/p&gt;
+      <description>&lt;p&gt;For the past year and a half 
+ (TA) for the Statistical Methods in Public Health I to IV (140.621 to 140.624) courses. As part of being a TA for these courses, we have to grade between 30 and 50 homeworks every two weeks or so: four problem sets per eight week terms. For example, I now have to grade 37 homeworks:&lt;/p&gt;
 &lt;center&gt;
 &lt;a href=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/list-to-grade.png&#34;&gt;&lt;img src=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/list-to-grade.png&#34; alt=&#34;HWs to grade&#34; style=&#34;width: 400px;&#34;/&gt;&lt;/a&gt;
 &lt;/center&gt;
 &lt;p&gt;These courses have been polished over time and the instructors do a great job organizing the TA group. For every problem set that we have to grade, we are given a full answer key that is later published in the course site so all the students can access it. As TAs we also receive general grading comments from the instructor; typically a two page document describing the key points that we should expect the students to be able to answer.&lt;/p&gt;
 &lt;p&gt;As part of the general grading comments, we are asked to give feedback beyond checkmarks such as &amp;ldquo;good job&amp;rdquo;. When the student completely misses the answer, we can simply refer them to the answer key: if they miss too many, we ask them to re-do the homework. Things get more complicated when the student misses part of the question and writing comments specific to that answer can get very time consuming. We can always use &amp;ldquo;More detailed discussion on results needed. See answer key.&amp;rdquo; but it can be nice for the student if we give them a hint on what they did wrong.&lt;/p&gt;
-&lt;p&gt;As a student &lt;a href=&#34;https://twitter.com/jhubiostat&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;@jhubiostat&lt;/a&gt; we agree to dedicate five hours per week to TA responsibilities. In the courses I have been a TA for, the responsibilities include getting familiar with the content, attending TA office hours (either general questions or STATA questions), attending the TA meetings, grading the exams, and grading the homeworks. It might sound like a lot, but I currently feel like I can it all done within the five hours per week. To do so, I obviously need to be efficient grading the homeworks.&lt;/p&gt;
+&lt;p&gt;As a student 
+ we agree to dedicate five hours per week to TA responsibilities. In the courses I have been a TA for, the responsibilities include getting familiar with the content, attending TA office hours (either general questions or STATA questions), attending the TA meetings, grading the exams, and grading the homeworks. It might sound like a lot, but I currently feel like I can it all done within the five hours per week. To do so, I obviously need to be efficient grading the homeworks.&lt;/p&gt;
 &lt;p&gt;Here is how I do it.&lt;/p&gt;
 &lt;h3 id=&#34;setup&#34;&gt;Setup&lt;/h3&gt;
 &lt;p&gt;Programs used:&lt;/p&gt;
 &lt;ol&gt;
-&lt;li&gt;&lt;a href=&#34;http://www.adobe.com/products/acrobatpro.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Adobe Acrobat Pro&lt;/a&gt; which I believe we can get through Hopkins for free.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;http://www.alfredapp.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alfred v2&lt;/a&gt; with &lt;a href=&#34;http://www.alfredapp.com/powerpack/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Powerpack&lt;/a&gt; purchased/installed.&lt;/li&gt;
+&lt;li&gt;
+ which I believe we can get through Hopkins for free.&lt;/li&gt;
+&lt;li&gt;
+ with 
+ purchased/installed.&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;Why Adobe Acrobat?&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;Adobe Acrobat allows you to post &amp;ldquo;stamps&amp;rdquo;. It already includes a checkmark and a red &lt;strong&gt;X&lt;/strong&gt;. I also imported some simple images I made to stamp the homework as: satisfactory, unsatisfactory, or incomplete. We have to clearly mark one of these options at the top of the graded homeworks.&lt;/li&gt;
-&lt;li&gt;Some of the PDF files we get are large, so I use the &lt;code&gt;Save as -&amp;gt; reduced size pdf&lt;/code&gt; tool from Adobe Acrobat to save space and make it easier for the course administrator to upload the graded homeworks to &lt;a href=&#34;http://courseplus.jhsph.edu/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CoursePlus&lt;/a&gt; (the tool the school uses for managing courses).&lt;/li&gt;
+&lt;li&gt;Some of the PDF files we get are large, so I use the &lt;code&gt;Save as -&amp;gt; reduced size pdf&lt;/code&gt; tool from Adobe Acrobat to save space and make it easier for the course administrator to upload the graded homeworks to 
+ (the tool the school uses for managing courses).&lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;Why &lt;a href=&#34;http://www.alfredapp.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alfred v2&lt;/a&gt;?&lt;/p&gt;
+&lt;p&gt;Why 
+?&lt;/p&gt;
 &lt;ol&gt;
-&lt;li&gt;For grading homeworks all I really need is a software that can remember my recent copy-pastes and make it easy for me to choose among them to paste them back. For example, &lt;a href=&#34;http://www.clipmenu.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ClipMenu&lt;/a&gt; can do the job.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;http://www.alfredapp.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alfred v2&lt;/a&gt; has a &lt;code&gt;Clipboard&lt;/code&gt; feature which does the above. Compared to &lt;a href=&#34;http://www.clipmenu.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ClipMenu&lt;/a&gt; it has the advantage of allowing you to search within the recent copy-pastes, making it easy to find the comment you want to paste.&lt;/li&gt;
+&lt;li&gt;For grading homeworks all I really need is a software that can remember my recent copy-pastes and make it easy for me to choose among them to paste them back. For example, 
+ can do the job.&lt;/li&gt;
+&lt;li&gt;
+ has a &lt;code&gt;Clipboard&lt;/code&gt; feature which does the above. Compared to 
+ it has the advantage of allowing you to search within the recent copy-pastes, making it easy to find the comment you want to paste.&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;If you are on Windows or Linux, there must be some programs that have this functionality.&lt;/p&gt;
 &lt;h3 id=&#34;grading-workflow&#34;&gt;Grading workflow&lt;/h3&gt;
 &lt;h4 id=&#34;most-used-comment-good-job&#34;&gt;Most used comment: Good job!&lt;/h4&gt;
 &lt;p&gt;Let me begin with a very simple case. Basically, you find a answer that is well done and you want to compliment the student for it.&lt;/p&gt;
 &lt;p&gt;In the homework I am currently grading, the students have to compute the 95 percent confidence interval for the difference in two proportions using the formula:&lt;/p&gt;
-&lt;p&gt;$$ \hat p_1 - \hat p_2 \pm 1.96 \times \sqrt{ \frac{ \hat p_1 (1 - \hat p_1)}{ n_1} + \frac{ \hat p_2 (1 - \hat p_2)}{ n_2} } $$&lt;/p&gt;
-&lt;p&gt;which leads to (0.00142, 0.00798) with the data they are using.&lt;/p&gt;
+$$ \hat p_1 - \hat p_2 \pm 1.96 \times \sqrt{ \frac{ \hat p_1 (1 - \hat p_1)}{ n_1} + \frac{ \hat p_2 (1 - \hat p_2)}{ n_2} } $$&lt;p&gt;which leads to (0.00142, 0.00798) with the data they are using.&lt;/p&gt;
 &lt;p&gt;An anonymous student (I tried to choose examples that are not identifiable) wrote an answer that has very similar numbers to those we expect. Since they included the STATA output I can recognize that they used rounded numbers (oddly only for sample 1 but not sample 2) which lead the student to slightly different values. That is not a big deal and I think it deserves the &amp;ldquo;good job!&amp;rdquo; comment. So using the &amp;ldquo;stamps&amp;rdquo;, I added a checkmark. Then I typed &amp;ldquo;Good job!&amp;rdquo; and finally, I copied it so I can paste it the next time I want to add this comment.&lt;/p&gt;
 &lt;p&gt;The image below shows the state at which I am copying the comment.&lt;/p&gt;
 &lt;center&gt;
 &lt;a href=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/goodjob1.png&#34;&gt;&lt;img src=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/goodjob1.png&#34; alt=&#34;Good job 1&#34; style=&#34;width: 500px;&#34;/&gt;&lt;/a&gt;
 &lt;/center&gt;
-&lt;p&gt;Moving on, I later found another student that has the correct answer presented in a different format. If &amp;ldquo;Good job!&amp;rdquo; is the most recent comment on my clipboard, I can simply paste it. If it is not, then I can use &lt;a href=&#34;http://www.alfredapp.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alfred v2&lt;/a&gt; to show me my recent &amp;ldquo;copies&amp;rdquo; and select &amp;ldquo;Good job!&amp;rdquo; from the list. In this case it is under &lt;code&gt;cmd + 2&lt;/code&gt;; you can also use the arrows and the return key, or the mouse. Although note that &lt;a href=&#34;http://www.alfredapp.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alfred v2&lt;/a&gt; is designed in such a way that you only have to use the keyboard to gain efficiency.&lt;/p&gt;
+&lt;p&gt;Moving on, I later found another student that has the correct answer presented in a different format. If &amp;ldquo;Good job!&amp;rdquo; is the most recent comment on my clipboard, I can simply paste it. If it is not, then I can use 
+ to show me my recent &amp;ldquo;copies&amp;rdquo; and select &amp;ldquo;Good job!&amp;rdquo; from the list. In this case it is under &lt;code&gt;cmd + 2&lt;/code&gt;; you can also use the arrows and the return key, or the mouse. Although note that 
+ is designed in such a way that you only have to use the keyboard to gain efficiency.&lt;/p&gt;
 &lt;center&gt;
 &lt;a href=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/goodjob2.png&#34;&gt;&lt;img src=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/goodjob2.png&#34; alt=&#34;Good job 2&#34; style=&#34;width: 500px;&#34;/&gt;&lt;/a&gt;
 &lt;/center&gt;
-&lt;p&gt;The end result is a green checkmark with the &amp;ldquo;Good job!&amp;rdquo; comment pasted into it. The next time I use &lt;code&gt;cmd + v&lt;/code&gt; (the regular paste shortcut in Mac), &amp;ldquo;Good job!&amp;rdquo; will be pasted. So you only really need to invoke &lt;a href=&#34;http://www.alfredapp.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alfred v2&lt;/a&gt; when you want to change comments.&lt;/p&gt;
+&lt;p&gt;The end result is a green checkmark with the &amp;ldquo;Good job!&amp;rdquo; comment pasted into it. The next time I use &lt;code&gt;cmd + v&lt;/code&gt; (the regular paste shortcut in Mac), &amp;ldquo;Good job!&amp;rdquo; will be pasted. So you only really need to invoke 
+ when you want to change comments.&lt;/p&gt;
 &lt;center&gt;
 &lt;a href=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/goodjob3.png&#34;&gt;&lt;img src=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/goodjob3.png&#34; alt=&#34;Good job 3&#34; style=&#34;width: 500px;&#34;/&gt;&lt;/a&gt;
 &lt;/center&gt;
@@ -915,11 +1076,13 @@ URL: &lt;a href=&#34;http://CRAN.R-project.org/package=knitcitations&#34;&gt;htt
 &lt;a href=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/ci2.png&#34;&gt;&lt;img src=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/ci2.png&#34; alt=&#34;CI 2&#34; style=&#34;width: 500px;&#34;/&gt;&lt;/a&gt;
 &lt;/center&gt;
 &lt;p&gt;Having copied both comments separately, I am now ready for cases where they forget to label the X axis, use the wrong confidence bands, or make both mistakes together.&lt;/p&gt;
-&lt;p&gt;Later on, I find another homework that has labels on the X axis. So instead of typing my comment, I simply invoke &lt;a href=&#34;http://www.alfredapp.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alfred v2&lt;/a&gt; and search the appropriate comment as shown below.&lt;/p&gt;
+&lt;p&gt;Later on, I find another homework that has labels on the X axis. So instead of typing my comment, I simply invoke 
+ and search the appropriate comment as shown below.&lt;/p&gt;
 &lt;center&gt;
 &lt;a href=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/ci3.png&#34;&gt;&lt;img src=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/ci3.png&#34; alt=&#34;CI 3&#34; style=&#34;width: 500px;&#34;/&gt;&lt;/a&gt;
 &lt;/center&gt;
-&lt;p&gt;If my comment list is getting long, using &lt;a href=&#34;http://www.alfredapp.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alfred v2&lt;/a&gt; I can easily search my clipboard history by typing keywords. In this particular case, I know that my comment had something to do with the &amp;ldquo;axis&amp;rdquo;, so typing it in I quickly find the comment I want to use.&lt;/p&gt;
+&lt;p&gt;If my comment list is getting long, using 
+ I can easily search my clipboard history by typing keywords. In this particular case, I know that my comment had something to do with the &amp;ldquo;axis&amp;rdquo;, so typing it in I quickly find the comment I want to use.&lt;/p&gt;
 &lt;center&gt;
 &lt;a href=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/ci4.png&#34;&gt;&lt;img src=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/ci4.png&#34; alt=&#34;CI 4&#34; style=&#34;width: 500px;&#34;/&gt;&lt;/a&gt;
 &lt;/center&gt;
@@ -928,11 +1091,15 @@ URL: &lt;a href=&#34;http://CRAN.R-project.org/package=knitcitations&#34;&gt;htt
 &lt;a href=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/ci5.png&#34;&gt;&lt;img src=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/ci5.png&#34; alt=&#34;CI 5&#34; style=&#34;width: 500px;&#34;/&gt;&lt;/a&gt;
 &lt;/center&gt;
 &lt;h3 id=&#34;alternatives&#34;&gt;Alternatives&lt;/h3&gt;
-&lt;p&gt;An alternative implementation is to create a spreadsheet where you manually save the comments you are using while grading the homework. When you want to use them, you open the spreadsheet, select the comment, manually copy it, and then you are set to paste it. Using &lt;a href=&#34;http://www.alfredapp.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alfred v2&lt;/a&gt; basically makes this a bit faster, but the key point is to save the comments in a way that you can re-use them and combine them if necessary.&lt;/p&gt;
-&lt;p&gt;If you want more pointers on this alternative, ask &lt;a href=&#34;https://twitter.com/YennyWebbV&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;@YennyWebbV&lt;/a&gt; who is an expert at it.&lt;/p&gt;
+&lt;p&gt;An alternative implementation is to create a spreadsheet where you manually save the comments you are using while grading the homework. When you want to use them, you open the spreadsheet, select the comment, manually copy it, and then you are set to paste it. Using 
+ basically makes this a bit faster, but the key point is to save the comments in a way that you can re-use them and combine them if necessary.&lt;/p&gt;
+&lt;p&gt;If you want more pointers on this alternative, ask 
+ who is an expert at it.&lt;/p&gt;
 &lt;h3 id=&#34;wrap-up&#34;&gt;Wrap up&lt;/h3&gt;
 &lt;p&gt;I hope that others find this strategy useful. In my case, I went from taking 9-11 hours to grade homeworks when I first began as a TA to grading them in 3-4 hours.&lt;/p&gt;
-&lt;p&gt;If you are interested in reading more posts from students &lt;a href=&#34;https://twitter.com/jhubiostat&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;@jhubiostat&lt;/a&gt; check out &lt;a href=&#34;http://bmorebiostat.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;bmorebiostat.com&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;If you are interested in reading more posts from students 
+ check out 
+.&lt;/p&gt;
 &lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p&gt;&amp;quot;Bmore Biostats is born!&amp;quot; by Leonardo Collado Torres at &lt;a href=&#34;http://t.co/CXVuni60gh&#34;&gt;http://t.co/CXVuni60gh&lt;/a&gt; &lt;a href=&#34;http://t.co/uIovRg1bAP&#34;&gt;pic.twitter.com/uIovRg1bAP&lt;/a&gt;&lt;/p&gt;&amp;mdash; bmorebiostats (@bmorebiostats) &lt;a href=&#34;https://twitter.com/bmorebiostats/statuses/398917966676258816&#34;&gt;November 8, 2013&lt;/a&gt;&lt;/blockquote&gt;
 &lt;script async src=&#34;//platform.twitter.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
 </description>

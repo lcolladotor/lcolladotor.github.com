@@ -5,9 +5,9 @@
     <link>https://lcolladotor.github.io/category/unam/</link>
       <atom:link href="https://lcolladotor.github.io/category/unam/index.xml" rel="self" type="application/rss+xml" />
     <description>UNAM</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Fri, 07 Mar 2025 00:00:00 +0000</lastBuildDate>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 07 Mar 2025 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://lcolladotor.github.io/media/icon_hu2b32c4ab415f12f472f73c7b0301b0d1_19400_512x512_fill_lanczos_center_3.png</url>
+      <url>https://lcolladotor.github.io/media/logo_hu_658310d2c2bab7bd.png</url>
       <title>UNAM</title>
       <link>https://lcolladotor.github.io/category/unam/</link>
     </image>
@@ -17,13 +17,25 @@
       <link>https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/</link>
       <pubDate>Fri, 07 Mar 2025 00:00:00 +0000</pubDate>
       <guid>https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/</guid>
-      <description>&lt;div class=&#34;alert alert-note&#34;&gt;
-  &lt;div&gt;
-    Notes from a second semester introductory class to the world of omics research techniques at LCG-UNAM. That is, my undergrad alma mater. Thank you for the invitation!
+      <description>&lt;div class=&#34;callout flex px-4 py-3 mb-6 rounded-md border-l-4 bg-blue-100 dark:bg-blue-900 border-blue-500&#34; 
+     data-callout=&#34;note&#34; 
+     data-callout-metadata=&#34;&#34;&gt;
+  &lt;span class=&#34;callout-icon pr-3 pt-1 text-blue-600 dark:text-blue-300&#34;&gt;
+    &lt;svg height=&#34;24&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34; viewBox=&#34;0 0 24 24&#34;&gt;&lt;path fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; stroke-width=&#34;1.5&#34; d=&#34;m16.862 4.487l1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L6.832 19.82a4.5 4.5 0 0 1-1.897 1.13l-2.685.8l.8-2.685a4.5 4.5 0 0 1 1.13-1.897zm0 0L19.5 7.125&#34;/&gt;&lt;/svg&gt;
+  &lt;/span&gt;
+  &lt;div class=&#34;callout-content dark:text-neutral-300&#34;&gt;
+    &lt;div class=&#34;callout-title font-semibold mb-1&#34;&gt;Note&lt;/div&gt;
+    &lt;div class=&#34;callout-body&#34;&gt;Notes from a second semester introductory class to the world of omics research techniques at LCG-UNAM. That is, my undergrad alma mater. Thank you for the invitation!&lt;/div&gt;
   &lt;/div&gt;
 &lt;/div&gt;
-&lt;p&gt;&lt;a href=&#34;https://bsky.app/profile/vaalarias.bsky.social&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Valentina Arias Ojeda&lt;/a&gt; is as teaching assistant for the class &amp;ldquo;Omics Research Techniques&amp;rdquo;, taught by &lt;a href=&#34;https://www.ibt.unam.mx/perfil/1596/dra-constance-genevieve-jeanne-henriette-auvynet&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Dr. Constance Auvynet&lt;/a&gt; at &lt;a href=&#34;https://www.lcg.unam.mx/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LCG-UNAM&lt;/a&gt;. They invited me to teach a class on single cell RNA-seq and spatially-resolved transcriptomics. Valentina introduced me and then I mentioned a bit of &lt;a href=&#34;https://lcolladotor.github.io/#teaching&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;my teaching history&lt;/a&gt;, starting from my first teaching experience where I made &lt;a href=&#34;https://lcolladotor.github.io/courses/Courses/B/index_en.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;a website available in both English and Spanish&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;I decided to teach today&amp;rsquo;s class as a collective &lt;a href=&#34;https://lcolladotor.github.io/bioc_team_ds/data-science-guidance-sessions.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&amp;ldquo;Data Science guidance session&amp;rdquo;&lt;/a&gt;. However, unlike a regular DSgs, we first needed to come up with a list of questions or concepts that they wanted to learn more about. Here I used a technique I learned as a teaching assistant for the 140.620 series on &lt;em&gt;Statistical Methods in Public Health&lt;/em&gt; at JHU. That is, write on the board the questions, then try to group them up into different categories. Our full list of questions was:&lt;/p&gt;
+&lt;p&gt;
+ is as teaching assistant for the class &amp;ldquo;Omics Research Techniques&amp;rdquo;, taught by 
+ at 
+. They invited me to teach a class on single cell RNA-seq and spatially-resolved transcriptomics. Valentina introduced me and then I mentioned a bit of 
+, starting from my first teaching experience where I made 
+.&lt;/p&gt;
+&lt;p&gt;I decided to teach today&amp;rsquo;s class as a collective 
+. However, unlike a regular DSgs, we first needed to come up with a list of questions or concepts that they wanted to learn more about. Here I used a technique I learned as a teaching assistant for the 140.620 series on &lt;em&gt;Statistical Methods in Public Health&lt;/em&gt; at JHU. That is, write on the board the questions, then try to group them up into different categories. Our full list of questions was:&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;RNA-seq
 &lt;ul&gt;
@@ -86,12 +98,12 @@
 
 
 &lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;&#34; srcset=&#34;
-               /2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0190_hu71111ddc9714c6f77551feb7a7f87dc4_453617_5dd53fe7bf5d6993889bbee26f9eb21a.webp 400w,
-               /2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0190_hu71111ddc9714c6f77551feb7a7f87dc4_453617_d5e974d7b9fbe5203a435264519ef2a2.webp 760w,
-               /2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0190_hu71111ddc9714c6f77551feb7a7f87dc4_453617_1200x1200_fit_q75_h2_lanczos.webp 1200w&#34;
-               src=&#34;https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0190_hu71111ddc9714c6f77551feb7a7f87dc4_453617_5dd53fe7bf5d6993889bbee26f9eb21a.webp&#34;
+  &lt;div class=&#34;flex justify-center	&#34;&gt;
+    &lt;div class=&#34;w-full&#34; &gt;
+          &lt;img alt=&#34;&#34; 
+               srcset=&#34;https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0190_hu_bacf7104c01f18bf.webp 320w, https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0190_hu_37b7d19c5436e6fb.webp 480w, https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0190_hu_f0ed5680995dfee6.webp 760w&#34;
+               sizes=&#34;(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 80vw, 760px&#34;
+               src=&#34;https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0190_hu_bacf7104c01f18bf.webp&#34;
                width=&#34;760&#34;
                height=&#34;570&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -99,28 +111,51 @@
 &lt;/p&gt;
 &lt;h2 id=&#34;rna-seq&#34;&gt;RNA-seq&lt;/h2&gt;
 &lt;script defer class=&#34;speakerdeck-embed&#34; data-slide=&#34;2&#34; data-id=&#34;2c3377401c934bb9abd859b644bb9455&#34; data-ratio=&#34;1.7772511848341233&#34; src=&#34;//speakerdeck.com/assets/embed.js&#34;&gt;&lt;/script&gt;
-&lt;p&gt;I used this slide with an image from &lt;a href=&#34;https://x.com/mikejg84&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Gandal&lt;/a&gt; et al DOI &lt;a href=&#34;https://doi.org/10.1016/j.biopsych.2020.06.005&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;10.1016/j.biopsych.2020.06.005&lt;/a&gt; that shows many types of RNA molecules. Many are mostly interested in mRNA: &lt;a href=&#34;https://en.wikipedia.org/wiki/Messenger_RNA&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;messenger RNA&lt;/a&gt;. Though other RNA molecules can be of interest, such as &lt;a href=&#34;https://en.wikipedia.org/wiki/MicroRNA&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;microRNAs&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;I used this slide with an image from 
+ et al DOI 
+ that shows many types of RNA molecules. Many are mostly interested in mRNA: 
+. Though other RNA molecules can be of interest, such as 
+.&lt;/p&gt;
 &lt;p&gt;For microarrays, I explained how they are probe-based assays where a company designs the probes, prints them on a glass screen, and how the data is generated through high resolution images (photos) of the glass screen. To do this, you have to know the gene annotation (where genes are located in the genome) in order to design the probes. Microarrays are cheaper than RNA-seq and have been used a lot for DNA genotyping, where we are interested in a set of 2.5 million or so locations in the genome that commonly vary between individuals.&lt;/p&gt;
-&lt;p&gt;RNA-seq really came to be popular or well, possible, with the advent of next generation sequencing. The idea is that you can sequence the RNA molecules in a sample and then align the sequences to the genome to know where they came from. This is more expensive than microarrays but it has the advantage that you don&amp;rsquo;t need to know the gene annotation beforehand. This is because you can align the sequences to the genome and then count how many sequences align to each gene. You can also study isoforms (transcripts), instead of genes. A quick Google search led me &lt;a href=&#34;https://biology.stackexchange.com/questions/37002/please-explain-what-a-gene-isoform-is-in-lay-terms&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt; as I wanted to show them an illustration of a gene with multiple transcripts, some of them with very small differences between them. We also looked at &lt;a href=&#34;https://www.gencodegenes.org/human/releases.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Gencode&amp;rsquo;s release history&lt;/a&gt; to highlight that the gene annotation is not static and frequently updated.&lt;/p&gt;
-&lt;p&gt;For a quick intro to next generation sequencing or high-throughput sequencing (these were synonyms in 2006 to 2011 or so), I went back to a course I taught for UNAM PhD students shortly after finishing my undergrad. From &lt;a href=&#34;https://lcolladotor.github.io/courses/PDCB-HTS.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://lcolladotor.github.io/courses/PDCB-HTS.html&lt;/a&gt;, we looked at the &lt;a href=&#34;https://lcolladotor.github.io/courses/Courses/PDCB-HTS/lectures/02_HTStech01/02_Understanding_the_Tech_01.pptx&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;slide deck for &amp;ldquo;2. Understanding the technology&amp;rdquo;&lt;/a&gt;. Particularly slides 39 to 42 where I briefly explained Illumina short read sequencing.&lt;/p&gt;
-&lt;p&gt;In relation to ribosomal RNAs, I explained the two most common RNA-seq protocols: polyA+ and ribo-depletion (RiboZeroGold). I used a &lt;a href=&#34;https://doi.org/10.1101/2024.02.09.579665&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;preprint we wrote in 2024 where Figure 1B&lt;/a&gt; shows the two RNA-seq library types but also the different RNA extraction protocols (often something people ignore).&lt;/p&gt;
+&lt;p&gt;RNA-seq really came to be popular or well, possible, with the advent of next generation sequencing. The idea is that you can sequence the RNA molecules in a sample and then align the sequences to the genome to know where they came from. This is more expensive than microarrays but it has the advantage that you don&amp;rsquo;t need to know the gene annotation beforehand. This is because you can align the sequences to the genome and then count how many sequences align to each gene. You can also study isoforms (transcripts), instead of genes. A quick Google search led me 
+ as I wanted to show them an illustration of a gene with multiple transcripts, some of them with very small differences between them. We also looked at 
+ to highlight that the gene annotation is not static and frequently updated.&lt;/p&gt;
+&lt;p&gt;For a quick intro to next generation sequencing or high-throughput sequencing (these were synonyms in 2006 to 2011 or so), I went back to a course I taught for UNAM PhD students shortly after finishing my undergrad. From 
+, we looked at the 
+. Particularly slides 39 to 42 where I briefly explained Illumina short read sequencing.&lt;/p&gt;
+&lt;p&gt;In relation to ribosomal RNAs, I explained the two most common RNA-seq protocols: polyA+ and ribo-depletion (RiboZeroGold). I used a 
+ shows the two RNA-seq library types but also the different RNA extraction protocols (often something people ignore).&lt;/p&gt;
 &lt;p&gt;&lt;a href=&#34;https://doi.org/10.1101/2024.02.09.579665&#34;&gt;&lt;img src=&#34;https://www.biorxiv.org/content/biorxiv/early/2024/04/07/2024.02.09.579665/F1.large.jpg?width=800&amp;height=600&amp;carousel=1&#34; width=&#34;600px&#34;&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Figure 1D highlights how different the data using principal components (PC1 separates library type, PC2 separates RNA extractions), and Figure 1E shows within a given RNA extraction, how genes are differentially quantified by the two library types.&lt;/p&gt;
-&lt;p&gt;For noise in RNA-seq, we looked at my &lt;a href=&#34;https://doi.org/10.1093/biostatistics/kxt053&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;derfinder&lt;/code&gt;&lt;/a&gt; PhD paper. Figure 1 actually is a reminder of how transcripts can have very small differences between them. Figure 2 has coverage curves for RNA-seq data. We used &lt;code&gt;derfinder&lt;/code&gt; when we studied human brain expression changes across age groups including prenatal samples DOI &lt;a href=&#34;https://doi.org/10.1038/nn.3898&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;10.1038/nn.3898&lt;/a&gt;. Through that work we concluded that the human brain transcriptome was incomplete. I mentioned also how polyA and RiboZeroGold data will have different coverage profiles (RiboZeroGold will show coverage for introns as some pre-mRNAs are going to be sequenced). I also described the &lt;code&gt;totalAssignedGene&lt;/code&gt; metric that &lt;a href=&#34;https://research.libd.org/SPEAQeasy/outputs.html#coldata-of-rse-objects&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;SPEAQeasy&lt;/code&gt;&lt;/a&gt; generates: the fraction of reads assigned to genes from the total number of reads that were aligned to the genome. We&amp;rsquo;ve used &lt;code&gt;totalAssignedGene&lt;/code&gt; to identify poor quality samples in some studies.&lt;/p&gt;
-&lt;p&gt;I also briefly mentioned that an advantage of RNA-seq is the possibility of assembling transcripts using tools like &lt;a href=&#34;https://ccb.jhu.edu/software/stringtie/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;StringTie&lt;/code&gt;&lt;/a&gt; developed by some of my collaborators. They ran &lt;code&gt;StringTie&lt;/code&gt; on the ~10,000 GTEx RNA-seq samples to build &lt;a href=&#34;https://ccb.jhu.edu/chess/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CHESS&lt;/a&gt;. Eventually from ~26 million transcripts they filtered the list and found ~160,000 transcripts DOI &lt;a href=&#34;https://doi.org/10.1186/s13059-023-03088-4&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;10.1186/s13059-023-03088-4&lt;/a&gt;. There are many challenges on how you decide what is a &lt;em&gt;real&lt;/em&gt; transcript versus noise. Do you trust more a transcript with 100 reads but only in one sample or a transcript with 5 reads per sample that is present in 10% of your samples?&lt;/p&gt;
+&lt;p&gt;For noise in RNA-seq, we looked at my 
+ PhD paper. Figure 1 actually is a reminder of how transcripts can have very small differences between them. Figure 2 has coverage curves for RNA-seq data. We used &lt;code&gt;derfinder&lt;/code&gt; when we studied human brain expression changes across age groups including prenatal samples DOI 
+. Through that work we concluded that the human brain transcriptome was incomplete. I mentioned also how polyA and RiboZeroGold data will have different coverage profiles (RiboZeroGold will show coverage for introns as some pre-mRNAs are going to be sequenced). I also described the &lt;code&gt;totalAssignedGene&lt;/code&gt; metric that 
+ generates: the fraction of reads assigned to genes from the total number of reads that were aligned to the genome. We&amp;rsquo;ve used &lt;code&gt;totalAssignedGene&lt;/code&gt; to identify poor quality samples in some studies.&lt;/p&gt;
+&lt;p&gt;I also briefly mentioned that an advantage of RNA-seq is the possibility of assembling transcripts using tools like 
+ developed by some of my collaborators. They ran &lt;code&gt;StringTie&lt;/code&gt; on the ~10,000 GTEx RNA-seq samples to build 
+. Eventually from ~26 million transcripts they filtered the list and found ~160,000 transcripts DOI 
+. There are many challenges on how you decide what is a &lt;em&gt;real&lt;/em&gt; transcript versus noise. Do you trust more a transcript with 100 reads but only in one sample or a transcript with 5 reads per sample that is present in 10% of your samples?&lt;/p&gt;
 &lt;p&gt;As for secondary structures in RNA, I explained how RNA-seq protocols involve a step where RNA is cut into fragments of about 300 to 500 base pairs. That&amp;rsquo;s one way to deal with RNA secondary structures. Though I don&amp;rsquo;t remember if there are other steps that help avoid issues with RNA tangling. And it might be something that we forget about: some RNAs that are more likely to fold might not be as well represented in RNA-seq data.&lt;/p&gt;
 &lt;h2 id=&#34;scrna-seq&#34;&gt;scRNA-seq&lt;/h2&gt;
 &lt;p&gt;For scRNA-seq, I used parts of this explanatory video from 10x Genomics. I paused it a few times to highlight the GEMs, the fluidics for getting cells into droplets, and how each droplet has a cell barcode (a unique DNA sequence), and there&amp;rsquo;s about 750,000 of them on a given experiment.&lt;/p&gt;
 &lt;iframe width=&#34;560&#34; height=&#34;315&#34; src=&#34;https://www.youtube.com/embed/4NAS1qTJmYA?si=pf-iNv02m9T0BLn0&#34; title=&#34;YouTube video player&#34; frameborder=&#34;0&#34; allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; allowfullscreen&gt;&lt;/iframe&gt;
 &lt;p&gt;In the end you generate DNA that you can sequence with Illumina sequencers. Actually, many other protocols are all about generating DNA for the molecules of interest, then sequencing those DNA molecules with Illumina. For example, ChIP-seq, ATAC-seq, etc.&lt;/p&gt;
 &lt;h2 id=&#34;spatially-resolved-transcriptomics&#34;&gt;Spatially resolved transcriptomics&lt;/h2&gt;
-&lt;p&gt;To explain spatially-resolved transcriptomics, I showed the students &lt;a href=&#34;https://lcolladotor.github.io/2024/05/23/humanpilot-first-spatially-resolved-transcriptomics-study-using-visium/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;my blog post&lt;/a&gt; (with English and Spanish videos) explaining the first 10x Genomics Visium paper which we wrote DOI &lt;a href=&#34;https://doi.org/10.1038/s41593-020-00787-0&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;10.1038/s41593-020-00787-0&lt;/a&gt;. I highlighted how Visium uses &amp;ldquo;spatial barcodes&amp;rdquo;, akin to the scRNA-seq barcodes we saw previously. These DNA sequences label the nearly 5,000 spots present on a Visium slide. Here&amp;rsquo;s a short 10x Genomics intro to Visium video.&lt;/p&gt;
+&lt;p&gt;To explain spatially-resolved transcriptomics, I showed the students 
+ (with English and Spanish videos) explaining the first 10x Genomics Visium paper which we wrote DOI 
+. I highlighted how Visium uses &amp;ldquo;spatial barcodes&amp;rdquo;, akin to the scRNA-seq barcodes we saw previously. These DNA sequences label the nearly 5,000 spots present on a Visium slide. Here&amp;rsquo;s a short 10x Genomics intro to Visium video.&lt;/p&gt;
 &lt;iframe width=&#34;560&#34; height=&#34;315&#34; src=&#34;https://www.youtube.com/embed/VwNk4d-0RJc?si=poZAaCY3VmjHQIZA&#34; title=&#34;YouTube video player&#34; frameborder=&#34;0&#34; allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; allowfullscreen&gt;&lt;/iframe&gt;
-&lt;p&gt;For the tissue we were studying (human brain DLPFC), we found that each Visium spot contained on average 3 cells. With spatial omics you find how cells are grouped spatially, which can be informative unlike what we obtain with scRNA-seq (individual cell expression profiles with no spatial information) or bulk RNA-seq (like blending together a bunch of cells and getting the overall mean expression profile). Spot deconvolution, which we benchmarked a bit at DOI &lt;a href=&#34;https://doi.org/10.1126/science.adh1938&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;10.1126/science.adh1938&lt;/a&gt;, and bulk RNA-seq deconvolution which we&amp;rsquo;ve also benchmarked at DOI &lt;a href=&#34;https://doi.org/10.1101/2024.02.09.579665&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;10.1101/2024.02.09.579665&lt;/a&gt;, are some computational methods that allow integrating multiple flavors of RNA-seq together. Dai et al also wrote a really nice benchmark paper for second generation bulk RNA-seq deconvolution methods using scRNA-seq data as the reference: DOI &lt;a href=&#34;https://doi.org/10.1126/sciadv.adh2588&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;10.1126/sciadv.adh2588&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;For the tissue we were studying (human brain DLPFC), we found that each Visium spot contained on average 3 cells. With spatial omics you find how cells are grouped spatially, which can be informative unlike what we obtain with scRNA-seq (individual cell expression profiles with no spatial information) or bulk RNA-seq (like blending together a bunch of cells and getting the overall mean expression profile). Spot deconvolution, which we benchmarked a bit at DOI 
+, and bulk RNA-seq deconvolution which we&amp;rsquo;ve also benchmarked at DOI 
+, are some computational methods that allow integrating multiple flavors of RNA-seq together. Dai et al also wrote a really nice benchmark paper for second generation bulk RNA-seq deconvolution methods using scRNA-seq data as the reference: DOI 
+.&lt;/p&gt;
 &lt;p&gt;I also highlighted how with bulk RNA-seq some LIBD datasets have 80 million paired-end reads of 100 base-pairs each (as about $1,000 USD per sample). Ultimately, the read length (in base pairs) multiplied by the number of reads determines how much money you are doing to spend sequencing. 10x Genomics recommends 50,000 reads per cell for scRNA-seq or per spot for Visium. A Visium capture area has 5,000 spots, aka, that&amp;rsquo;s 250 million reads per Visium capture area. You do spend about 2,000 to 2,500 USD per Visium capture area just for Illumina sequencing without including other 10x Genomics reagents. Also, the options you have per cell or per spot are limited as you went from 80 million reads to 50 thousand (a 1,600x reduction!). So scRNA-seq and Visium are much more sparse than bulk RNA-seq. Some scRNA-seq protocols are also 3&amp;rsquo; biased, meaning that you only sequence the 3&amp;rsquo; end of the RNA molecules. Some have developed ways of quantifying transcripts despited these biases, but it&amp;rsquo;s still an active area of research. Overall though, the data generation costs for each assay sometimes determines what assays one can use. However, if others have shared relevant data, then you can re-use that data and don&amp;rsquo;t have to generate all yourself.&lt;/p&gt;
-&lt;p&gt;In terms of the best methods for RNA-seq sequencing and associated assays, I mentioned that one way to check this is by looking at the valuation of these companies and their stock prices. These companies frequently acquire smaller companies, sue each other, etc. Some of them have been impacted by recent trade wars, for example &lt;a href=&#34;https://www.reuters.com/business/healthcare-pharmaceuticals/china-bans-imports-illuminas-gene-sequencers-2025-03-04/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;em&gt;China bans imports of Illumina&amp;rsquo;s gene sequencers right after Trump tariff action&lt;/em&gt;&lt;/a&gt;. This was partially done because two genomics Chinese companies were accused by the US on grounds of national security. Overall, Illumina and 10x Genomics are among the biggest players in the field. There are other large companies, and many small ones (20 or so employees), some of which aim to be acquired by the big ones.&lt;/p&gt;
+&lt;p&gt;In terms of the best methods for RNA-seq sequencing and associated assays, I mentioned that one way to check this is by looking at the valuation of these companies and their stock prices. These companies frequently acquire smaller companies, sue each other, etc. Some of them have been impacted by recent trade wars, for example 
+. This was partially done because two genomics Chinese companies were accused by the US on grounds of national security. Overall, Illumina and 10x Genomics are among the biggest players in the field. There are other large companies, and many small ones (20 or so employees), some of which aim to be acquired by the big ones.&lt;/p&gt;
 &lt;h2 id=&#34;data-analysis&#34;&gt;Data Analysis&lt;/h2&gt;
-&lt;p&gt;I&amp;rsquo;ll see these same second semester students a year from now when they take the fourth semester class on introduction to RNA-seq data analysis with R and &lt;a href=&#34;https://bioconductor.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bioconductor&lt;/a&gt; that &lt;a href=&#34;https://lcolladotor.github.io/rnaseq_LCG-UNAM_2025/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;I&amp;rsquo;ve taught the last five years&lt;/a&gt;. As a quick teaser, I mentioned that Bioconductor is a great repository of open source software for the analysis of high throughput biological data: microrrays 23 or so years ago and nowdays scRNA-seq and spatial omics. It&amp;rsquo;s also mandatory to write user guides (vignette documents) on all Bioconductor software. This makes it much easier to learn how to use the software and it&amp;rsquo;s a distinctive factor that separates Bioconductor from other software repositories.&lt;/p&gt;
+&lt;p&gt;I&amp;rsquo;ll see these same second semester students a year from now when they take the fourth semester class on introduction to RNA-seq data analysis with R and 
+ that 
+. As a quick teaser, I mentioned that Bioconductor is a great repository of open source software for the analysis of high throughput biological data: microrrays 23 or so years ago and nowdays scRNA-seq and spatial omics. It&amp;rsquo;s also mandatory to write user guides (vignette documents) on all Bioconductor software. This makes it much easier to learn how to use the software and it&amp;rsquo;s a distinctive factor that separates Bioconductor from other software repositories.&lt;/p&gt;
 &lt;p&gt;From my team&amp;rsquo;s recent TL DR (too long, did not read) presentation I showed a few slides.&lt;/p&gt;
 &lt;blockquote class=&#34;bluesky-embed&#34; data-bluesky-uri=&#34;at://did:plc:h7p2smbyfobkpcs7dbgvhmeh/app.bsky.feed.post/3lhz4wurwpc2n&#34; data-bluesky-cid=&#34;bafyreiarms7jqajwka2ebetelb5pz2f5waen6rxqsdndezhoqezxvrciwq&#34;&gt;&lt;p lang=&#34;en&#34;&gt;Check our recent video &amp;quot;[2025-01-29] R/Bioconductor-powered Team Data Science: TLDR version 2025&amp;quot;
 youtu.be/alL-g2roXxM
@@ -132,9 +167,14 @@ youtu.be/alL-g2roXxM
 &lt;script defer class=&#34;speakerdeck-embed&#34; data-slide=&#34;12&#34; data-id=&#34;21f0f91a68b14806a2f489a371f29e94&#34; data-ratio=&#34;1.7772511848341233&#34; src=&#34;//speakerdeck.com/assets/embed.js&#34;&gt;&lt;/script&gt;
 &lt;p&gt;Analyzing that data can be computationally demanding in terms of requiring GPUs and/or high-memory compute nodes.&lt;/p&gt;
 &lt;script defer class=&#34;speakerdeck-embed&#34; data-slide=&#34;18&#34; data-id=&#34;21f0f91a68b14806a2f489a371f29e94&#34; data-ratio=&#34;1.7772511848341233&#34; src=&#34;//speakerdeck.com/assets/embed.js&#34;&gt;&lt;/script&gt;
-&lt;p&gt;Ultimately, there can be a need to uniformly process publicly available RNA-seq data to democratize access to this data such that researchers without access to high performant compute environments are also able to analyze these valuable datasets. I worked on this through the &lt;code&gt;recount2&lt;/code&gt; and &lt;code&gt;recount3&lt;/code&gt; DOI &lt;a href=&#34;https://doi.org/10.1186/s13059-021-02533-6&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;10.1186/s13059-021-02533-6&lt;/a&gt; projects. I&amp;rsquo;ll teach them more about this next year.&lt;/p&gt;
+&lt;p&gt;Ultimately, there can be a need to uniformly process publicly available RNA-seq data to democratize access to this data such that researchers without access to high performant compute environments are also able to analyze these valuable datasets. I worked on this through the &lt;code&gt;recount2&lt;/code&gt; and &lt;code&gt;recount3&lt;/code&gt; DOI 
+ projects. I&amp;rsquo;ll teach them more about this next year.&lt;/p&gt;
 &lt;h2 id=&#34;miscellaneous&#34;&gt;Miscellaneous&lt;/h2&gt;
-&lt;p&gt;I ended with highlighting the resources from the &lt;a href=&#34;https://comunidadbioinfo.github.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Community of Bioinformatics Software Developers (CDSB in Spanish)&lt;/a&gt; and the &lt;a href=&#34;https://research.libd.org/rstatsclub/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LIBD RStats Club&lt;/a&gt;. There students can find videos from full week-long workshops such as the &lt;a href=&#34;https://www.youtube.com/playlist?list=PLwa0ZAE6DJg6j0QEgtgzQwi5xsz6po22E&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;2021 scRNA-seq analysis course&lt;/a&gt; and many other videos from &lt;a href=&#34;https://docs.google.com/spreadsheets/d/1is8dZSd0FZ9Qi1Zvq1uRhm-P1McnJRd_zxdAfCRoMfA/edit?usp=sharing&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LIBD RStats Club schedule&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;I ended with highlighting the resources from the 
+ and the 
+. There students can find videos from full week-long workshops such as the 
+ and many other videos from 
+.&lt;/p&gt;
 &lt;p&gt;I also highlighted how one has to spend work hours trying to learn new methods instead of relying on doing so on your free time. Finally, I highlighted how I like to learn in public. How sharing what you know can be helpful not just to others, but yourself.&lt;/p&gt;
 &lt;p&gt;
 
@@ -153,21 +193,28 @@ youtu.be/alL-g2roXxM
 
 
 &lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;&#34; srcset=&#34;
-               /2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0191_huea4d5e1bf37601b02eaf78149c4e05e8_681547_2c7abc2441dc53d652026159ddfb81d7.webp 400w,
-               /2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0191_huea4d5e1bf37601b02eaf78149c4e05e8_681547_380ee9b7747031b755568ab8e3eb9e04.webp 760w,
-               /2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0191_huea4d5e1bf37601b02eaf78149c4e05e8_681547_1200x1200_fit_q75_h2_lanczos.webp 1200w&#34;
-               src=&#34;https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0191_huea4d5e1bf37601b02eaf78149c4e05e8_681547_2c7abc2441dc53d652026159ddfb81d7.webp&#34;
+  &lt;div class=&#34;flex justify-center	&#34;&gt;
+    &lt;div class=&#34;w-full&#34; &gt;
+          &lt;img alt=&#34;&#34; 
+               srcset=&#34;https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0191_hu_cf31e6ddc5ce02b0.webp 320w, https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0191_hu_f2e51633089829b.webp 480w, https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0191_hu_973f0244abcc949e.webp 760w&#34;
+               sizes=&#34;(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 80vw, 760px&#34;
+               src=&#34;https://lcolladotor.github.io/2025/03/07/teaching-omics-methods-to-lcg-unam-students/images/IMG_0191_hu_cf31e6ddc5ce02b0.webp&#34;
                width=&#34;760&#34;
                height=&#34;570&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;/p&gt;
-&lt;p&gt;It&amp;rsquo;s always great to be back at LCG-UNAM, my undergrad alma mater. I also enjoy interacting with current students. Here I&amp;rsquo;m with Valentina and &lt;a href=&#34;https://bsky.app/profile/bernardochombo.bsky.social&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bernardo&lt;/a&gt;, both of whom are working as teaching assistants and finishing their third year. Next up is their final year which is a research year. I&amp;rsquo;m looking forward to learning about that they end up choosing to work on and to witness their careers flourish.&lt;/p&gt;
-&lt;div class=&#34;alert alert-note&#34;&gt;
-  &lt;div&gt;
-    &lt;a href=&#34;https://www.one-tab.com/page/qrgMQDQbQ9-BGSsmPIyvrA&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Here are all the links that I showed in class today&lt;/a&gt;.
+&lt;p&gt;It&amp;rsquo;s always great to be back at LCG-UNAM, my undergrad alma mater. I also enjoy interacting with current students. Here I&amp;rsquo;m with Valentina and 
+, both of whom are working as teaching assistants and finishing their third year. Next up is their final year which is a research year. I&amp;rsquo;m looking forward to learning about that they end up choosing to work on and to witness their careers flourish.&lt;/p&gt;
+&lt;div class=&#34;callout flex px-4 py-3 mb-6 rounded-md border-l-4 bg-blue-100 dark:bg-blue-900 border-blue-500&#34; 
+     data-callout=&#34;note&#34; 
+     data-callout-metadata=&#34;&#34;&gt;
+  &lt;span class=&#34;callout-icon pr-3 pt-1 text-blue-600 dark:text-blue-300&#34;&gt;
+    &lt;svg height=&#34;24&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34; viewBox=&#34;0 0 24 24&#34;&gt;&lt;path fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; stroke-width=&#34;1.5&#34; d=&#34;m16.862 4.487l1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L6.832 19.82a4.5 4.5 0 0 1-1.897 1.13l-2.685.8l.8-2.685a4.5 4.5 0 0 1 1.13-1.897zm0 0L19.5 7.125&#34;/&gt;&lt;/svg&gt;
+  &lt;/span&gt;
+  &lt;div class=&#34;callout-content dark:text-neutral-300&#34;&gt;
+    &lt;div class=&#34;callout-title font-semibold mb-1&#34;&gt;Note&lt;/div&gt;
+    &lt;div class=&#34;callout-body&#34;&gt;.&lt;/div&gt;
   &lt;/div&gt;
 &lt;/div&gt;
 </description>
@@ -178,43 +225,66 @@ youtu.be/alL-g2roXxM
       <link>https://lcolladotor.github.io/2024/11/11/genomics-scientists-from-and-in-mexico-community-building/</link>
       <pubDate>Mon, 11 Nov 2024 00:00:00 +0000</pubDate>
       <guid>https://lcolladotor.github.io/2024/11/11/genomics-scientists-from-and-in-mexico-community-building/</guid>
-      <description>&lt;p&gt;I recently gave a remote seminar presentation for the &lt;em&gt;Applications of Genomics 2024-2025&lt;/em&gt; course organized by &lt;a href=&#34;https://www.ccg.unam.mx/maria-esperanza-martinez-romero/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Esperanza Martínez Romero&lt;/a&gt; and &lt;a href=&#34;https://bsky.app/profile/alezayas.bsky.social&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alejandra Zayas Del Moral&lt;/a&gt;. The idea was to talk about my career and showcase some recent research work from my team.&lt;/p&gt;
+      <description>&lt;p&gt;I recently gave a remote seminar presentation for the &lt;em&gt;Applications of Genomics 2024-2025&lt;/em&gt; course organized by 
+ and 
+. The idea was to talk about my career and showcase some recent research work from my team.&lt;/p&gt;
 &lt;blockquote class=&#34;bluesky-embed&#34; data-bluesky-uri=&#34;at://did:plc:h7p2smbyfobkpcs7dbgvhmeh/app.bsky.feed.post/3laendxnqny22&#34; data-bluesky-cid=&#34;bafyreih4kzmmr5v5bg2d2jg57rwqg67krxl3yg6kahgp5ndrvhhazoi6iu&#34;&gt;&lt;p lang=&#34;en&#34;&gt;A week ago I had the privilege to present to #LCG-UNAM students as part of the Aplicaciones de la Genómica course by Esperanza Martínez and @alezayas.bsky.social
-&lt;p&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=a_Ip&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;www.youtube.com/watch?v=a_Ip&lt;/a&gt;&amp;hellip; (in Spanish 🇲🇽)
+&lt;p&gt;
+&amp;hellip; (in Spanish 🇲🇽)
 🛝 speakerdeck.com/lcolladotor/&amp;hellip;&lt;/p&gt;
 &lt;p&gt;#DeconvoBuddies @bioconductor.bsky.social #RStats&lt;br&gt;&lt;br&gt;&lt;a href=&#34;https://bsky.app/profile/did:plc:h7p2smbyfobkpcs7dbgvhmeh/post/3laendxnqny22?ref_src=embed&#34;&gt;[image or embed]&lt;/a&gt;&lt;/p&gt;— 🇲🇽 Leonardo Collado-Torres (&lt;a href=&#34;https://bsky.app/profile/did:plc:h7p2smbyfobkpcs7dbgvhmeh?ref_src=embed&#34;&gt;@lcolladotor.bsky.social&lt;/a&gt;) &lt;a href=&#34;https://bsky.app/profile/did:plc:h7p2smbyfobkpcs7dbgvhmeh/post/3laendxnqny22?ref_src=embed&#34;&gt;November 7, 2024 at 11:07 AM&lt;/a&gt;&lt;/blockquote&gt;&lt;script async src=&#34;https://embed.bsky.app/static/embed.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;&lt;/p&gt;
-&lt;p&gt;But I also wanted to take the opportunity to talk about the importance of community building and relying on the support from your communities as you advance in your career. I&amp;rsquo;m from the third class of LCG-UNAM undergraduate program on Genomic Sciences from the National Autonomous University of Mexico (UNAM) and graduated in 2009 (see &lt;a href=&#34;https://lcolladotor.github.io/2018/11/06/a-knot-of-threads-from-cshl-to-lcg-unam-to-aldo-barrientos-to-diversity-scholarship-opportunities/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;my timeline blog post&lt;/a&gt; for more details). That means that we didn&amp;rsquo;t have as many people to look up to as you do now. Here&amp;rsquo;s a short extract of how I relayed some of this to the students at the end of my seminar.&lt;/p&gt;
+&lt;p&gt;But I also wanted to take the opportunity to talk about the importance of community building and relying on the support from your communities as you advance in your career. I&amp;rsquo;m from the third class of LCG-UNAM undergraduate program on Genomic Sciences from the National Autonomous University of Mexico (UNAM) and graduated in 2009 (see 
+ for more details). That means that we didn&amp;rsquo;t have as many people to look up to as you do now. Here&amp;rsquo;s a short extract of how I relayed some of this to the students at the end of my seminar.&lt;/p&gt;
 &lt;iframe width=&#34;560&#34; height=&#34;315&#34; src=&#34;https://www.youtube.com/embed/OVMw0k6AydA?si=-km8P5ei3SfBSeyC&#34; title=&#34;YouTube video player&#34; frameborder=&#34;0&#34; allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; allowfullscreen&gt;&lt;/iframe&gt;
 &lt;p&gt;Note that if you don&amp;rsquo;t speak Spanish, YouTube can auto-translate the captions to your language of choice ^^.&lt;/p&gt;
 &lt;h2 id=&#34;lcgej-unam-network&#34;&gt;LCG(EJ)-UNAM network&lt;/h2&gt;
-&lt;p&gt;Let&amp;rsquo;s say that you are a current student and want to tap into the LCG(EJ)-UNAM network. Well, the &lt;a href=&#34;https://www.lcg.unam.mx/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LCG-UNAM&lt;/a&gt; and &lt;a href=&#34;https://lcgej.unam.mx/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LCG-EJ-UNAM&lt;/a&gt; network is actually not that easy to find 😔.&lt;/p&gt;
+&lt;p&gt;Let&amp;rsquo;s say that you are a current student and want to tap into the LCG(EJ)-UNAM network. Well, the 
+ and 
+ network is actually not that easy to find 😔.&lt;/p&gt;
 &lt;p&gt;Note that the two sibling undergrad programs are actually run by different people, both from UNAM. I personally consider them to be part of the same group (particularly from an international lens) as I think that diving them is not helpful. Though I understand that each program has specific areas they want to emphasize, different funding issues, and different challenges they face.&lt;/p&gt;
 &lt;h3 id=&#34;emails&#34;&gt;Emails&lt;/h3&gt;
 &lt;p&gt;Ok, so maybe one way to get in touch with others is via email. For LCG-UNAM there&amp;rsquo;s a mailing list for everyone, but that only includes &lt;code&gt;@lcg.unam.mx&lt;/code&gt; emails which many alumni don&amp;rsquo;t check/use anymore. For LCG-EJ-UNAM I&amp;rsquo;ve been told that there&amp;rsquo;s no mailing list.&lt;/p&gt;
 &lt;p&gt;For each class in LCG-UNAM there&amp;rsquo;s also another mailing list, but well, they have the same issue of only including &lt;code&gt;@lcg.unam.mx&lt;/code&gt; emails.&lt;/p&gt;
-&lt;p&gt;During the lead to &lt;a href=&#34;https://www.lcg.unam.mx/international-symposium-for-the-20th-anniversary-of-the-bachelors-program-in-genomic-sciences-lcg-unam/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LCG20 celebrations&lt;/a&gt; (20 year anniversary of LCG-UNAM), a Google Sheet was spread around where people wrote down their name, class, and email. So I&amp;rsquo;ve also used that email list (many of which are &lt;code&gt;@gmail.com&lt;/code&gt; accounts) too. There are 130 emails listed here (some with typos!).&lt;/p&gt;
+&lt;p&gt;During the lead to 
+ (20 year anniversary of LCG-UNAM), a Google Sheet was spread around where people wrote down their name, class, and email. So I&amp;rsquo;ve also used that email list (many of which are &lt;code&gt;@gmail.com&lt;/code&gt; accounts) too. There are 130 emails listed here (some with typos!).&lt;/p&gt;
 &lt;h3 id=&#34;facebook&#34;&gt;Facebook&lt;/h3&gt;
-&lt;p&gt;LCG-UNAM alumni have set up a &lt;a href=&#34;https://www.facebook.com/groups/21720863576&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;private Facebook group&lt;/a&gt;. It currently has 355 members. I see that some members are LCG-EJ-UNAM alumni, so I believe that both programs are welcome there. This is probably the one resource most people use when trying to ask for help or share opportunities. However, many don&amp;rsquo;t use Facebook anymore, so I wonder how many of the members are actually active. It does have the benefit of being a private group, unlike other social media platforms. So I think that this Facebook group will continue to be one of the main ways to get in touch with LCG(EJ)-UNAM alumni.&lt;/p&gt;
+&lt;p&gt;LCG-UNAM alumni have set up a 
+. It currently has 355 members. I see that some members are LCG-EJ-UNAM alumni, so I believe that both programs are welcome there. This is probably the one resource most people use when trying to ask for help or share opportunities. However, many don&amp;rsquo;t use Facebook anymore, so I wonder how many of the members are actually active. It does have the benefit of being a private group, unlike other social media platforms. So I think that this Facebook group will continue to be one of the main ways to get in touch with LCG(EJ)-UNAM alumni.&lt;/p&gt;
 &lt;h3 id=&#34;slack&#34;&gt;Slack&lt;/h3&gt;
-&lt;p&gt;As you might know, &lt;a href=&#34;https://lcolladotor.github.io/2018/06/19/using-slack-for-academic-departmental-communication/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;I&amp;rsquo;m a big fan of Slack for communicating for work&lt;/a&gt;. Yet, as far as I know, there&amp;rsquo;s no LCG(EJ)-UNAM Slack workspace. However, as co-founder of the &lt;a href=&#34;https://comunidadbioinfo.github.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Community of Bioinformatics Software Developers&lt;/a&gt;, I&amp;rsquo;ve been encouraging people to join us at the &lt;a href=&#34;https://join.slack.com/t/comunidadbioinfo/shared_invite/zt-8lsvpm84-Fne1W0hadk6cpjgJS17Tnw&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CDSB Slack workspace&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;As you might know, 
+. Yet, as far as I know, there&amp;rsquo;s no LCG(EJ)-UNAM Slack workspace. However, as co-founder of the 
+, I&amp;rsquo;ve been encouraging people to join us at the 
+.&lt;/p&gt;
 &lt;p&gt;One way I do so is by asking students from the LCG and LCG-EJ courses I have taught to join the CDSB Slack where I set up a channel for the course and communicate with them through it. Then once the course is over, they are part of the CDSB Slack and can network with others there. This Slack workspace isn&amp;rsquo;t as active as I would like it to be, but well, it&amp;rsquo;s a start. It currently has 396 members on the &lt;code&gt;#general&lt;/code&gt; channel.&lt;/p&gt;
 &lt;h3 id=&#34;xtwitter-and-now-bluesky&#34;&gt;X/Twitter and now Bluesky&lt;/h3&gt;
 &lt;p&gt;During my courses I have also encouraged students to create a Twitter account to be able to network with other scientists at large, get their name out there, and meet people who can help them along the way. Maybe indirectly, just by sharing interesting resources. Maybe directly, by asking each other questions and then possibly meeting up in person later on. Some LCG-UNAM alumni historically were very active on Twitter.&lt;/p&gt;
 &lt;h2 id=&#34;bluesky-has-taken-off&#34;&gt;Bluesky has taken off&lt;/h2&gt;
-&lt;p&gt;However, X/Twitter isn&amp;rsquo;t what it used to be. In recent weeks, the open-source alternative &lt;a href=&#34;https://bsky.app/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bluesky&lt;/a&gt; has taken off. In 2023 you had to get a code to join, which made it really unfeasible to get students to join or the community at large. But things are different now at the end of 2024 and Bluesky has really taken off lately. One of the reasons is starter packs, which allow anyone to recommend up to 150 accounts that others might want to follow.&lt;/p&gt;
-&lt;p&gt;One personal reason why I had still being using X/Twitter was because I felt that my community of genomics scientists trained in Mexico, working in Mexico, or helping train Mexicans wasn&amp;rsquo;t represented in Bluesky. I appreciate that I was included in the &lt;a href=&#34;https://bsky.app/profile/jeremy-data.bsky.social/post/3l6x3gmsxqe2z&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&amp;ldquo;RStats Starter Pack&amp;rdquo;&lt;/a&gt; by &lt;a href=&#34;https://bsky.app/profile/jeremy-data.bsky.social&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Jeremy Allen&lt;/a&gt;, which has really helped with my visibility. As I&amp;rsquo;d like to make the full switch to Bluesky, I&amp;rsquo;m using my new found visibility to try to encourage others to make the switch as well.&lt;/p&gt;
+&lt;p&gt;However, X/Twitter isn&amp;rsquo;t what it used to be. In recent weeks, the open-source alternative 
+ has taken off. In 2023 you had to get a code to join, which made it really unfeasible to get students to join or the community at large. But things are different now at the end of 2024 and Bluesky has really taken off lately. One of the reasons is starter packs, which allow anyone to recommend up to 150 accounts that others might want to follow.&lt;/p&gt;
+&lt;p&gt;One personal reason why I had still being using X/Twitter was because I felt that my community of genomics scientists trained in Mexico, working in Mexico, or helping train Mexicans wasn&amp;rsquo;t represented in Bluesky. I appreciate that I was included in the 
+ by 
+, which has really helped with my visibility. As I&amp;rsquo;d like to make the full switch to Bluesky, I&amp;rsquo;m using my new found visibility to try to encourage others to make the switch as well.&lt;/p&gt;
 &lt;h2 id=&#34;genomics-scientists-trainedworking-in-mexico-&#34;&gt;Genomics scientists trained/working in Mexico 🇲🇽&lt;/h2&gt;
-&lt;p&gt;To try to implement my wishes, I created &lt;a href=&#34;https://go.bsky.app/5bWBN5V&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;a Bluesky starter pack&lt;/a&gt;. The name is limited to 50 characters, but well, I wanted to make it broad in a sense: anyone who has been trained in Mexico, works in Mexico (don&amp;rsquo;t need to be a Mexican citizen), or has helped train Mexicans within the genomics scientific domain.&lt;/p&gt;
+&lt;p&gt;To try to implement my wishes, I created 
+. The name is limited to 50 characters, but well, I wanted to make it broad in a sense: anyone who has been trained in Mexico, works in Mexico (don&amp;rsquo;t need to be a Mexican citizen), or has helped train Mexicans within the genomics scientific domain.&lt;/p&gt;
 &lt;p&gt;&lt;a href=&#34;https://go.bsky.app/5bWBN5V&#34;&gt;&lt;img src=&#34;images/Genomics_scientists_trained_working_in_Mexico_Share_Card.png&#34; alt=&#34;QR code for the starter pack&#34; width=&#34;300px&#34;/&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;This definition definitely includes LCG-UNAM and LCG-EJ-UNAM members, but also CDSB, &lt;a href=&#34;https://www.redmexicanadebioinformatica.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;RMB&lt;/a&gt;, and &lt;a href=&#34;https://www.nnb.unam.mx/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;NNB-UNAM&lt;/a&gt; workshops alumni. Plus scientists working or involved with &lt;a href=&#34;https://www.ccg.unam.mx/en/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CCG-UNAM&lt;/a&gt;, &lt;a href=&#34;https://www.ibt.unam.mx/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;IBt-UNAM&lt;/a&gt;, &lt;a href=&#34;https://bsky.app/profile/liigh-unam.bsky.social&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LIIGH-UNAM&lt;/a&gt;, among other institutions. Yes, UNAM is highly prevalent right now for many reasons, but one of them being that I was trained at LCG-UNAM and thus know more about that network right now.&lt;/p&gt;
+&lt;p&gt;This definition definitely includes LCG-UNAM and LCG-EJ-UNAM members, but also CDSB, 
+, and 
+ workshops alumni. Plus scientists working or involved with 
+, 
+, 
+, among other institutions. Yes, UNAM is highly prevalent right now for many reasons, but one of them being that I was trained at LCG-UNAM and thus know more about that network right now.&lt;/p&gt;
 &lt;h2 id=&#34;getting-people-to-join-bluesky&#34;&gt;Getting people to join Bluesky&lt;/h2&gt;
 &lt;p&gt;At first I found close to 30 Bluesky accounts for the starter pack. Most of them I knew of already since we had been sharing Bluesky codes via WhatsApp and other media in 2023 to try to get people to join Bluesky. To get more, I wrote about the starter pack to the &lt;code&gt;@lcg.unam.mx&lt;/code&gt; mailing list, the list of 130 LCG alumni emails, as well as posted about it on Facebook, X/Twitter, CDSB Slack, and LinkedIn. And of course, Bluesky itself.&lt;/p&gt;
-&lt;p&gt;But I know that a mass message like that is only going to get so much attention. So I applied a thing I learned from &lt;a href=&#34;https://bsky.app/profile/areyesq.bsky.social&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alejandro Reyes&lt;/a&gt; while working together in the first years of CDSB&amp;rsquo;s existence. That is, contact people directly.&lt;/p&gt;
-&lt;p&gt;I contacted 147 X accounts via DM and 9 via public posts from people I follow on X/Twitter. I also emailed all the organizers of &lt;a href=&#34;https://rladiesmx.netlify.app/en/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;RLadiesMX&lt;/a&gt; since I think that it would be great for them to also join Bluesky. I also need to contact the communities listed at on my &lt;a href=&#34;https://lcolladotor.github.io/jhustatcomputing/posts/25-python-for-r-users/#community&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;JHU Statistical Computing course website&lt;/a&gt;. I also texted some via WhatsApp since they have Bluesky accounts that are inactive, and thus I cannot add them to the starter pack.&lt;/p&gt;
+&lt;p&gt;But I know that a mass message like that is only going to get so much attention. So I applied a thing I learned from 
+ while working together in the first years of CDSB&amp;rsquo;s existence. That is, contact people directly.&lt;/p&gt;
+&lt;p&gt;I contacted 147 X accounts via DM and 9 via public posts from people I follow on X/Twitter. I also emailed all the organizers of 
+ since I think that it would be great for them to also join Bluesky. I also need to contact the communities listed at on my 
+. I also texted some via WhatsApp since they have Bluesky accounts that are inactive, and thus I cannot add them to the starter pack.&lt;/p&gt;
 &lt;img src=&#34;images/Screenshot 2024-11-11 at 1.31.16 PM.png&#34; alt=&#34;JHU stat computing community building screenshot&#34; width=&#34;500px&#34;/&gt;
 &lt;p&gt;I&amp;rsquo;d say that between a third to a half of them have replied so far. Many ask: &lt;em&gt;What&amp;rsquo;s Bluesky?&lt;/em&gt;. Others had heard about it about but had no invitation code to join in 2023 and didn&amp;rsquo;t know that you no longer need a code. Others are hesitant to start an account in a new social media platform. But most are eager to join and soon after have created their Bluesky account (some even had one that I missed!).&lt;/p&gt;
 &lt;p&gt;Currently we have 77 accounts listed on the starter pack out of the max 150. I&amp;rsquo;ll probably have to make a part 2, or maybe even a part 3 starter pack later down the road. But well, I&amp;rsquo;m excited to see more of us join Bluesky. After all, I want our voices to be heard and it&amp;rsquo;s hard to do so if we are not in the conversation to begin with.&lt;/p&gt;
-&lt;p&gt;Just one weekend of time can make a huge different in community building. But well, once you get the ball moving a bit, it&amp;rsquo;s up to the community to take it from there. I&amp;rsquo;m excited to see where this goes and how we can help each other out in the future 🙌🏽 🇲🇽 🧬 ^_^.&lt;/p&gt;
+&lt;p&gt;Just one weekend of time can make a huge different in community building. But well, once you get the ball moving a bit, it&amp;rsquo;s up to the community to take it from there. I&amp;rsquo;m excited to see where this goes and how we can help each other out in the future 🙌🏽 🇲🇽 🧬 &lt;sup&gt;_&lt;/sup&gt;.&lt;/p&gt;
 </description>
     </item>
     
@@ -223,18 +293,24 @@ youtu.be/alL-g2roXxM
       <link>https://lcolladotor.github.io/2019/02/28/cdsbmexico-remember-to-apply-for-bioc2019-travel-scholarships/</link>
       <pubDate>Thu, 28 Feb 2019 00:00:00 +0000</pubDate>
       <guid>https://lcolladotor.github.io/2019/02/28/cdsbmexico-remember-to-apply-for-bioc2019-travel-scholarships/</guid>
-      <description>&lt;p&gt;&lt;em&gt;This blog post was first published at the &lt;a href=&#34;https://comunidadbioinfo.github.io/post/cdsbmexico-remember-to-apply-for-bioc2019-travel-scholarships/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CDSBMexico website&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
-&lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p lang=&#34;en&#34; dir=&#34;ltr&#34;&gt;&lt;a href=&#34;https://x.com/hashtag/CDSBMexico?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#CDSBMexico&lt;/a&gt;: remember to apply for BioC2019 travel scholarships!!&lt;br&gt;&lt;br&gt;Due date is March 15th&lt;a href=&#34;https://t.co/iegG0qQzwu&#34;&gt;https://t.co/iegG0qQzwu&lt;/a&gt;&lt;br&gt;&lt;br&gt;Let us help you! Here we give you some ideas 💡We can also give you feedback via Slack ✅&lt;a href=&#34;https://x.com/hashtag/rstats?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#rstats&lt;/a&gt; &lt;a href=&#34;https://x.com/hashtag/bioconductor?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#bioconductor&lt;/a&gt; &lt;a href=&#34;https://x.com/Bioconductor?ref_src=twsrc%5Etfw&#34;&gt;@Bioconductor&lt;/a&gt; &lt;a href=&#34;https://x.com/hashtag/bioc2019?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#bioc2019&lt;/a&gt; &lt;a href=&#34;https://x.com/hashtag/diversity?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#diversity&lt;/a&gt; &lt;a href=&#34;https://x.com/hashtag/LatAm?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#LatAm&lt;/a&gt; &lt;a href=&#34;https://x.com/hashtag/rstatsES?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#rstatsES&lt;/a&gt; &lt;a href=&#34;https://t.co/EORg8d2Qxj&#34;&gt;pic.twitter.com/EORg8d2Qxj&lt;/a&gt;&lt;/p&gt;&amp;mdash; ComunidadBioInfo (@CDSBMexico) &lt;a href=&#34;https://x.com/CDSBMexico/status/1101339389395943424?ref_src=twsrc%5Etfw&#34;&gt;March 1, 2019&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src=&#34;https://platform.x.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
-&lt;p&gt;About 10 months ago &lt;a href=&#34;http://lcolladotor.github.io/2018/04/19/latin-american-r-bioconductor-developers-workshop-2018/#.XHiaE1NKg0o&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;we announced our plans&lt;/a&gt; to start a new community of R/Bioconductor developers in Mexico and Latin America. The National Bioinformatics Node (&lt;a href=&#34;http://www.nnb.unam.mx/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;NNB-UNAM&lt;/a&gt; in Spanish) &lt;a href=&#34;http://congresos.nnb.unam.mx/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;has organized workshops&lt;/a&gt; in bioinformatics and R since 2006 and more frequently since 2010. Last year, 2018, there were &lt;a href=&#34;http://congresos.nnb.unam.mx/TIB2018/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;five simultaneous one week workshops&lt;/a&gt;:&lt;/p&gt;
+      <description>&lt;p&gt;&lt;em&gt;This blog post was first published at the 
+.&lt;/em&gt;&lt;/p&gt;
+&lt;blockquote class=&#34;twitter-tweet&#34; data-dnt=&#34;true&#34;&gt;&lt;a href=&#34;https://twitter.com/CDSBMexico/status/1101339389395943424&#34;&gt;View this post by @CDSBMexico on X&lt;/a&gt;&lt;/blockquote&gt;
+&lt;p&gt;About 10 months ago 
+ to start a new community of R/Bioconductor developers in Mexico and Latin America. The National Bioinformatics Node (
+ in Spanish) 
+ in bioinformatics and R since 2006 and more frequently since 2010. Last year, 2018, there were 
+:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Introduction to R and RStudio&lt;/li&gt;
 &lt;li&gt;Exploratory data analysis (EDA) of biological data with R&lt;/li&gt;
 &lt;li&gt;EDA of RNA-seq data and differential expression studies&lt;/li&gt;
 &lt;li&gt;Genome assembly and annotation from high-throughput sequencing data&lt;/li&gt;
-&lt;li&gt;And our &lt;a href=&#34;http://congresos.nnb.unam.mx/TIB2018/r-bioconductor-developers-workshop-2018/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;em&gt;Latin American R/Bioconductor Developers Workshop&lt;/em&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;And our 
+&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Overall it was a success as described in &lt;a href=&#34;https://comunidadbioinfo.github.io/post/a-recap-of-cdsb-2018-the-start-of-a-community/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;em&gt;A recap of CDSB 2018: the start of a community&lt;/em&gt;&lt;/a&gt;. However, we are not done yet! 💪🏽As we have stated several times, our goal is to turn R users into developers and to increase the representation of Mexicans and Latin Americans at other R events.&lt;/p&gt;
+&lt;p&gt;Overall it was a success as described in 
+. However, we are not done yet! 💪🏽As we have stated several times, our goal is to turn R users into developers and to increase the representation of Mexicans and Latin Americans at other R events.&lt;/p&gt;
 &lt;h3 id=&#34;bioc2019&#34;&gt;BioC2019&lt;/h3&gt;
 &lt;p&gt;
 
@@ -253,14 +329,18 @@ youtu.be/alL-g2roXxM
 
 
 &lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://bioconductor.org/images/logo_bioconductor.gif&#34; alt=&#34;&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;div class=&#34;flex justify-center	&#34;&gt;
+    &lt;div class=&#34;w-full&#34; &gt;&lt;img src=&#34;http://bioconductor.org/images/logo_bioconductor.gif&#34; alt=&#34;&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;/p&gt;
-&lt;p&gt;The one R event that we followed as a guide last year is the Bioconductor yearly meeting, or &lt;em&gt;BioC&lt;/em&gt;. This year, &lt;a href=&#34;https://bioc2019.bioconductor.org/index&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;BioC2019&lt;/a&gt; will be held during June 24 to 27 at New York City in the United States. If you are an academic the registration fee is 300 USD prior to May 24th. As of today (Feb 28th), a round trip from Mexico City on June 23 to 28th is about 320-410 USD&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. The &lt;a href=&#34;https://bioc2019.bioconductor.org/travel-accommodations&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;accommodation options listed&lt;/a&gt; start at 118 USD plus tax a night. As you can see, these numbers add up fairly fast which is a limiting factor for scientists from Mexico (and Latin American in general) to attend &lt;em&gt;BioC2019&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;The one R event that we followed as a guide last year is the Bioconductor yearly meeting, or &lt;em&gt;BioC&lt;/em&gt;. This year, 
+ will be held during June 24 to 27 at New York City in the United States. If you are an academic the registration fee is 300 USD prior to May 24th. As of today (Feb 28th), a round trip from Mexico City on June 23 to 28th is about 320-410 USD&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. The 
+ start at 118 USD plus tax a night. As you can see, these numbers add up fairly fast which is a limiting factor for scientists from Mexico (and Latin American in general) to attend &lt;em&gt;BioC2019&lt;/em&gt;.&lt;/p&gt;
 &lt;h3 id=&#34;travel-scholarships&#34;&gt;Travel scholarships&lt;/h3&gt;
-&lt;p&gt;However, we want to remind you that there are travel scholarships available! And we, &lt;a href=&#34;https://comunidadbioinfo.github.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;em&gt;CDSB&lt;/em&gt;&lt;/a&gt;, want to help you! 🙌🏽&lt;/p&gt;
-&lt;p&gt;All the details about the travel scholarship and different types of submission proposals are available on the &lt;a href=&#34;https://bioc2019.bioconductor.org/call-for-abstracts&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;BioC2019&lt;/a&gt; website. But let us summarize the process for you.&lt;/p&gt;
+&lt;p&gt;However, we want to remind you that there are travel scholarships available! And we, 
+, want to help you! 🙌🏽&lt;/p&gt;
+&lt;p&gt;All the details about the travel scholarship and different types of submission proposals are available on the 
+ website. But let us summarize the process for you.&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;You have to apply for either a &lt;strong&gt;talk&lt;/strong&gt;, &lt;strong&gt;poster&lt;/strong&gt; or &lt;strong&gt;workshop&lt;/strong&gt;.&lt;/li&gt;
 &lt;li&gt;You need a professional website, GitHub profile or your CV to be available online.&lt;/li&gt;
@@ -271,26 +351,36 @@ youtu.be/alL-g2roXxM
 &lt;li&gt;What do you hope to get out of the conference?&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;For a talk or poster proposal you have a maximum of 300 words while workshop proposals involve filling out a template.&lt;/p&gt;
-&lt;p&gt;This is quite a bit of work, but the payoff is immense! You will compete for the opportunity to travel basically for free: free registration and hotel, plus $500 for travel expenses. This can be a career changing opportunity as it was &lt;a href=&#34;https://speakerdeck.com/lcolladotor/cdsbmexico&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;the case for L. Collado-Torres (see his keynote slides)&lt;/a&gt; and others.&lt;/p&gt;
+&lt;p&gt;This is quite a bit of work, but the payoff is immense! You will compete for the opportunity to travel basically for free: free registration and hotel, plus $500 for travel expenses. This can be a career changing opportunity as it was 
+ and others.&lt;/p&gt;
 &lt;h3 id=&#34;get-started-on-your-scholarship-application&#34;&gt;Get started on your scholarship application!&lt;/h3&gt;
 &lt;p&gt;We know that many of us have a tendency to do things at the last minute. However, we hope 🙏🏽
 that you start your application materials as soon as you can. Remember that the deadline is &lt;strong&gt;March 15th&lt;/strong&gt; and &lt;strong&gt;no exceptions&lt;/strong&gt; are made.&lt;/p&gt;
 &lt;h4 id=&#34;website&#34;&gt;Website&lt;/h4&gt;
-&lt;p&gt;If you don’t have a professional website, we recommend that you make one following &lt;a href=&#34;https://www.emilyzabor.com/tutorials/rmarkdown_websites_tutorial.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Emily Zabor’s tutorial&lt;/a&gt;. This is the tutorial that one of your fellow CDSBMexico 2018 attendees used to create his website: &lt;a href=&#34;https://joseaia.github.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;joseaia.github.io&lt;/a&gt;. Alternatively, check out the &lt;a href=&#34;https://leanpub.com/universities/courses/jhu/cbds-intro-r&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Chromebook Data Science: intro to R course (available for free if you can’t afford it)&lt;/a&gt; which includes a lesson that walks you through this process.&lt;/p&gt;
+&lt;p&gt;If you don’t have a professional website, we recommend that you make one following 
+. This is the tutorial that one of your fellow CDSBMexico 2018 attendees used to create his website: 
+. Alternatively, check out the 
+ which includes a lesson that walks you through this process.&lt;/p&gt;
 &lt;h4 id=&#34;bioconductor-project-participation&#34;&gt;Bioconductor project participation&lt;/h4&gt;
-&lt;p&gt;Next, we know that each of you worked at least in one R package during CDSBMexico 2018 such as &lt;a href=&#34;https://comunidadbioinfo.github.io/post/r-gene-regulatory-interaction-formulator-for-inquiring-networks/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;rGriffin (check the blog post)&lt;/a&gt;. Maybe you even submitted your package to Bioconductor. At least, you met and interacted with longtime Bioconductor members such as Martin Morgan and Benilton Carvalho. Since then, you might have worked on other R packages, shiny applications, etc. You might have also answered questions on the Bioconductor support website, reported bugs or opened issues in existing packages, joined the developers mailing list, joined the Bioconductor Slack workspace, etc. Ultimately, you could potentially present a poster or give a talk about the package you worked on last summer, but you’ll need to coordinate with your team members and/or lab principal investigator.&lt;/p&gt;
+&lt;p&gt;Next, we know that each of you worked at least in one R package during CDSBMexico 2018 such as 
+. Maybe you even submitted your package to Bioconductor. At least, you met and interacted with longtime Bioconductor members such as Martin Morgan and Benilton Carvalho. Since then, you might have worked on other R packages, shiny applications, etc. You might have also answered questions on the Bioconductor support website, reported bugs or opened issues in existing packages, joined the developers mailing list, joined the Bioconductor Slack workspace, etc. Ultimately, you could potentially present a poster or give a talk about the package you worked on last summer, but you’ll need to coordinate with your team members and/or lab principal investigator.&lt;/p&gt;
 &lt;h4 id=&#34;benefitting-from-bioc2019&#34;&gt;Benefitting from BioC2019&lt;/h4&gt;
 &lt;p&gt;As for what you hope to get out of the conference, well, we will remind you that BioC has different workshops that can help you advance your R skills and knowledge. Furthermore, there’ll be scientific talks from excellent bioinformatics researchers. Then, once you return from the conference, you can spread the knowledge you acquired in a variety of ways: implementing it on your work, teaching at your local university or research institute, participating in the Bioconductor community (Slack, the support website, contributing an R package, etc), presenting at a local R meetup, and participating in other forums. You can also benefit personally from attending the conference by networking with other users and developers that will attend it. From it, you might start new collaborations, find about graduate school programs, find potential postdoc advisors, among other opportunities. Hey, you might help us out with future CDSBMexico events!&lt;/p&gt;
 &lt;h4 id=&#34;cdsbmexico-hands-on-help&#34;&gt;CDSBMexico hands on help&lt;/h4&gt;
-&lt;p&gt;If you need help directly, please get in touch with us via the CDSBMexico Slack workspace. If you either don’t remember the Slack workspace or you couldn’t attend CDSBMexico 2018, please get in touch with us via Twitter at &lt;a href=&#34;https://twitter.com/CDSBMexico&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;twitter.com/CDSBMexico&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;If you need help directly, please get in touch with us via the CDSBMexico Slack workspace. If you either don’t remember the Slack workspace or you couldn’t attend CDSBMexico 2018, please get in touch with us via Twitter at 
+.&lt;/p&gt;
 &lt;p&gt;We understand that not many will be able to attend BioC2019, so keep an eye open for CDSBMexico 2019! We are hoping to announce our plans soon.&lt;/p&gt;
 &lt;h3 id=&#34;acknowledgments&#34;&gt;Acknowledgments&lt;/h3&gt;
 &lt;p&gt;This blog post was made possible thanks to:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://bioconductor.org/packages/3.17/BiocStyle&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;BiocStyle&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Oles_2023&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bioconductor.org/packages/BiocStyle&#39;&gt;Oleś, 2023&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=blogdown&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;blogdown&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Xie_2017&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bookdown.org/yihui/blogdown/&#39;&gt;Xie, Hill, and Thomas, 2017&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=knitcitations&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;knitcitations&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Boettiger_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=knitcitations&#39;&gt;Boettiger, 2021&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=sessioninfo&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;sessioninfo&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Wickham_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=sessioninfo&#39;&gt;Wickham, Chang, Flight, Müller et al., 2021&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Oles_2023&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bioconductor.org/packages/BiocStyle&#39;&gt;Oleś, 2023&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Xie_2017&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bookdown.org/yihui/blogdown/&#39;&gt;Xie, Hill, and Thomas, 2017&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Boettiger_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=knitcitations&#39;&gt;Boettiger, 2021&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Wickham_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=sessioninfo&#39;&gt;Wickham, Chang, Flight, Müller et al., 2021&lt;/a&gt;)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
 &lt;p&gt;
@@ -390,7 +480,8 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;hr&gt;
 &lt;ol&gt;
 &lt;li id=&#34;fn:1&#34;&gt;
-&lt;p&gt;Using &lt;a href=&#34;https://www.google.com/flights&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Google flights&lt;/a&gt; for the search.&amp;#160;&lt;a href=&#34;#fnref:1&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Using 
+ for the search.&amp;#160;&lt;a href=&#34;#fnref:1&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
 &lt;/div&gt;
@@ -404,8 +495,11 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
       <guid>https://lcolladotor.github.io/2018/11/06/a-knot-of-threads-from-cshl-to-lcg-unam-to-aldo-barrientos-to-diversity-scholarship-opportunities/</guid>
       <description>&lt;p&gt;I can’t tell you how many times I’ve started to write this post in my mind since May 2018. Today I’m finally typing it on the computer. This will be a rather long post that ties in several threads. I’ll talk about Cold Spring Harbor’s Biology of Genomes conference and its relationship to my undergrad in Mexico. I’ll also introduce you to Aldo Barrientos (1987-2011) who was was my undergrad classmate. Then I’ll tell you about myself and how regardless of your situation, privileged or not, you should ask for help and get to know the people around you. Finally, I want to highlight that many other Mexican researchers are doing great work and would love to be invited to talk about their work. Or simply, the opportunity to compete for scholarships and grants.&lt;/p&gt;
 &lt;h3 id=&#34;cshl-and-lcg-unam&#34;&gt;CSHL and LCG-UNAM&lt;/h3&gt;
-&lt;p&gt;This past May I was selected to give a talk at &lt;a href=&#34;http://meetings.cshl.edu/Genome18&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Biology of Genomes 2018&lt;/a&gt; (BOG) at &lt;a href=&#34;https://www.cshl.edu/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cold Spring Harbor Laboratory&lt;/a&gt; (CSHL). This was my first time being there and I had plenty of time to reflect before my talk&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. For me, attending BOG was like a dream come true so I was blown away when I was selected to present at BOG.&lt;/p&gt;
-&lt;p&gt;I first heard about the BOG conference when I was studying my undergrad in Mexico at &lt;a href=&#34;http://www.lcg.unam.mx/es/about&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LCG-UNAM&lt;/a&gt;. My class has a history with the conference too. Basically, part of the class was meeting to discuss what optional courses to create for our fourth year, and well, some miscommunication happened among us. This created a rift in the group and was one of my motivations for focusing on communication as well as giving back. The former lead to me being elected as class president and the latter lead to me volunteering to teach R courses later on my undergrad&lt;sup id=&#34;fnref:2&#34;&gt;&lt;a href=&#34;#fn:2&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;2&lt;/a&gt;&lt;/sup&gt;.&lt;/p&gt;
+&lt;p&gt;This past May I was selected to give a talk at 
+ (BOG) at 
+ (CSHL). This was my first time being there and I had plenty of time to reflect before my talk&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. For me, attending BOG was like a dream come true so I was blown away when I was selected to present at BOG.&lt;/p&gt;
+&lt;p&gt;I first heard about the BOG conference when I was studying my undergrad in Mexico at 
+. My class has a history with the conference too. Basically, part of the class was meeting to discuss what optional courses to create for our fourth year, and well, some miscommunication happened among us. This created a rift in the group and was one of my motivations for focusing on communication as well as giving back. The former lead to me being elected as class president and the latter lead to me volunteering to teach R courses later on my undergrad&lt;sup id=&#34;fnref:2&#34;&gt;&lt;a href=&#34;#fn:2&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;2&lt;/a&gt;&lt;/sup&gt;.&lt;/p&gt;
 &lt;p&gt;As BOG18 went underway, some of my fellow junior presenters started their talks by mentioning why CSHL was special to them. Following their cue, I wrote some notes just before my presentation.&lt;/p&gt;
 &lt;img src=&#34;http://lcolladotor.github.io/post/2018-11-06-a-knot-of-threads-from-cshl-to-lcg-unam-to-aldo-barrientos-to-diversity-scholarship-opportunities_files/2018-11-06%2021.21.51.jpg&#34; width=&#34;400&#34; /&gt;
 &lt;p&gt;I really wanted to give a shoutout to all my LCG-UNAM classmates. I also thought of Aldo Barrientos and how it could have been him at BOG. This got me nervous, but I really wanted to do it. I also wanted this to be short and professional. You can see how it turned out for yourself&lt;sup id=&#34;fnref:3&#34;&gt;&lt;a href=&#34;#fn:3&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;3&lt;/a&gt;&lt;/sup&gt;.&lt;/p&gt;
@@ -416,15 +510,18 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;p&gt;Aldo came from a low income family in Mexico: I believe that his father was a construction worker&lt;sup id=&#34;fnref:4&#34;&gt;&lt;a href=&#34;#fn:4&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;4&lt;/a&gt;&lt;/sup&gt;. He was smart and advanced through school successfully. He took the entry exam for LCG-UNAM like many people did in 2005. Eventually only around 10-15 percent of the applicants were admitted to this undergrad program. The school was free (25 Mexican cents per year), but it involved relocating to a new city. UNAM has some scholarship programs, but they are not enough. Aldo found a way like he always did. For example, he sold candy and juice to his classmates during lunch break. For reasons that I don’t remember, Aldo didn’t complete his undergrad in 2009 but was about to in 2011.&lt;/p&gt;
 &lt;p&gt;I remember Aldo as a very joyful person who was always smiling and joking with the rest of us. He had the &lt;em&gt;best&lt;/em&gt; dancing skills of anyone at my undergrad. He proved them time and time again, for example winning a dance contest at a party in my house and wearing the Pumas UNAM puma costume in our graduation party and dancing with everyone.&lt;/p&gt;
 &lt;img src=&#34;http://lcolladotor.github.io/post/2018-11-06-a-knot-of-threads-from-cshl-to-lcg-unam-to-aldo-barrientos-to-diversity-scholarship-opportunities_files/goyo.jpg&#34; width=&#34;400&#34; /&gt;
-&lt;p&gt;&lt;a href=&#34;https://sk.pinterest.com/pin/170714642102216698/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Image source&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;
+&lt;/p&gt;
 &lt;p&gt;His path was cut abruptly in 2011. He was stabbed multiple times while waiting for someone. We all knew about this. It’s still unclear to me how everything happened in the following months. But I remember being told that he tried seeing a doctor before going back to his home. One day in 2011, we all started to learn about how grave his situation had turned. I didn’t know what to do&lt;sup id=&#34;fnref:5&#34;&gt;&lt;a href=&#34;#fn:5&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;5&lt;/a&gt;&lt;/sup&gt; and I talked to David Romero, director (dean?) of CCG-UNAM back then. He guided me and others and we were trying to coordinate ways to help Aldo, but by the time we got to his home it was too late. I regret that we weren’t able to help Aldo earlier.&lt;/p&gt;
 &lt;p&gt;I still have some emails from 2011 when we were talking about doing something to honour him. We never did as a class, though LCG-UNAM did acknowledge him. Maybe one day we will do an event to remember him.&lt;/p&gt;
 &lt;p&gt;Aldo faced more challenges that myself and other classmates. Yet I believe that he would have kept solving them one by one; he would have gotten his undergrad degree and had he chosen to stay in academia, then present his research findings at conferences like BOG.&lt;/p&gt;
 &lt;h3 id=&#34;privileged-yes-entitled-no&#34;&gt;Privileged yes, entitled no&lt;/h3&gt;
 &lt;p&gt;Thinking about Aldo made reflect also on who has been around in my own path, who has helped me and how grateful I am to them. Undoubtedly I’ve had an easier path than others including Aldo. That is, I’ve been privileged.&lt;/p&gt;
-&lt;p&gt;Still, even with my privileged position it has been a hard fought battle to get to where I am now. I think that a mistake others do is that they assume that they are entitled to something given their privilege instead of working for that thing. This can apply to visas and the like where you still &lt;a href=&#34;http://lcolladotor.github.io/2018/09/19/problems-with-an-article-from-the-baltimore-sun-covering-dr-mahoney-steel-s-immigration-issues/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;have to apply for them in time&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Still, even with my privileged position it has been a hard fought battle to get to where I am now. I think that a mistake others do is that they assume that they are entitled to something given their privilege instead of working for that thing. This can apply to visas and the like where you still 
+.&lt;/p&gt;
 &lt;p&gt;Along my way I have hesitated many times what to do and have sought guidance from others. Also along my way, I’ve tried to get to know others in my surroundings. Now that I look back I realize that many people were at my position or in junior positions have kept working towards their career goals and advanced in them. So, if you can, get to know others and learn from them. They could be the future Full Professors with Tenure, future Senior Software Engineers or other titles you look up to.&lt;/p&gt;
-&lt;p&gt;Here’s an incomplete version of my timeline (&lt;a href=&#34;https://lcolladotor.github.io/misc/timeline.pdf&#34;&gt;PDF version&lt;/a&gt;). I think that it’s pretty hard to list everyone who has helped you along the way. For example, I’m not mentioning my Ph.D. classmates from whom I learned many things. But it will give you a more detailed picture of the amount of people that have helped me.&lt;/p&gt;
+&lt;p&gt;Here’s an incomplete version of my timeline (
+). I think that it’s pretty hard to list everyone who has helped you along the way. For example, I’m not mentioning my Ph.D. classmates from whom I learned many things. But it will give you a more detailed picture of the amount of people that have helped me.&lt;/p&gt;
 &lt;p&gt;
 
 
@@ -442,8 +539,8 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 
 
 &lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://lcolladotor.github.io/post/2018-11-06-a-knot-of-threads-from-cshl-to-lcg-unam-to-aldo-barrientos-to-diversity-scholarship-opportunities_files/timeline.png&#34; alt=&#34;&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;div class=&#34;flex justify-center	&#34;&gt;
+    &lt;div class=&#34;w-full&#34; &gt;&lt;img src=&#34;http://lcolladotor.github.io/post/2018-11-06-a-knot-of-threads-from-cshl-to-lcg-unam-to-aldo-barrientos-to-diversity-scholarship-opportunities_files/timeline.png&#34; alt=&#34;&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;/p&gt;
 &lt;h3 id=&#34;invite-lcg-unam-alumni&#34;&gt;Invite LCG-UNAM alumni&lt;/h3&gt;
@@ -451,40 +548,51 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;p&gt;Taken from my timeline, here are a few that I mentioned there (links are to their Twitter profiles):&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;a href=&#34;https://twitter.com/mariaGTAC&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Maria Gutierrez-Arcelus&lt;/a&gt;: LCG-UNAM; Ph.D. at University of Geneva Medical School; Postdoc Harvard University&lt;/p&gt;
+&lt;p&gt;
+: LCG-UNAM; Ph.D. at University of Geneva Medical School; Postdoc Harvard University&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;a href=&#34;https://twitter.com/mgschiavon&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Mariana Gómez-Schiavon&lt;/a&gt;: Ph.D. Duke University; postdoc UCSF&lt;/p&gt;
+&lt;p&gt;
+: Ph.D. Duke University; postdoc UCSF&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;a href=&#34;https://twitter.com/sur_hp&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Sur Herrera-Paredes&lt;/a&gt;: Ph.D. University of North Carolina; postdoc Standford&lt;/p&gt;
+&lt;p&gt;
+: Ph.D. University of North Carolina; postdoc Standford&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;a href=&#34;https://twitter.com/malacopa_genome&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Fernando Rabanal Mor&lt;/a&gt;: Ph.D. Gregor Mendel Institute; postdoc MPI for Developmental Biology&lt;/p&gt;
+&lt;p&gt;
+: Ph.D. Gregor Mendel Institute; postdoc MPI for Developmental Biology&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;a href=&#34;https://twitter.com/caralvar88&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Carlos Vargas&lt;/a&gt;: Winter Genomics, MS and Ph.D. Universitat de Valencia&lt;/p&gt;
+&lt;p&gt;
+: Winter Genomics, MS and Ph.D. Universitat de Valencia&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;a href=&#34;https://twitter.com/RanitaRed&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Mariana Reyes&lt;/a&gt;: MS and Ph.D. Universitat de Valencia&lt;/p&gt;
+&lt;p&gt;
+: MS and Ph.D. Universitat de Valencia&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;a href=&#34;https://twitter.com/kazenojigoku&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Atahualpa Castillo&lt;/a&gt;: Ph.D. and postdoc University of Bath&lt;/p&gt;
+&lt;p&gt;
+: Ph.D. and postdoc University of Bath&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Jimena Mónzon (Ph.D. Univeristy of Bath; Oxford’s Parkinson Disease Centre Career Development Fellow)&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;a href=&#34;https://twitter.com/licloona1487&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alejandra Zayas&lt;/a&gt;: Ph.D. IBT-UNAM&lt;/p&gt;
+&lt;p&gt;
+: Ph.D. IBT-UNAM&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;a href=&#34;https://twitter.com/AV_GonzalezS&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Adriana Verenisse Gonzalez Sandoval&lt;/a&gt;: Ph.D. University of Bath; postdoc Stanford&lt;/p&gt;
+&lt;p&gt;
+: Ph.D. University of Bath; postdoc Stanford&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;a href=&#34;https://twitter.com/daniela_oaks&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Daniela Robles&lt;/a&gt;: Ph.D. Wellcome Trust Sanger Institute; Faculty LIIGH-UNAM&lt;/p&gt;
+&lt;p&gt;
+: Ph.D. Wellcome Trust Sanger Institute; Faculty LIIGH-UNAM&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;a href=&#34;https://twitter.com/lbolanos68&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Luis Bolaños&lt;/a&gt;: Ph.D. CCG-UNAM; postdoc Oregon State University&lt;/p&gt;
+&lt;p&gt;
+: Ph.D. CCG-UNAM; postdoc Oregon State University&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Rodrigo García: MS and Ph.D. Universitat de Valencia&lt;/p&gt;
@@ -496,22 +604,28 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;p&gt;Gianella Garcia Hughes: Ph.D. UT Southwestern&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;a href=&#34;https://twitter.com/garbanyo&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Adrian Cantú&lt;/a&gt;: LCG-UNAM; MS IBT-UNAM; INMEGEN; Ph.D. San Diego State University&lt;/p&gt;
+&lt;p&gt;
+: LCG-UNAM; MS IBT-UNAM; INMEGEN; Ph.D. San Diego State University&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;a href=&#34;https://twitter.com/yinayiyi&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Ana Georgina (Yina) Cobian&lt;/a&gt;: MS IBT-UNAM, Ph.D. San Diego State University&lt;/p&gt;
+&lt;p&gt;
+: MS IBT-UNAM, Ph.D. San Diego State University&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;a href=&#34;https://twitter.com/fa7gen&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Fernando Riveros-McKay Aguilera&lt;/a&gt;: Winter Genomics, Ph.D. Wellcome Trust Sanger Institute&lt;/p&gt;
+&lt;p&gt;
+: Winter Genomics, Ph.D. Wellcome Trust Sanger Institute&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;a href=&#34;https://twitter.com/tatinhawk&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Martín Del Castillo Velasco Herrera&lt;/a&gt;: Winter Genomics, Ph.D. Wellcome Trust Sanger Institute&lt;/p&gt;
+&lt;p&gt;
+: Winter Genomics, Ph.D. Wellcome Trust Sanger Institute&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;a href=&#34;https://twitter.com/AleMedinaRivera&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alejandra Medina-Rivera&lt;/a&gt;: LCG-UNAM; Ph.D. CCG-UNAM; postdoc SickKids Toronto; Faculty LIIGH-UNAM&lt;/p&gt;
+&lt;p&gt;
+: LCG-UNAM; Ph.D. CCG-UNAM; postdoc SickKids Toronto; Faculty LIIGH-UNAM&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;a href=&#34;https://twitter.com/areyesq&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alejandro Reyes&lt;/a&gt;: LCG-UNAM; Ph.D. EMBL; postdoc Harvard&lt;/p&gt;
+&lt;p&gt;
+: LCG-UNAM; Ph.D. EMBL; postdoc Harvard&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Víctor Moreno Mayar: LCG-UNAM; Ph.D. and postdoc Natural History Museum of Denmark&lt;/p&gt;
@@ -520,25 +634,26 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;p&gt;José Reyes: LCG-UNAM, Ph.D. Harvard&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;For the full list of LCG-UNAM alumni, check &lt;a href=&#34;http://www.lcg.unam.mx/es/titulados&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;http://www.lcg.unam.mx/es/titulados&lt;/a&gt;. There are 257 listed as of October 25, 2018.&lt;/p&gt;
+&lt;p&gt;For the full list of LCG-UNAM alumni, check 
+. There are 257 listed as of October 25, 2018.&lt;/p&gt;
 &lt;p&gt;Everyone has their own story of breaking barriers and overcoming challenges. All of them would love the opportunity to present their work and to compete for funds to travel to conferences and do so.&lt;/p&gt;
-&lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p lang=&#34;en&#34; dir=&#34;ltr&#34;&gt;It is and for example Mexican grants cannot be used for paying memberships so we cannot easily get the discounts.&lt;/p&gt;&amp;mdash; Alejandra Medina-Rivera (@AleMedinaRivera) &lt;a href=&#34;https://x.com/AleMedinaRivera/status/1052349309818232832?ref_src=twsrc%5Etfw&#34;&gt;October 17, 2018&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src=&#34;https://platform.x.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
+&lt;blockquote class=&#34;twitter-tweet&#34; data-dnt=&#34;true&#34;&gt;&lt;a href=&#34;https://twitter.com/AleMedinaRivera/status/1052349309818232832&#34;&gt;View this post by @AleMedinaRivera on X&lt;/a&gt;&lt;/blockquote&gt;
 &lt;p&gt;To close off, here are some inspiring or thought provoking tweets:&lt;/p&gt;
-&lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p lang=&#34;en&#34; dir=&#34;ltr&#34;&gt;&amp;quot;Along with a healthy dose of luck, the key attributes needed to produce a worthy PhD thesis are a readiness to accept failure; resilience; persistence; ...and a willingness to commit to very hard work — together with curiosity and a passion for research.&amp;quot; &lt;a href=&#34;https://t.co/o62DODM3iZ&#34;&gt;https://t.co/o62DODM3iZ&lt;/a&gt;&lt;/p&gt;&amp;mdash; Mariana Gómez-Schiavon (@mgschiavon) &lt;a href=&#34;https://x.com/mgschiavon/status/1056571008662949888?ref_src=twsrc%5Etfw&#34;&gt;October 28, 2018&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src=&#34;https://platform.x.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
-&lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p lang=&#34;en&#34; dir=&#34;ltr&#34;&gt;I was told by a PhD thesis committee member that if I returned to Mexico after a postdoc I would &amp;quot;fade into mediocrity&amp;quot;. However, I did return to my home country, started my own lab, and are now well funded to investigate the genetics and genomics of cancer in Mexican patients. &lt;a href=&#34;https://t.co/9inVPvYkPj&#34;&gt;https://t.co/9inVPvYkPj&lt;/a&gt;&lt;/p&gt;&amp;mdash; Daniela Robles @daniela-oaks.bsky.social (@daniela_oaks) &lt;a href=&#34;https://x.com/daniela_oaks/status/1019597807395770368?ref_src=twsrc%5Etfw&#34;&gt;July 18, 2018&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src=&#34;https://platform.x.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
-&lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p lang=&#34;en&#34; dir=&#34;ltr&#34;&gt;Got a bad news myself today but then I got an AWESOME one from my mom! She got a 9/10 in her chemistry class, her last class to complete her high school!!! I’m so proud of her &amp;amp; how resilient she’s been! My brother &amp;amp; I couldn’t be happier, prouder &amp;amp; dying to hug her! &lt;a href=&#34;https://x.com/hashtag/nevergiveup?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#nevergiveup&lt;/a&gt;&lt;/p&gt;&amp;mdash; 🇲🇽 Leonardo Collado-Torres (@lcolladotor) &lt;a href=&#34;https://x.com/lcolladotor/status/1001985730904764417?ref_src=twsrc%5Etfw&#34;&gt;May 31, 2018&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src=&#34;https://platform.x.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
+&lt;blockquote class=&#34;twitter-tweet&#34; data-dnt=&#34;true&#34;&gt;&lt;a href=&#34;https://twitter.com/mgschiavon/status/1056571008662949888&#34;&gt;View this post by @mgschiavon on X&lt;/a&gt;&lt;/blockquote&gt;
+&lt;blockquote class=&#34;twitter-tweet&#34; data-dnt=&#34;true&#34;&gt;&lt;a href=&#34;https://twitter.com/daniela_oaks/status/1019597807395770368&#34;&gt;View this post by @daniela_oaks on X&lt;/a&gt;&lt;/blockquote&gt;
+&lt;blockquote class=&#34;twitter-tweet&#34; data-dnt=&#34;true&#34;&gt;&lt;a href=&#34;https://twitter.com/lcolladotor/status/1001985730904764417&#34;&gt;View this post by @lcolladotor on X&lt;/a&gt;&lt;/blockquote&gt;
 &lt;p&gt;In Mexico, Day of the Dead was just last week (November 2nd) and Aldo’s birthday would have been a few weeks ago on October 27th. It was time to finally write this blog post. I hope that you take something positive from it.&lt;/p&gt;
 &lt;h3 id=&#34;acknowledgments&#34;&gt;Acknowledgments&lt;/h3&gt;
 &lt;p&gt;This blog post was made possible thanks to:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://bioconductor.org/packages/3.17/BiocStyle&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;BiocStyle&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Oles_2023&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bioconductor.org/packages/BiocStyle&#39;&gt;Oleś, 2023&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=blogdown&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;blogdown&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Xie_2017&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bookdown.org/yihui/blogdown/&#39;&gt;Xie, Hill, and Thomas, 2017&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=knitcitations&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;knitcitations&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Boettiger_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=knitcitations&#39;&gt;Boettiger, 2021&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=sessioninfo&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;sessioninfo&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Wickham_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=sessioninfo&#39;&gt;Wickham, Chang, Flight, Müller et al., 2021&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Oles_2023&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bioconductor.org/packages/BiocStyle&#39;&gt;Oleś, 2023&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Xie_2017&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bookdown.org/yihui/blogdown/&#39;&gt;Xie, Hill, and Thomas, 2017&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Boettiger_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=knitcitations&#39;&gt;Boettiger, 2021&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Wickham_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=sessioninfo&#39;&gt;Wickham, Chang, Flight, Müller et al., 2021&lt;/a&gt;)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
 &lt;p&gt;
@@ -671,8 +786,7 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 ## ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 &lt;/code&gt;&lt;/pre&gt;
 &lt;h3 id=&#34;reactions-to-the-blog-post&#34;&gt;Reactions to the blog post&lt;/h3&gt;
-&lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p lang=&#34;en&#34; dir=&#34;ltr&#34;&gt;My good old friend Leo sharing very interesting experiences of his path through academic life, public university system in &lt;a href=&#34;https://x.com/hashtag/Mexico?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#Mexico&lt;/a&gt;, and remembering a very special person who taught us a ton of life lessons. &lt;a href=&#34;https://t.co/nHAiob30jn&#34;&gt;https://t.co/nHAiob30jn&lt;/a&gt;&lt;/p&gt;&amp;mdash; Luis Bolaños (@lbolanos68) &lt;a href=&#34;https://x.com/lbolanos68/status/1060038817774657536?ref_src=twsrc%5Etfw&#34;&gt;November 7, 2018&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src=&#34;https://platform.x.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
+&lt;blockquote class=&#34;twitter-tweet&#34; data-dnt=&#34;true&#34;&gt;&lt;a href=&#34;https://twitter.com/lbolanos68/status/1060038817774657536&#34;&gt;View this post by @lbolanos68 on X&lt;/a&gt;&lt;/blockquote&gt;
 &lt;div class=&#34;footnotes&#34; role=&#34;doc-endnotes&#34;&gt;
 &lt;hr&gt;
 &lt;ol&gt;
@@ -680,10 +794,13 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;p&gt;Mine was the very last one of the conference.&amp;#160;&lt;a href=&#34;#fnref:1&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li id=&#34;fn:2&#34;&gt;
-&lt;p&gt;Which then lead to my current career. See more at my &lt;a href=&#34;https://twitter.com/lcolladotor/status/1023665229882961922&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;keynote&lt;/a&gt; for the “Latin American R/BioConductor Developers Workshop 2018”.&amp;#160;&lt;a href=&#34;#fnref:2&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Which then lead to my current career. See more at my 
+ for the “Latin American R/BioConductor Developers Workshop 2018”.&amp;#160;&lt;a href=&#34;#fnref:2&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li id=&#34;fn:3&#34;&gt;
-&lt;p&gt;My scientific talk was about the BrainSeq Phase II project by the &lt;a href=&#34;https://www.libd.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Lieber Institute for Brain Development&lt;/a&gt;. It’s now available as a bioRxiv pre-print: &lt;a href=&#34;https://www.biorxiv.org/content/early/2018/09/26/426213&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;426213&lt;/a&gt;. It took a while to finish this project, which contributed to my delay in making this blog post.&amp;#160;&lt;a href=&#34;#fnref:3&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;My scientific talk was about the BrainSeq Phase II project by the 
+. It’s now available as a bioRxiv pre-print: 
+. It took a while to finish this project, which contributed to my delay in making this blog post.&amp;#160;&lt;a href=&#34;#fnref:3&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li id=&#34;fn:4&#34;&gt;
 &lt;p&gt;Previous versions of my post incorrectly said that he was a farmer.&amp;#160;&lt;a href=&#34;#fnref:4&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
@@ -815,9 +932,8 @@ nets&lt;/code&gt;&lt;/pre&gt;
 &lt;div id=&#34;acknowledgments&#34; class=&#34;section level3&#34;&gt;
 &lt;h3&gt;Acknowledgments&lt;/h3&gt;
 &lt;p&gt;Here you can find the tweet about the original blog post:&lt;/p&gt;
-&lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p lang=&#34;en&#34; dir=&#34;ltr&#34;&gt;Check our first contributed blog post: R Gene Regulatory Interaction Formulator For Inquiring Networks&lt;a href=&#34;https://t.co/9azbElGZGH&#34;&gt;https://t.co/9azbElGZGH&lt;/a&gt;&lt;br&gt;&lt;br&gt;ME Martinez-Sanchez, S Muñoz, M Carrillo, E Azpeitia, D Rosenblueth&lt;br&gt;&lt;br&gt;Thx &lt;a href=&#34;https://x.com/mt_morgan?ref_src=twsrc%5Etfw&#34;&gt;@mt_morgan&lt;/a&gt; &lt;a href=&#34;https://x.com/benilton?ref_src=twsrc%5Etfw&#34;&gt;@benilton&lt;/a&gt;!&lt;a href=&#34;https://x.com/hashtag/CDSBMexico?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#CDSBMexico&lt;/a&gt; &lt;a href=&#34;https://x.com/hashtag/TIB2018?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#TIB2018&lt;/a&gt; &lt;a href=&#34;https://x.com/hashtag/LatAmBioc18?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#LatAmBioc18&lt;/a&gt; &lt;a href=&#34;https://x.com/hashtag/rstats?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#rstats&lt;/a&gt; &lt;a href=&#34;https://x.com/hashtag/TIB?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#TIB&lt;/a&gt; &lt;a href=&#34;https://x.com/hashtag/blog?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#blog&lt;/a&gt; &lt;a href=&#34;https://t.co/TbJv37fkWQ&#34;&gt;pic.twitter.com/TbJv37fkWQ&lt;/a&gt;&lt;/p&gt;&amp;mdash; ComunidadBioInfo (@CDSBMexico) &lt;a href=&#34;https://x.com/CDSBMexico/status/1031904001833414659?ref_src=twsrc%5Etfw&#34;&gt;August 21, 2018&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src=&#34;https://platform.x.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
-
+&lt;blockquote class=&#34;twitter-tweet&#34; data-dnt=&#34;true&#34;&gt;&lt;a href=&#34;https://twitter.com/CDSBMexico/status/1031904001833414659&#34;&gt;View this post by @CDSBMexico on X&lt;/a&gt;&lt;/blockquote&gt;
+&lt;script async src=&#34;https://platform.twitter.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
 
 &lt;p&gt;This blog post was made possible thanks to:&lt;/p&gt;
 &lt;ul&gt;
@@ -943,50 +1059,80 @@ URL: &lt;a href=&#34;https://github.com/rstudio/blogdown&#34;&gt;https://github.
       <link>https://lcolladotor.github.io/2018/04/19/latin-american-r-bioconductor-developers-workshop-2018/</link>
       <pubDate>Thu, 19 Apr 2018 00:00:00 +0000</pubDate>
       <guid>https://lcolladotor.github.io/2018/04/19/latin-american-r-bioconductor-developers-workshop-2018/</guid>
-      <description>&lt;p&gt;Today I’m excited to invite you to attend the &lt;a href=&#34;https://comunidadbioinfo.github.io/post/r-bioconductor-developers-workshop-2018/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Latin American R/BioConductor Developers Workshop 2018&lt;/a&gt;! It’ll be held in Cuernavaca, Mexico from July 30th to August 3rd, 2018. You can find the &lt;a href=&#34;https://support.bioconductor.org/p/108108&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;official announcement in the Bioconductor support website&lt;/a&gt;. Let me share with you why I’m excited about this workshop.&lt;/p&gt;
+      <description>&lt;p&gt;Today I’m excited to invite you to attend the 
+! It’ll be held in Cuernavaca, Mexico from July 30th to August 3rd, 2018. You can find the 
+. Let me share with you why I’m excited about this workshop.&lt;/p&gt;
 &lt;img src=&#34;http://bioconductor.org/images/logo_bioconductor.gif&#34;&gt;
-&lt;p&gt;At &lt;a href=&#34;https://bioconductor.org/help/course-materials/2017/BioC2017/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;BioC2017&lt;/a&gt;, &lt;a href=&#34;http://alejandroreyes.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alejandro Reyes&lt;/a&gt; and I talked for a while about the low representation of Latin Americans through out the years that either of us have attended the BioC meetings&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. We wanted to see more Latin faces in person but also in the Bioconductor Support Website and among package contributors. We brainstormed for a while and a at dinner with Bioconductor core members we simply ran with our ideas: we brought up the subject and were pleasantly rewarded with support from the Bioconductor team (Alejandro did most of the convincing!). That is, if we organized a conference/workshop, they would help us by sending someone to be one of the instructors.&lt;/p&gt;
+&lt;p&gt;At 
+, 
+ and I talked for a while about the low representation of Latin Americans through out the years that either of us have attended the BioC meetings&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. We wanted to see more Latin faces in person but also in the Bioconductor Support Website and among package contributors. We brainstormed for a while and a at dinner with Bioconductor core members we simply ran with our ideas: we brought up the subject and were pleasantly rewarded with support from the Bioconductor team (Alejandro did most of the convincing!). That is, if we organized a conference/workshop, they would help us by sending someone to be one of the instructors.&lt;/p&gt;
 &lt;p&gt;Previously, Alejandro and I had already discussed why we like the Bioc meetings so much. One of the keys is that the Bioc meetings have always had events for different levels of R users. That is, you can attend the conference each year and learn something new (that’s how I got my career started). So you can progress from learning R, to mastering several R packages, to contributing R packages to Bioconductor, to brainstorming future directions for the Bioconductor project&lt;sup id=&#34;fnref:2&#34;&gt;&lt;a href=&#34;#fn:2&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;2&lt;/a&gt;&lt;/sup&gt;. Additionally, the Bioc meetings have scientific talks in the mornings so that you can learn new scientific and R developments in a single conference. We’ve seen this model adapted in other Bioc events like BiocAsia, the European Bioconductor Meeting, etc. It would be ideal if we got to that point, but we wanted to start smaller with a focus on developing R packages.&lt;/p&gt;
-&lt;p&gt;Separately, &lt;a href=&#34;https://www.linkedin.com/in/heladia-salgado-bb122954/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Heladia Salgado&lt;/a&gt;, Romualdo Zayas and others from CCG-UNAM&lt;sup id=&#34;fnref:3&#34;&gt;&lt;a href=&#34;#fn:3&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;3&lt;/a&gt;&lt;/sup&gt; and NNB-UNAM&lt;sup id=&#34;fnref:4&#34;&gt;&lt;a href=&#34;#fn:4&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;4&lt;/a&gt;&lt;/sup&gt; have organized the &lt;a href=&#34;http://congresos.nnb.unam.mx/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;“Talleres Internacionales de Bioinformática”&lt;/a&gt;&lt;sup id=&#34;fnref:5&#34;&gt;&lt;a href=&#34;#fn:5&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;5&lt;/a&gt;&lt;/sup&gt; (TIBs) for years now. Actually, I was a student in 2006 and gave a lecture in the summer 2010 event. At the TIBs they’ve had an introductory R class for a few years now where &lt;a href=&#34;https://www.linkedin.com/in/selenefernandez/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Selene Fernandez-Valverde&lt;/a&gt; and &lt;a href=&#34;http://liigh.unam.mx/amedina/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alejandra Medina-Rivera&lt;/a&gt; have participated as instructors. Among the feedback they’ve received is the desire for a more advanced R course.&lt;/p&gt;
-&lt;p&gt;Alejandro and I talked to Alejandra Medina-Rivera who shared our enthusiasm for Bioconductor. As a PI in Mexico, Alejandra knows very well how sparse are the R/Bioconductor courses that she can send her students to. By the way, Alejandra is the one who first invited me to attend BioC2008!&lt;sup id=&#34;fnref:6&#34;&gt;&lt;a href=&#34;#fn:6&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;6&lt;/a&gt;&lt;/sup&gt; We quickly started an email thread with Heladia and basically, the pieces started to fall in the right places. Heladia, Delfino Garcia-Alonso, Daniela Ledezma, Laura Gómez, Shirley Alquicira, Thalia Uranga Martínez, among others have been instrumental in organizing the workshop. Heladia, Alejandra and others also secured crucial funding from &lt;a href=&#34;http://www.ccg.unam.mx/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CCG-UNAM&lt;/a&gt; and &lt;a href=&#34;http://liigh.unam.mx/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LIIGH-UNAM&lt;/a&gt;. Together we were able to invite and get all the logistics so that &lt;a href=&#34;https://www.roswellpark.org/martin-morgan&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Martin Morgan&lt;/a&gt;, &lt;a href=&#34;http://www.heatherturner.net/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Heather Turner&lt;/a&gt;, &lt;a href=&#34;http://www.somos.unicamp.br/professores/view/4722&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Benilton Carvalho&lt;/a&gt;, Selene Fernandez-Valverde, &lt;a href=&#34;http://www.teresa-ortiz.com/eng&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;María Teresa Ortiz&lt;/a&gt; and &lt;a href=&#34;http://mastrettayanes-lab.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alicia Mastretta Yanes&lt;/a&gt; could all help us teach part of the workshop and/or present their work.&lt;/p&gt;
+&lt;p&gt;Separately, 
+, Romualdo Zayas and others from CCG-UNAM&lt;sup id=&#34;fnref:3&#34;&gt;&lt;a href=&#34;#fn:3&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;3&lt;/a&gt;&lt;/sup&gt; and NNB-UNAM&lt;sup id=&#34;fnref:4&#34;&gt;&lt;a href=&#34;#fn:4&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;4&lt;/a&gt;&lt;/sup&gt; have organized the 
+&lt;sup id=&#34;fnref:5&#34;&gt;&lt;a href=&#34;#fn:5&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;5&lt;/a&gt;&lt;/sup&gt; (TIBs) for years now. Actually, I was a student in 2006 and gave a lecture in the summer 2010 event. At the TIBs they’ve had an introductory R class for a few years now where 
+ and 
+ have participated as instructors. Among the feedback they’ve received is the desire for a more advanced R course.&lt;/p&gt;
+&lt;p&gt;Alejandro and I talked to Alejandra Medina-Rivera who shared our enthusiasm for Bioconductor. As a PI in Mexico, Alejandra knows very well how sparse are the R/Bioconductor courses that she can send her students to. By the way, Alejandra is the one who first invited me to attend BioC2008!&lt;sup id=&#34;fnref:6&#34;&gt;&lt;a href=&#34;#fn:6&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;6&lt;/a&gt;&lt;/sup&gt; We quickly started an email thread with Heladia and basically, the pieces started to fall in the right places. Heladia, Delfino Garcia-Alonso, Daniela Ledezma, Laura Gómez, Shirley Alquicira, Thalia Uranga Martínez, among others have been instrumental in organizing the workshop. Heladia, Alejandra and others also secured crucial funding from 
+ and 
+. Together we were able to invite and get all the logistics so that 
+, 
+, 
+, Selene Fernandez-Valverde, 
+ and 
+ could all help us teach part of the workshop and/or present their work.&lt;/p&gt;
 &lt;p&gt;Briefly, these are some of the reasons why they are amazing:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Martin: Bioconductor project leader.&lt;/li&gt;
 &lt;li&gt;Heather: extensive experience teaching R and bioinformatics.&lt;/li&gt;
-&lt;li&gt;Benilton: he helped organize a similar workshop in 2015: &lt;a href=&#34;http://lab.foundation/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LAb Foundation Brasil&lt;/a&gt;. Also an academic relative of Alejandro and myself.&lt;/li&gt;
-&lt;li&gt;Selene: &lt;a href=&#34;https://www.fondationloreal.com/categories/for-women-in-science/lang/en&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;L’Oréal-UNESCO For Women in Science&lt;/a&gt;, has taught at TIBs before.&lt;/li&gt;
-&lt;li&gt;Teresa: &lt;a href=&#34;https://www.meetup.com/rladiescdmx/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;RLadiesCDMX&lt;/a&gt; plus just look at her awesome &lt;a href=&#34;https://github.com/tereom?tab=repositories&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;GitHub&lt;/a&gt; profile!&lt;/li&gt;
-&lt;li&gt;Alicia: she has taught an intro to bioinformatics and reproducible genetic analyses course, plus check her &lt;a href=&#34;https://github.com/AliciaMstt?tab=repositories&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;GitHub&lt;/a&gt; profile!&lt;/li&gt;
+&lt;li&gt;Benilton: he helped organize a similar workshop in 2015: 
+. Also an academic relative of Alejandro and myself.&lt;/li&gt;
+&lt;li&gt;Selene: 
+, has taught at TIBs before.&lt;/li&gt;
+&lt;li&gt;Teresa: 
+ plus just look at her awesome 
+ profile!&lt;/li&gt;
+&lt;li&gt;Alicia: she has taught an intro to bioinformatics and reproducible genetic analyses course, plus check her 
+ profile!&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;If you check the &lt;a href=&#34;https://comunidadbioinfo.github.io/post/r-bioconductor-developers-workshop-2018/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;workshop schedule&lt;/a&gt; we have, you’ll notice that we will have several sessions devoted to actually writing R packages. So the course will cover both the theory and the practice side of things. If you attend the workshop, you’ll have plenty of opportunities to network with your peers and to learn from other R developers. You should be super excited now!! ^^ Plus we have a &lt;a href=&#34;https://github.com/ComunidadBioInfo/R-BioConductor-Developers-Workshop-2018/blob/master/R-Bioconductor-2018_Program.rmd#code-of-conduct&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;code of conduct&lt;/a&gt; (en &lt;a href=&#34;https://comunidadbioinfo.github.io/codigo-de-conducta/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Español&lt;/a&gt;) to ensure that the conference will be welcoming to everyone.&lt;/p&gt;
+&lt;p&gt;If you check the 
+ we have, you’ll notice that we will have several sessions devoted to actually writing R packages. So the course will cover both the theory and the practice side of things. If you attend the workshop, you’ll have plenty of opportunities to network with your peers and to learn from other R developers. You should be super excited now!! ^^ Plus we have a 
+ (en 
+) to ensure that the conference will be welcoming to everyone.&lt;/p&gt;
 &lt;p&gt;This is also a reminder that you have to keep trying. Back in 2009 or 2010 I had gotten an offer of support from Bioc for sending someone to Cuernavaca, but due to funding circumstances it fell through. Like I said, all the pieces fell in the right places this time. Plus Heladia Salgado has made it all possible!&lt;/p&gt;
-&lt;p&gt;2018 is looking like a good year for R courses in Latin America. For example, there’s &lt;a href=&#34;http://latin-r.com/en&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LatinR&lt;/a&gt; and &lt;a href=&#34;https://www.meetup.com/rladies-buenos-aires/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Buenos Aires RLadies&lt;/a&gt; plus our workshop! Fingers crossed, I’ll be able to attend the workshop in 2019!&lt;/p&gt;
-&lt;p&gt;Again, I’m excited to invite you to attend the &lt;a href=&#34;https://comunidadbioinfo.github.io/post/r-bioconductor-developers-workshop-2018/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Latin American R/BioConductor Developers Workshop 2018&lt;/a&gt;! Regardless of whether you can attend it, help us spread the word:&lt;/p&gt;
+&lt;p&gt;2018 is looking like a good year for R courses in Latin America. For example, there’s 
+ and 
+ plus our workshop! Fingers crossed, I’ll be able to attend the workshop in 2019!&lt;/p&gt;
+&lt;p&gt;Again, I’m excited to invite you to attend the 
+! Regardless of whether you can attend it, help us spread the word:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;Bioc Support website: &lt;a href=&#34;https://support.bioconductor.org/p/108108/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://support.bioconductor.org/p/108108/&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Bioc twitter: &lt;a href=&#34;https://twitter.com/Bioconductor/status/986943878535303168&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://twitter.com/Bioconductor/status/986943878535303168&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Bioc Support website: 
+&lt;/li&gt;
+&lt;li&gt;Bioc twitter: 
+&lt;/li&gt;
 &lt;/ul&gt;
-&lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p lang=&#34;en&#34; dir=&#34;ltr&#34;&gt;&lt;a href=&#34;https://x.com/hashtag/rstats?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#rstats&lt;/a&gt; / &lt;a href=&#34;https://x.com/Bioconductor?ref_src=twsrc%5Etfw&#34;&gt;@Bioconductor&lt;/a&gt; Latin American BioC Developers Workshop 2018 &lt;a href=&#34;https://t.co/eoL4O4V5xT&#34;&gt;https://t.co/eoL4O4V5xT&lt;/a&gt;&lt;/p&gt;&amp;mdash; Bioconductor (@Bioconductor) &lt;a href=&#34;https://x.com/Bioconductor/status/986943878535303168?ref_src=twsrc%5Etfw&#34;&gt;April 19, 2018&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src=&#34;https://platform.x.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
+&lt;blockquote class=&#34;twitter-tweet&#34; data-dnt=&#34;true&#34;&gt;&lt;a href=&#34;https://twitter.com/Bioconductor/status/986943878535303168&#34;&gt;View this post by @Bioconductor on X&lt;/a&gt;&lt;/blockquote&gt;
 &lt;ul&gt;
-&lt;li&gt;Tweet by Alejandro Reyes: &lt;a href=&#34;https://twitter.com/areyesq/status/986943887976656896&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://twitter.com/areyesq/status/986943887976656896&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Tweet by Alejandro Reyes: 
+&lt;/li&gt;
 &lt;/ul&gt;
-&lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p lang=&#34;en&#34; dir=&#34;ltr&#34;&gt;If you are a programmer and want to become a &lt;a href=&#34;https://x.com/Bioconductor?ref_src=twsrc%5Etfw&#34;&gt;@Bioconductor&lt;/a&gt; developer, join the Latin American Developers Workshop in Cuernavaca, Mexico, from Jul 30 to Aug 3. More info here: &lt;a href=&#34;https://t.co/TAcfqYSiM6&#34;&gt;https://t.co/TAcfqYSiM6&lt;/a&gt; &lt;a href=&#34;https://x.com/hashtag/rstats?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#rstats&lt;/a&gt; &lt;a href=&#34;https://x.com/CDSBMexico?ref_src=twsrc%5Etfw&#34;&gt;@CDSBMexico&lt;/a&gt; &lt;a href=&#34;https://x.com/ccg_unam?ref_src=twsrc%5Etfw&#34;&gt;@ccg_unam&lt;/a&gt;&lt;/p&gt;&amp;mdash; Alejandro Reyes (@areyesq) &lt;a href=&#34;https://x.com/areyesq/status/986943887976656896?ref_src=twsrc%5Etfw&#34;&gt;April 19, 2018&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src=&#34;https://platform.x.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
+&lt;blockquote class=&#34;twitter-tweet&#34; data-dnt=&#34;true&#34;&gt;&lt;a href=&#34;https://twitter.com/areyesq/status/986943887976656896&#34;&gt;View this post by @areyesq on X&lt;/a&gt;&lt;/blockquote&gt;
 &lt;ul&gt;
-&lt;li&gt;Tweet by LCG UNAM: &lt;a href=&#34;https://twitter.com/lcgunam/status/986691090920230913&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://twitter.com/lcgunam/status/986691090920230913&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Tweet by LCG UNAM: 
+&lt;/li&gt;
 &lt;/ul&gt;
-&lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p lang=&#34;ca&#34; dir=&#34;ltr&#34;&gt;Talleres Internacionales de Bioinformática 2018 y Latin American R/Bioconductor Developers Workshop 30jul-3ago &lt;a href=&#34;https://x.com/ccg_unam?ref_src=twsrc%5Etfw&#34;&gt;@ccg_unam&lt;/a&gt; &lt;a href=&#34;https://x.com/unammorelos?ref_src=twsrc%5Etfw&#34;&gt;@unammorelos&lt;/a&gt; &lt;a href=&#34;https://x.com/UNAM_MX?ref_src=twsrc%5Etfw&#34;&gt;@unam_mx&lt;/a&gt; &lt;a href=&#34;https://t.co/oHWKjbrDrb&#34;&gt;https://t.co/oHWKjbrDrb&lt;/a&gt;&lt;a href=&#34;https://x.com/hashtag/RegistroAbierto?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#RegistroAbierto&lt;/a&gt; &lt;a href=&#34;https://t.co/bdmOREzhuy&#34;&gt;pic.twitter.com/bdmOREzhuy&lt;/a&gt;&lt;/p&gt;&amp;mdash; LCG UNAM (@lcgunam) &lt;a href=&#34;https://x.com/lcgunam/status/986691090920230913?ref_src=twsrc%5Etfw&#34;&gt;April 18, 2018&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src=&#34;https://platform.x.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
+&lt;blockquote class=&#34;twitter-tweet&#34; data-dnt=&#34;true&#34;&gt;&lt;a href=&#34;https://twitter.com/lcgunam/status/986691090920230913&#34;&gt;View this post by @lcgunam on X&lt;/a&gt;&lt;/blockquote&gt;
 &lt;ul&gt;
-&lt;li&gt;CDSBMexico twitter: &lt;a href=&#34;https://twitter.com/CDSBMexico/status/986672270964871169&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://twitter.com/CDSBMexico/status/986672270964871169&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;CDSBMexico twitter: 
+&lt;/li&gt;
 &lt;/ul&gt;
-&lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p lang=&#34;es&#34; dir=&#34;ltr&#34;&gt;Te invitamos a los Talleres Internacionales de Bioinformática 2018&lt;a href=&#34;https://t.co/dsSekSp4U8&#34;&gt;https://t.co/dsSekSp4U8&lt;/a&gt; &lt;a href=&#34;https://t.co/UN1wmOF9SX&#34;&gt;pic.twitter.com/UN1wmOF9SX&lt;/a&gt;&lt;/p&gt;&amp;mdash; ComunidadBioInfo (@CDSBMexico) &lt;a href=&#34;https://x.com/CDSBMexico/status/986672270964871169?ref_src=twsrc%5Etfw&#34;&gt;April 18, 2018&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src=&#34;https://platform.x.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
+&lt;blockquote class=&#34;twitter-tweet&#34; data-dnt=&#34;true&#34;&gt;&lt;a href=&#34;https://twitter.com/CDSBMexico/status/986672270964871169&#34;&gt;View this post by @CDSBMexico on X&lt;/a&gt;&lt;/blockquote&gt;
 &lt;ul&gt;
-&lt;li&gt;CDSBMexico facebook: &lt;a href=&#34;https://www.facebook.com/events/215830399185346/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://www.facebook.com/events/215830399185346/&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Website: &lt;a href=&#34;https://comunidadbioinfo.github.io/post/r-bioconductor-developers-workshop-2018/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://comunidadbioinfo.github.io/post/r-bioconductor-developers-workshop-2018/&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Registration form: &lt;a href=&#34;http://congresos.nnb.unam.mx/TIB2018/registro/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;http://congresos.nnb.unam.mx/TIB2018/registro/&lt;/a&gt; (select “Latin American R/BioConductor Developers Workshop 2018”)&lt;/li&gt;
+&lt;li&gt;CDSBMexico facebook: 
+&lt;/li&gt;
+&lt;li&gt;Website: 
+&lt;/li&gt;
+&lt;li&gt;Registration form: 
+ (select “Latin American R/BioConductor Developers Workshop 2018”)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;div class=&#34;footnotes&#34; role=&#34;doc-endnotes&#34;&gt;
 &lt;hr&gt;
@@ -1115,7 +1261,8 @@ URL: &lt;a href=&#34;https://github.com/rstudio/blogdown&#34;&gt;https://github.
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;})&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nf&#34;&gt;ncol&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;valid_prof&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-fallback&#34; data-lang=&#34;fallback&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;## [1] 2847
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;You can search the interactive version &lt;a href=&#34;https://lcolladotor.shinyapps.io/materias/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt; to select only the options with a given instructor. For example, in my brother&amp;rsquo;s case there are 30 valid options once he decided to prioritize two instructors as shown in the non-interactive table below.&lt;/p&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;You can search the interactive version 
+ to select only the options with a given instructor. For example, in my brother&amp;rsquo;s case there are 30 valid options once he decided to prioritize two instructors as shown in the non-interactive table below.&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-r&#34; data-lang=&#34;r&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;## Ideally, this code would create an interactive table, but it doesn&amp;#39;t work for some reason:&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;#library(&amp;#39;DT&amp;#39;)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;#datatable(t(valid_prof), options = list(pagingType=&amp;#39;full_numbers&amp;#39;, pageLength=10), rownames = FALSE)&lt;/span&gt;
@@ -1124,258 +1271,258 @@ URL: &lt;a href=&#34;https://github.com/rstudio/blogdown&#34;&gt;https://github.
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;n&#34;&gt;top_options&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;&amp;lt;-&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;valid_prof[valid_prof[&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;m&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;]&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;==&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;&amp;#39;lucia eliana&amp;#39;&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;&amp;amp;&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;valid_prof[&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;m&#34;&gt;2&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;]&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;%in%&lt;/span&gt; &lt;span class=&#34;nf&#34;&gt;c&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#39;isaac reyes&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;&amp;#39;isaac reyes 2&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;),&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;]&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nf&#34;&gt;kable&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;top_options&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;format&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;&amp;#39;markdown&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;row.names&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;TRUE&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th style=&#34;text-align:left&#34;&gt;&lt;/th&gt;
-&lt;th style=&#34;text-align:left&#34;&gt;repro&lt;/th&gt;
-&lt;th style=&#34;text-align:left&#34;&gt;economia&lt;/th&gt;
-&lt;th style=&#34;text-align:left&#34;&gt;bacterianas&lt;/th&gt;
-&lt;th style=&#34;text-align:left&#34;&gt;parasitarias&lt;/th&gt;
-&lt;th style=&#34;text-align:left&#34;&gt;diagnosticas&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;5&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;jose luis gutierrez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;cintli martinez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;11&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;rodrigo mena&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;cintli martinez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;14&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;beatriz arellano&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;cintli martinez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;19&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;ramirez ortega&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;cintli martinez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;25&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;de la pena&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;cintli martinez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;31&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;efren diaz aparicio&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;cintli martinez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;37&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia del carmen favila&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;cintli martinez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;46&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;jose luis gutierrez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;osvaldo froylan&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;50&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;beatriz arellano&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;osvaldo froylan&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;58&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;ramirez ortega&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;osvaldo froylan&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;67&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;de la pena&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;osvaldo froylan&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;76&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;efren diaz aparicio&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;osvaldo froylan&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;85&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia del carmen favila&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;osvaldo froylan&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;123&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;jose luis gutierrez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 01&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;130&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;rodrigo mena&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 01&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;134&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;beatriz arellano&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 01&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;137&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;de la pena, ramirez ortega&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 01&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;144&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;de la pena&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 01&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;151&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;efren diaz aparicio&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 01&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;158&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia del carmen favila&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 01&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;209&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;jose luis gutierrez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 05&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;217&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;rodrigo mena&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 05&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;222&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;de la pena, ramirez ortega&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 05&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;232&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;de la pena&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 05&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;242&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;efren diaz aparicio&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 05&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;252&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia del carmen favila&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 05&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;872&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;jose luis gutierrez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 05&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1704&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;885&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;de la pena&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 05&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1704&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;894&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;efren diaz aparicio&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 05&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1704&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;903&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia del carmen favila&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 05&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1704&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th style=&#34;text-align: left&#34;&gt;&lt;/th&gt;
+					&lt;th style=&#34;text-align: left&#34;&gt;repro&lt;/th&gt;
+					&lt;th style=&#34;text-align: left&#34;&gt;economia&lt;/th&gt;
+					&lt;th style=&#34;text-align: left&#34;&gt;bacterianas&lt;/th&gt;
+					&lt;th style=&#34;text-align: left&#34;&gt;parasitarias&lt;/th&gt;
+					&lt;th style=&#34;text-align: left&#34;&gt;diagnosticas&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;5&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;jose luis gutierrez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;cintli martinez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;11&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;rodrigo mena&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;cintli martinez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;14&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;beatriz arellano&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;cintli martinez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;19&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;ramirez ortega&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;cintli martinez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;25&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;de la pena&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;cintli martinez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;31&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;efren diaz aparicio&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;cintli martinez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;37&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia del carmen favila&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;cintli martinez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;46&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;jose luis gutierrez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;osvaldo froylan&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;50&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;beatriz arellano&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;osvaldo froylan&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;58&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;ramirez ortega&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;osvaldo froylan&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;67&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;de la pena&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;osvaldo froylan&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;76&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;efren diaz aparicio&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;osvaldo froylan&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;85&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia del carmen favila&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;osvaldo froylan&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;123&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;jose luis gutierrez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 01&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;130&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;rodrigo mena&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 01&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;134&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;beatriz arellano&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 01&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;137&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;de la pena, ramirez ortega&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 01&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;144&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;de la pena&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 01&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;151&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;efren diaz aparicio&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 01&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;158&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia del carmen favila&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 01&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;209&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;jose luis gutierrez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 05&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;217&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;rodrigo mena&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 05&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;222&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;de la pena, ramirez ortega&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 05&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;232&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;de la pena&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 05&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;242&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;efren diaz aparicio&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 05&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;252&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia del carmen favila&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 05&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;872&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;jose luis gutierrez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 05&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1704&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;885&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;de la pena&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 05&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1704&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;894&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;efren diaz aparicio&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 05&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1704&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;903&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia del carmen favila&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 05&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1704&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;h3 id=&#34;reproducibility&#34;&gt;Reproducibility&lt;/h3&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-r&#34; data-lang=&#34;r&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;## Reproducibility info&lt;/span&gt;
@@ -1405,7 +1552,10 @@ URL: &lt;a href=&#34;https://github.com/rstudio/blogdown&#34;&gt;https://github.
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;##  stringr     1.0.0   2015-04-30 CRAN (R 3.3.0)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;##  withr       1.0.2   2016-06-20 CRAN (R 3.3.1)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;want-more&#34;&gt;Want more?&lt;/h3&gt;
-&lt;p&gt;Check other &lt;a href=&#34;https://twitter.com/jhubiostat&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;@jhubiostat&lt;/a&gt; student blogs at &lt;a href=&#34;http://bmorebiostat.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bmore Biostats&lt;/a&gt; as well as topics on &lt;a href=&#34;https://twitter.com/search?q=%23rstats&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;#rstats&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Check other 
+ student blogs at 
+ as well as topics on 
+.&lt;/p&gt;
 </description>
     </item>
     
@@ -1417,13 +1567,24 @@ URL: &lt;a href=&#34;https://github.com/rstudio/blogdown&#34;&gt;https://github.
       <description>&lt;center&gt;
 &lt;a href=&#39;http://www.imagechef.com/ic/ribbon/&#39;&gt;&lt;img alt = &#39;Federico Sanchez Ribbon&#39; height=&#39;300&#39; src=&#39;http://lcolladotor.github.io/figs/2016-04-04-FedericoSanchez/Fede-Ribbon.jpg&#39; /&gt;&lt;/a&gt;
 &lt;/center&gt;
-&lt;p&gt;Today the &lt;a href=&#34;https://www.unam.mx/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;UNAM&lt;/a&gt; community at large mourns the passing of Federico Sánchez Rodríguez. He got his bachelor&amp;rsquo;s degree from the &lt;a href=&#34;http://www.quimica.unam.mx/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;School of Chemistry - UNAM&lt;/a&gt;, masters and PhD degrees from &lt;a href=&#34;http://www.biomedicas.unam.mx/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Biomedicas - UNAM&lt;/a&gt;, postdoc from &lt;a href=&#34;https://www.ucsf.edu/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;UCSF&lt;/a&gt;, was a member of CIFN-UNAM now called &lt;a href=&#34;http://www.ccg.unam.mx/en&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CCG-UNAM&lt;/a&gt; (it&amp;rsquo;s his affiliation in &lt;a href=&#34;http://www.jbc.org/content/258/20/12618.full.pdf&amp;#43;html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;this&lt;/a&gt; 1983 paper), and worked most of his career at &lt;a href=&#34;http://ibt.unam.mx/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;IBT-UNAM&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Today the 
+ community at large mourns the passing of Federico Sánchez Rodríguez. He got his bachelor&amp;rsquo;s degree from the 
+, masters and PhD degrees from 
+, postdoc from 
+, was a member of CIFN-UNAM now called 
+ (it&amp;rsquo;s his affiliation in 
+ 1983 paper), and worked most of his career at 
+.&lt;/p&gt;
 &lt;center&gt;
 &lt;a href=&#39;http://www.ibt.unam.mx/server/PRG.base?tipo:doc,dir:PRG.curriculum,par:federico&#39;&gt;&lt;img alt = &#39;Federico Sanchez homepage&#39; height=&#39;227&#39; src=&#39;http://www.ibt.unam.mx/img/fot/federico.gif&#39; /&gt;&lt;/a&gt;
 &lt;/center&gt;
-&lt;p&gt;I&amp;rsquo;m sure that he made many friends, trained many students at all levels, and had a highly productive academic career as evidenced on his &lt;a href=&#34;http://www.ibt.unam.mx/server/PRG.base?tipo:doc,dir:PRG.curriculum,par:federico&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;homepage&lt;/a&gt; where he lists many papers, patents, etc. A &lt;a href=&#34;http://www.ncbi.nlm.nih.gov/pubmed/?term=S%C3%A1nchez%20F%5BAuthor%5D&amp;amp;cauthor=true&amp;amp;cauthor_uid=26911872&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;PubMed author search&lt;/a&gt; includes his papers but be careful to not confuse him with other authors that shared his name.&lt;/p&gt;
-&lt;p&gt;I&amp;rsquo;ll remember Federico fondly for the time we shared at &lt;a href=&#34;http://www.lcg.unam.mx/es/about&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LCG-UNAM&lt;/a&gt;. He was a great teacher and motivated me to ask as many questions as I could think of. My background in biology was weaker than my classmates, and I loved to ask questions of the sort: if X biolgical process is possible, could Y happen in the cell? He let my imagination run wild. Federico was very supportive of an elective class a few of us organized in our 4th year. You could always tell that he fed off the energy of enthusiastic students. He was always there if you needed some advice. At the end of my time at LCG-UNAM, he enjoyed how I argued against other members of the LCG academic committee. He always supported me in my non-traditional choices. Federico knew many things about plants, but also about the best food, the best drinks, and was always eager to share his knowledge with you.&lt;/p&gt;
-&lt;p&gt;In one of my last interactions with him at &lt;em&gt;FedeFest&lt;/em&gt; in August 2014, I asked him a question in the style that I used to during class. I asked him how would he evaluate results from single-cell sequencing and verify that the results were indeed biogical and not technical. A month later, I sent him &lt;a href=&#34;http://genomebiology.biomedcentral.com/articles/10.1186/s13059-014-0452-9&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;this paper&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;I&amp;rsquo;m sure that he made many friends, trained many students at all levels, and had a highly productive academic career as evidenced on his 
+ where he lists many papers, patents, etc. A 
+ includes his papers but be careful to not confuse him with other authors that shared his name.&lt;/p&gt;
+&lt;p&gt;I&amp;rsquo;ll remember Federico fondly for the time we shared at 
+. He was a great teacher and motivated me to ask as many questions as I could think of. My background in biology was weaker than my classmates, and I loved to ask questions of the sort: if X biolgical process is possible, could Y happen in the cell? He let my imagination run wild. Federico was very supportive of an elective class a few of us organized in our 4th year. You could always tell that he fed off the energy of enthusiastic students. He was always there if you needed some advice. At the end of my time at LCG-UNAM, he enjoyed how I argued against other members of the LCG academic committee. He always supported me in my non-traditional choices. Federico knew many things about plants, but also about the best food, the best drinks, and was always eager to share his knowledge with you.&lt;/p&gt;
+&lt;p&gt;In one of my last interactions with him at &lt;em&gt;FedeFest&lt;/em&gt; in August 2014, I asked him a question in the style that I used to during class. I asked him how would he evaluate results from single-cell sequencing and verify that the results were indeed biogical and not technical. A month later, I sent him 
+.&lt;/p&gt;
 &lt;p&gt;Fede, I will always remember you fondly.&lt;/p&gt;
 &lt;p&gt;Best,
 Leonardo&lt;/p&gt;
@@ -1436,15 +1597,23 @@ Leonardo&lt;/p&gt;
       <link>https://lcolladotor.github.io/2016/03/10/lcg-unam-11-years-ago/</link>
       <pubDate>Thu, 10 Mar 2016 00:00:00 +0000</pubDate>
       <guid>https://lcolladotor.github.io/2016/03/10/lcg-unam-11-years-ago/</guid>
-      <description>&lt;p&gt;This has been a busy week. I just flew in last night from &lt;a href=&#34;https://twitter.com/hashtag/enar2016&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;#ENAR2016&lt;/a&gt; and I&amp;rsquo;m getting ready for a postdoc interview tomorrow, which means that I&amp;rsquo;m also flying today. On the flight back from &lt;a href=&#34;https://twitter.com/hashtag/enar2016&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;#ENAR2016&lt;/a&gt; I started reading a book my friend &lt;a href=&#34;https://twitter.com/StrictlyStat&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;John Muschelli&lt;/a&gt; bought for me. It&amp;rsquo;s called &lt;strong&gt;The Happiness Advantage&lt;/strong&gt; by Shawn Anchor and so far I&amp;rsquo;m loving it. There are several things that it talks about that I&amp;rsquo;ve done in the past, but maybe not in the past year. Anyhow, I&amp;rsquo;ll probably talk about it in a separate blog post.&lt;/p&gt;
+      <description>&lt;p&gt;This has been a busy week. I just flew in last night from 
+ and I&amp;rsquo;m getting ready for a postdoc interview tomorrow, which means that I&amp;rsquo;m also flying today. On the flight back from 
+ I started reading a book my friend 
+ bought for me. It&amp;rsquo;s called &lt;strong&gt;The Happiness Advantage&lt;/strong&gt; by Shawn Anchor and so far I&amp;rsquo;m loving it. There are several things that it talks about that I&amp;rsquo;ve done in the past, but maybe not in the past year. Anyhow, I&amp;rsquo;ll probably talk about it in a separate blog post.&lt;/p&gt;
 &lt;center&gt;
 &lt;a href=&#39;http://www.amazon.com/Happiness-Advantage-Principles-Performance-Paperback/dp/B00BR9RW4U/ref=sr_1_2?ie=UTF8&amp;qid=1457631904&amp;sr=8-2&amp;keywords=the+happiness+advantage&#39;&gt;&lt;img alt = &#39;Happiness Advantage&#39; height=&#39;346&#39; src=&#39;http://ecx.images-amazon.com/images/I/41g4uexkAfL._SY344_BO1,204,203,200_.jpg&#39; /&gt;&lt;/a&gt;
 &lt;/center&gt;
-&lt;p&gt;But coincidentally, a friend of mine from undergrad just shared with me the following YouTube video. Watching it made me very happy! We definitely had a blast during undergrad. The person that talks about Boston is &lt;a href=&#34;https://en.wikipedia.org/wiki/Frederick_Bieber&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Frederick Bieber&lt;/a&gt; (he&amp;rsquo;s kinda hard to google due to his last name) who at the time worked with 5 of my classmates.&lt;/p&gt;
+&lt;p&gt;But coincidentally, a friend of mine from undergrad just shared with me the following YouTube video. Watching it made me very happy! We definitely had a blast during undergrad. The person that talks about Boston is 
+ (he&amp;rsquo;s kinda hard to google due to his last name) who at the time worked with 5 of my classmates.&lt;/p&gt;
 &lt;iframe width=&#34;853&#34; height=&#34;480&#34; src=&#34;https://www.youtube.com/embed/joIyVyIbRuk&#34; frameborder=&#34;0&#34; allowfullscreen&gt;&lt;/iframe&gt;
-&lt;p&gt;My undergrad class from &lt;a href=&#34;http://www.lcg.unam.mx/es/about&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LCG-UNAM&lt;/a&gt; (link is in English) was the 3rd one (yup, still guinea pigs) and the only one to start off with 40 students. Some left to study other degrees, most of us continue to work in academia getting our master&amp;rsquo;s, PhDs, postdocs done; others have chosen different career paths, and sadly one of us already passed away. But I bet we can all say that 2005-2009 were good and &lt;em&gt;happy&lt;/em&gt; years.&lt;/p&gt;
+&lt;p&gt;My undergrad class from 
+ (link is in English) was the 3rd one (yup, still guinea pigs) and the only one to start off with 40 students. Some left to study other degrees, most of us continue to work in academia getting our master&amp;rsquo;s, PhDs, postdocs done; others have chosen different career paths, and sadly one of us already passed away. But I bet we can all say that 2005-2009 were good and &lt;em&gt;happy&lt;/em&gt; years.&lt;/p&gt;
 &lt;h3 id=&#34;want-more&#34;&gt;Want more?&lt;/h3&gt;
-&lt;p&gt;Check other &lt;a href=&#34;https://twitter.com/jhubiostat&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;@jhubiostat&lt;/a&gt; student blogs at &lt;a href=&#34;http://bmorebiostat.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bmore Biostats&lt;/a&gt; as well as topics on &lt;a href=&#34;https://twitter.com/search?q=%23rstats&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;#rstats&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Check other 
+ student blogs at 
+ as well as topics on 
+.&lt;/p&gt;
 </description>
     </item>
     

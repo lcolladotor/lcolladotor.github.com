@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Software | L. Collado-Torres</title>
+    <link>https://lcolladotor.github.io/tag/software/</link>
+      <atom:link href="https://lcolladotor.github.io/tag/software/index.xml" rel="self" type="application/rss+xml" />
+    <description>Software</description>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 14 May 2021 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://lcolladotor.github.io/media/logo_hu_658310d2c2bab7bd.png</url>
+      <title>Software</title>
+      <link>https://lcolladotor.github.io/tag/software/</link>
+    </image>
+    
+    <item>
+      <title>recount3</title>
+      <link>https://lcolladotor.github.io/project/recount3/</link>
+      <pubDate>Fri, 14 May 2021 00:00:00 +0000</pubDate>
+      <guid>https://lcolladotor.github.io/project/recount3/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Software and workflows</title>
+      <link>https://lcolladotor.github.io/project/software/</link>
+      <pubDate>Sat, 01 May 2021 00:00:00 +0000</pubDate>
+      <guid>https://lcolladotor.github.io/project/software/</guid>
+      <description>&lt;p&gt;Our team develops open-source software, mostly as 
+, to make the analyses in our projects reproducible and reusable by others. This includes processing pipelines such as SPEAQeasy (RNA-seq) and BiocMAP (bisulfite sequencing), and tools for spatially-resolved transcriptomics such as spatialLIBD, SpatialExperiment, VistoSeg, visiumStitched, and escheR. Tools for deconvolution such as TREG and lute are also listed here. Software from our 
+, 
+ and 
+ projects has its own pages.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>recount2</title>
+      <link>https://lcolladotor.github.io/project/recount2/</link>
+      <pubDate>Mon, 20 Jun 2016 00:00:00 +0000</pubDate>
+      <guid>https://lcolladotor.github.io/project/recount2/</guid>
+      <description>&lt;p&gt;In 2015 we re-processed all the human RNA-seq that was publicly available at the time in an effort to improve the usability of this complex type of data and to facilitate developing new bioinformatic and biostatistical methods. Via &lt;code&gt;recount2&lt;/code&gt; we have democratized the access to this rich data and this project has lead to many different publications by the &lt;code&gt;recount2&lt;/code&gt; team and other researchers.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>derfinder</title>
+      <link>https://lcolladotor.github.io/project/derfinder/</link>
+      <pubDate>Fri, 19 Apr 2013 00:00:00 +0000</pubDate>
+      <guid>https://lcolladotor.github.io/project/derfinder/</guid>
+      <description>&lt;p&gt;The goal of my Ph.D. with 
+ and 
+ at JHBSPH was to develop statistical methods and software that enable researchers to differentiate the sources of variation observed in RNA-seq while minimizing the dependance on known annotation. This allows researchers to correct for technological variation and study the biological variation driving their phenotype of interest. This work lead to the development of the &lt;code&gt;derfinder&lt;/code&gt; and &lt;code&gt;regionReport&lt;/code&gt; Bioconductor packages. We then applied these methods to further our understanding of neuropsychiatric disorders using the Lieber Institute for Brain Development human brains collection.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>shiny | L. Collado-Torres</title>
+    <title>Shiny | L. Collado-Torres</title>
     <link>https://lcolladotor.github.io/tag/shiny/</link>
       <atom:link href="https://lcolladotor.github.io/tag/shiny/index.xml" rel="self" type="application/rss+xml" />
-    <description>shiny</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Fri, 14 Mar 2025 00:00:00 +0000</lastBuildDate>
+    <description>Shiny</description>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 14 Mar 2025 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://lcolladotor.github.io/media/icon_hu2b32c4ab415f12f472f73c7b0301b0d1_19400_512x512_fill_lanczos_center_3.png</url>
-      <title>shiny</title>
+      <url>https://lcolladotor.github.io/media/logo_hu_658310d2c2bab7bd.png</url>
+      <title>Shiny</title>
       <link>https://lcolladotor.github.io/tag/shiny/</link>
     </image>
     
@@ -17,13 +17,21 @@
       <link>https://lcolladotor.github.io/2025/03/14/initial-impressions-from-testing-posit-connect/</link>
       <pubDate>Fri, 14 Mar 2025 00:00:00 +0000</pubDate>
       <guid>https://lcolladotor.github.io/2025/03/14/initial-impressions-from-testing-posit-connect/</guid>
-      <description>&lt;p&gt;Two weeks ago I finished testing &lt;a href=&#34;https://posit.co/products/enterprise/connect/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Posit Connect&lt;/a&gt; as a replacement to &lt;a href=&#34;https://www.shinyapps.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;shinyapps.io&lt;/a&gt;. At the end of the trial period, I presented my conclusions during a &lt;a href=&#34;https://research.libd.org/rstatsclub/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LIBD rstats club&lt;/a&gt; session. Here you can read the &lt;a href=&#34;https://docs.google.com/document/d/1CcPwSJiM2aElsQKFXzd1R2jih-Cc6NR5E1MQ_9mYAqA/edit?usp=sharing&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;detailed notes&lt;/a&gt; and watch the resulting video:&lt;/p&gt;
+      <description>&lt;p&gt;Two weeks ago I finished testing 
+ as a replacement to 
+. At the end of the trial period, I presented my conclusions during a 
+ session. Here you can read the 
+ and watch the resulting video:&lt;/p&gt;
 &lt;iframe width=&#34;560&#34; height=&#34;315&#34; src=&#34;https://www.youtube.com/embed/OoVBiO_Oc2k?si=fWbVdcPkx4ilXAA-&#34; title=&#34;YouTube video player&#34; frameborder=&#34;0&#34; allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; allowfullscreen&gt;&lt;/iframe&gt;
 &lt;p&gt;The video and notes dive more into the technical details and I also performed some live tests. Below I summarize the main points from our use case and solutions we have experience with.&lt;/p&gt;
 &lt;h2 id=&#34;our-use-case&#34;&gt;Our use case&lt;/h2&gt;
 &lt;p&gt;Overall, my team and colleagues at LIBD are in a position where we have:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;Over 75 &lt;a href=&#34;https://bioconductor.org/packages/iSEE/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;iSEE&lt;/code&gt;&lt;/a&gt; and &lt;a href=&#34;https://bioconductor.org/packages/spatialLIBD&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;spatialLIBD&lt;/code&gt;&lt;/a&gt; web apps powered by &lt;a href=&#34;https://shiny.rstudio.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;shiny&lt;/code&gt;&lt;/a&gt; and hosted on &lt;a href=&#34;https://www.shinyapps.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;shinyapps.io&lt;/code&gt;&lt;/a&gt;.
+&lt;li&gt;Over 75 
+ and 
+ web apps powered by 
+ and hosted on 
+.
 &lt;ul&gt;
 &lt;li&gt;These apps have been deployed by 14 different people so far. That is, we have been able to teach new members or students how to deploy apps: anyone can do so with a bit of training.&lt;/li&gt;
 &lt;/ul&gt;
@@ -33,24 +41,38 @@
 &lt;li&gt;We don&amp;rsquo;t share URLs for studies under development assuming that no one will correctly guess the URLs.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;Our data is stored in &lt;a href=&#34;https://bioconductor.org/packages/SummarizedExperiment/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;SummarizedExperiment&lt;/code&gt;&lt;/a&gt;, &lt;a href=&#34;https://bioconductor.org/packages/SingleCellExperiment/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;SingleCellExperiment&lt;/code&gt;&lt;/a&gt;, or &lt;a href=&#34;https://bioconductor.org/packages/SpatialExperiment&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;SpatialExperiment&lt;/code&gt;&lt;/a&gt; objects. The single cell and spatially-resolved transcriptomics data typically involves over 50,000 cells or Visium spots across 20,000 or so genes. Some larger studies are over 100,000 or 200,000 cells/spots. The cells/spots are the columns and the genes are the rows in these large matrices of expression data. Many cells/spots don&amp;rsquo;t have expression data, so the matrices are sparse. For more on these types of objects check the video below.&lt;/li&gt;
+&lt;li&gt;Our data is stored in 
+, 
+, or 
+ objects. The single cell and spatially-resolved transcriptomics data typically involves over 50,000 cells or Visium spots across 20,000 or so genes. Some larger studies are over 100,000 or 200,000 cells/spots. The cells/spots are the columns and the genes are the rows in these large matrices of expression data. Many cells/spots don&amp;rsquo;t have expression data, so the matrices are sparse. For more on these types of objects check the video below.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;iframe width=&#34;560&#34; height=&#34;315&#34; src=&#34;https://www.youtube.com/embed/lqxtgpD-heM?si=hnmDYRjdf-MgryNC&#34; title=&#34;YouTube video player&#34; frameborder=&#34;0&#34; allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; allowfullscreen&gt;&lt;/iframe&gt;
 &lt;ul&gt;
 &lt;li&gt;For spatially-resolved transcriptomics data, &lt;code&gt;SpatialExperiment&lt;/code&gt; objects also contain images per sample (defined as a Visium capture area). These are typically &lt;code&gt;lowres&lt;/code&gt; images that are maximum 600 x 600 pixels. One of our largest studies has 120 samples.
 &lt;ul&gt;
-&lt;li&gt;There are other images that we typically remove from the objects, such as &lt;a href=&#34;https://github.com/LieberInstitute/Posit_Connect_shiny_apps/blob/5bbae3e4386cd28222aa29818f2c22e1d60a180d/spatial_hpc/code/01_download_SPE_from_ExperimentHub.R#L26-L35&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;this case&lt;/a&gt; which saved 3.29 GB of memory by dropping non-essential images in a study with 36 samples. The initial &lt;code&gt;SpatialExperiment&lt;/code&gt; object used 8.81 GB in memory for &lt;a href=&#34;https://github.com/LieberInstitute/Posit_Connect_shiny_apps/blob/5bbae3e4386cd28222aa29818f2c22e1d60a180d/spatial_hpc/code/01_download_SPE_from_ExperimentHub.R#L27&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;this study&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;There are other images that we typically remove from the objects, such as 
+ which saved 3.29 GB of memory by dropping non-essential images in a study with 36 samples. The initial &lt;code&gt;SpatialExperiment&lt;/code&gt; object used 8.81 GB in memory for 
+.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;The expression matrices are typically saved as &lt;code&gt;dgCMatrix&lt;/code&gt; objects from the &lt;a href=&#34;https://cran.r-project.org/package=Matrix&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;Matrix&lt;/code&gt;&lt;/a&gt; package. These are great for storing sparse data if you want it all in memory. However, for our larger studies, we typically just keep one matrix that has the library-size normalized counts (called &lt;code&gt;logcounts&lt;/code&gt;) and drop the un-normalized &lt;code&gt;counts&lt;/code&gt;.
+&lt;li&gt;The expression matrices are typically saved as &lt;code&gt;dgCMatrix&lt;/code&gt; objects from the 
+ package. These are great for storing sparse data if you want it all in memory. However, for our larger studies, we typically just keep one matrix that has the library-size normalized counts (called &lt;code&gt;logcounts&lt;/code&gt;) and drop the un-normalized &lt;code&gt;counts&lt;/code&gt;.
 &lt;ul&gt;
-&lt;li&gt;In the same dataset with 36 samples, this meant another 2.6 GB saved in memory as &lt;a href=&#34;https://github.com/LieberInstitute/Posit_Connect_shiny_apps/blob/5bbae3e4386cd28222aa29818f2c22e1d60a180d/spatial_hpc/code/01_download_SPE_from_ExperimentHub.R#L35-L41&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;shown here&lt;/a&gt;. This resulted in a reduced &lt;code&gt;SpatialExperiment&lt;/code&gt; object of 2.92 GB in memory for &lt;a href=&#34;https://github.com/LieberInstitute/Posit_Connect_shiny_apps/blob/5bbae3e4386cd28222aa29818f2c22e1d60a180d/spatial_hpc/code/01_download_SPE_from_ExperimentHub.R#L41&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;this study&lt;/a&gt; containing only the &lt;code&gt;logcounts&lt;/code&gt; normalized gene expression data and the &lt;code&gt;lowres&lt;/code&gt; images.&lt;/li&gt;
+&lt;li&gt;In the same dataset with 36 samples, this meant another 2.6 GB saved in memory as 
+. This resulted in a reduced &lt;code&gt;SpatialExperiment&lt;/code&gt; object of 2.92 GB in memory for 
+ containing only the &lt;code&gt;logcounts&lt;/code&gt; normalized gene expression data and the &lt;code&gt;lowres&lt;/code&gt; images.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;For larger studies, we can use &lt;a href=&#34;https://bioconductor.org/packages/HD5Array/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;HD5Array&lt;/code&gt;&lt;/a&gt; objects to store the expression data on disk and only load the data in memory when needed.
+&lt;li&gt;For larger studies, we can use 
+ objects to store the expression data on disk and only load the data in memory when needed.
 &lt;ul&gt;
-&lt;li&gt;For a dataset with 120 samples, this results in a 505.20 Mb &lt;code&gt;SpatialExperiment&lt;/code&gt; object in memory that has the &lt;code&gt;counts&lt;/code&gt;, &lt;code&gt;lowres&lt;/code&gt; images, 36,601 genes, and 599,034 spots as &lt;a href=&#34;https://github.com/LieberInstitute/Posit_Connect_shiny_apps/blob/1f6f4d56c76d476f928ce606c23f2b51923d5a0d/spatialDLPFC_mdd_bpd/code/app.R#L74-L91&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;shown here&lt;/a&gt;. The files on disk use about 1.5 GB of space: 1.4 GB for the &lt;code&gt;.h5&lt;/code&gt; file as &lt;a href=&#34;https://github.com/LieberInstitute/Posit_Connect_shiny_apps/blob/1f6f4d56c76d476f928ce606c23f2b51923d5a0d/spatialDLPFC_mdd_bpd/code/app.R#L93-L95&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;noted here&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Actually, for this study, we have another &lt;code&gt;SpatialExperiment&lt;/code&gt; object with &lt;code&gt;logcounts&lt;/code&gt; and &lt;code&gt;counts&lt;/code&gt;, no images, 28,965 genes, and 535,248 spots that uses 154.04 Mb in memory as &lt;a href=&#34;https://github.com/LieberInstitute/Posit_Connect_shiny_apps/blob/1f6f4d56c76d476f928ce606c23f2b51923d5a0d/spatialDLPFC_mdd_bpd/code/app.R#L32-L49&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;noted here&lt;/a&gt;. However, the files on disk grow to use 13 GB of disk space for the &lt;code&gt;.h5&lt;/code&gt; file as &lt;a href=&#34;https://github.com/LieberInstitute/Posit_Connect_shiny_apps/blob/1f6f4d56c76d476f928ce606c23f2b51923d5a0d/spatialDLPFC_mdd_bpd/code/app.R#L51-L53&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;shown here&lt;/a&gt;. I believe that&amp;rsquo;s because the &lt;code&gt;logcounts&lt;/code&gt; which have decimal numbers take much more disk space to store them. This same object as a sparse memory object and with the &lt;code&gt;lowres&lt;/code&gt; images added used 10.69 GB of memory as &lt;a href=&#34;https://github.com/LieberInstitute/Posit_Connect_shiny_apps/blob/1f6f4d56c76d476f928ce606c23f2b51923d5a0d/spatialDLPFC_mdd_bpd/code/02_sparseMatrix_in_memory_version/app.R#L26-L43&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;noted here&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;For a dataset with 120 samples, this results in a 505.20 Mb &lt;code&gt;SpatialExperiment&lt;/code&gt; object in memory that has the &lt;code&gt;counts&lt;/code&gt;, &lt;code&gt;lowres&lt;/code&gt; images, 36,601 genes, and 599,034 spots as 
+. The files on disk use about 1.5 GB of space: 1.4 GB for the &lt;code&gt;.h5&lt;/code&gt; file as 
+.&lt;/li&gt;
+&lt;li&gt;Actually, for this study, we have another &lt;code&gt;SpatialExperiment&lt;/code&gt; object with &lt;code&gt;logcounts&lt;/code&gt; and &lt;code&gt;counts&lt;/code&gt;, no images, 28,965 genes, and 535,248 spots that uses 154.04 Mb in memory as 
+. However, the files on disk grow to use 13 GB of disk space for the &lt;code&gt;.h5&lt;/code&gt; file as 
+. I believe that&amp;rsquo;s because the &lt;code&gt;logcounts&lt;/code&gt; which have decimal numbers take much more disk space to store them. This same object as a sparse memory object and with the &lt;code&gt;lowres&lt;/code&gt; images added used 10.69 GB of memory as 
+.&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;HDF5Array&lt;/code&gt; is awesome for saving memory, but it can take up a lot of disk space. It&amp;rsquo;s a great resource developed by Hervé Pagès from Bioconductor&amp;rsquo;s core team.&lt;/li&gt;
 &lt;li&gt;For more on &lt;code&gt;HDF5Array&lt;/code&gt; and compressed data, check this video:&lt;/li&gt;
 &lt;/ul&gt;
@@ -58,30 +80,38 @@
 &lt;/ul&gt;
 &lt;iframe width=&#34;560&#34; height=&#34;315&#34; src=&#34;https://www.youtube.com/embed/YoBW7IiNzQA?si=jDE9zph2oIurDGx6&#34; title=&#34;YouTube video player&#34; frameborder=&#34;0&#34; allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; allowfullscreen&gt;&lt;/iframe&gt;
 &lt;ul&gt;
-&lt;li&gt;We have observed that &lt;code&gt;iSEE&lt;/code&gt; and &lt;code&gt;spatialLIBD&lt;/code&gt; need more memory than just the one needed for loading the object as reported on the memory usage graphs provided by &lt;a href=&#34;https://www.shinyapps.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;shinyapps.io&lt;/code&gt;&lt;/a&gt;. That&amp;rsquo;s because of some internal operations, and while both packages try to minimize memory duplication, it&amp;rsquo;s best to have more memory than twice the object size to prevent the apps from crashing: if they are unreliable, people won&amp;rsquo;t use them.
+&lt;li&gt;We have observed that &lt;code&gt;iSEE&lt;/code&gt; and &lt;code&gt;spatialLIBD&lt;/code&gt; need more memory than just the one needed for loading the object as reported on the memory usage graphs provided by 
+. That&amp;rsquo;s because of some internal operations, and while both packages try to minimize memory duplication, it&amp;rsquo;s best to have more memory than twice the object size to prevent the apps from crashing: if they are unreliable, people won&amp;rsquo;t use them.
 &lt;ul&gt;
-&lt;li&gt;In practice, we try to deploy objects that use up to 3 GB of memory when using the 8 GB memory instances on &lt;a href=&#34;https://www.shinyapps.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;shinyapps.io&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;In practice, we try to deploy objects that use up to 3 GB of memory when using the 8 GB memory instances on 
+.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id=&#34;use-case-summary&#34;&gt;Use case summary&lt;/h2&gt;
-&lt;p&gt;Overall we have been able to use &lt;a href=&#34;https://www.shinyapps.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;shinyapps.io&lt;/code&gt;&lt;/a&gt; for studies with R objects that use up to 3 GB of memory with sparse memory &lt;code&gt;dgCMatrix&lt;/code&gt; objects for storing the &lt;code&gt;logcounts&lt;/code&gt; normalized expression data. In the case of spatially-resolved transcriptomics projects, we only include the &lt;code&gt;lowres&lt;/code&gt; images. These objects can also be uploaded within the 3 to 5 GB file size limit as &lt;a href=&#34;https://docs.posit.co/shinyapps.io/guide/applications/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;noted in the official shinyapps documentation&lt;/a&gt;. However, we have datasets where this is no longer possible. You either need more memory or the ability to save data in files larger than 5 GB.&lt;/p&gt;
+&lt;p&gt;Overall we have been able to use 
+ for studies with R objects that use up to 3 GB of memory with sparse memory &lt;code&gt;dgCMatrix&lt;/code&gt; objects for storing the &lt;code&gt;logcounts&lt;/code&gt; normalized expression data. In the case of spatially-resolved transcriptomics projects, we only include the &lt;code&gt;lowres&lt;/code&gt; images. These objects can also be uploaded within the 3 to 5 GB file size limit as 
+. However, we have datasets where this is no longer possible. You either need more memory or the ability to save data in files larger than 5 GB.&lt;/p&gt;
 &lt;h2 id=&#34;deployment-options&#34;&gt;Deployment options&lt;/h2&gt;
 &lt;p&gt;We have considered the following options for deploying our apps:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;AWS-hosted &lt;a href=&#34;https://posit.co/products/open-source/shiny-server/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;shiny-server&lt;/a&gt;
+&lt;li&gt;AWS-hosted 
+
 &lt;ul&gt;
 &lt;li&gt;You choose how much disk space and memory you need on a given AWS instance&lt;/li&gt;
 &lt;li&gt;You have to install R yourself and the open source &lt;code&gt;shiny-server&lt;/code&gt;&lt;/li&gt;
 &lt;li&gt;You can only have 1 app deployed by AWS instance&lt;/li&gt;
 &lt;li&gt;You upload the data and R code for the app yourself&lt;/li&gt;
 &lt;li&gt;For us, a LIBD system admin has dealt with the AWS and &lt;code&gt;shiny-server&lt;/code&gt; setup, plus the R updates. Then a second person (myself so far) has had to upload the data and keep the R code up to date. In practice, we rarely update this app.&lt;/li&gt;
-&lt;li&gt;Example: &lt;a href=&#34;http://spatial.libd.org/spatialLIBD/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;http://spatial.libd.org/spatialLIBD/&lt;/a&gt; which at some point was deployed on an AWS instance with 128 GB of RAM. We wanted to make sure that this app could handle several dozen users.&lt;/li&gt;
+&lt;li&gt;Example: 
+ which at some point was deployed on an AWS instance with 128 GB of RAM. We wanted to make sure that this app could handle several dozen users.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://www.shinyapps.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;shinyapps.io&lt;/a&gt;
+&lt;li&gt;
+
 &lt;ul&gt;
-&lt;li&gt;If you have the best account (&lt;code&gt;Professional&lt;/code&gt;; check their &lt;a href=&#34;https://www.shinyapps.io/#pricing-anchor&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;pricing information&lt;/a&gt;) you can have apps deployed with up to 8 GB of memory and max 3-5 GB disk space.&lt;/li&gt;
+&lt;li&gt;If you have the best account (&lt;code&gt;Professional&lt;/code&gt;; check their 
+) you can have apps deployed with up to 8 GB of memory and max 3-5 GB disk space.&lt;/li&gt;
 &lt;li&gt;For our apps, we typically configure them to have 1 R process per instance, with 2 max connections per instance. Aka, up to 2 users per instance.&lt;/li&gt;
 &lt;li&gt;Each app can run in up to 10 instances, so you can have up to 20 users per app.
 &lt;ul&gt;
@@ -89,10 +119,13 @@
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;li&gt;Deployment is done via &lt;code&gt;rsconnect::deployApp()&lt;/code&gt; which has to upload your data every time and install packages too. While compiled R packages have increased the speed of this process, it can easily take 15-30 minutes per app.&lt;/li&gt;
-&lt;li&gt;Example: &lt;a href=&#34;https://libd.shinyapps.io/spatialDLPFC_Visium_Sp09&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;libd.shinyapps.io/spatialDLPFC_Visium_Sp09&lt;/a&gt; from the &lt;a href=&#34;https://research.libd.org/spatialDLPFC/#interactive-websites&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;spatialDLPFC&lt;/a&gt; project.&lt;/li&gt;
+&lt;li&gt;Example: 
+ from the 
+ project.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://posit.co/products/enterprise/connect/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Posit Connect&lt;/a&gt;
+&lt;li&gt;
+
 &lt;ul&gt;
 &lt;li&gt;You can upload data to the server separate from the R code for the apps.
 &lt;ul&gt;
@@ -120,31 +153,17 @@
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id=&#34;conclusions&#34;&gt;Conclusions&lt;/h2&gt;
-&lt;p&gt;&lt;a href=&#34;https://posit.co/products/enterprise/connect/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://docs.posit.co/helm/rstudio-connect/kubernetes-howto/images/logoPositConnect.svg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;/figure&gt;
-&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;
+&lt;/p&gt;
 &lt;p&gt;Overall, I&amp;rsquo;m hopeful that we&amp;rsquo;ll get long term access to a &lt;code&gt;Posit Connect&lt;/code&gt; server. It will allow us to deploy our apps with larger datasets and more memory. It will also make it easier to update our apps and keep them in sync with our GitHub repositories. This will be especially useful as we continue to develop new features and fix bugs in our apps. For example, I typically test new &lt;code&gt;spatialLIBD&lt;/code&gt; features on one dataset. But we now have many datasets each with different properties, and it&amp;rsquo;s hard to test them all. Instead, with &lt;code&gt;Posit Connect&lt;/code&gt;, I could modify &lt;code&gt;spatialLIBD&lt;/code&gt;, then easily update several apps on &lt;code&gt;Posit Connect&lt;/code&gt;, and check them to see if the new features work as expected. This will make it much easier to maintain our apps and keep them up to date.&lt;/p&gt;
-&lt;p&gt;If I were to start today, I would use the organization that I tested at &lt;a href=&#34;https://github.com/LieberInstitute/Posit_Connect_shiny_apps&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;github.com/LieberInstitute/Posit_Connect_shiny_apps&lt;/a&gt; using only &lt;code&gt;HDF5Array&lt;/code&gt; objects to take advantage of the memory savings and faster app load times you get with those objects compared to &lt;code&gt;dgCMatrix&lt;/code&gt; objects (it takes several dozen seconds more to load a ~10 GB object compared to a 500 MB one). With just these changes, I think that our users will be happier with the apps. Simply being able to visualize our largest datasets would be a great win for us.&lt;/p&gt;
-&lt;p&gt;Of course, I don&amp;rsquo;t have pricing information for &lt;code&gt;Posit Connect&lt;/code&gt; yet. But we have reached the limits of what the best &lt;a href=&#34;https://www.shinyapps.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;shinyapps.io&lt;/code&gt;&lt;/a&gt; accounts offer. I believe that other options exist, but I haven&amp;rsquo;t tested them yet. Though from what I&amp;rsquo;ve seen, &lt;code&gt;Posit Connect&lt;/code&gt; works and I&amp;rsquo;m very confident that we could teach our team members and collaborators on how to use it effectively.&lt;/p&gt;
-&lt;p&gt;Regardless of where our apps are deployed, we also need to work on a way to document them all and make it easier for others to find them. I&amp;rsquo;m aware of &lt;a href=&#34;https://bioconductor.org/packages/iSEEhub/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;iSEEhub&lt;/code&gt;&lt;/a&gt;&amp;rsquo;s existence which makes an app that launches &lt;a href=&#34;https://bioconductor.org/packages/iSEE/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;iSEE&lt;/code&gt;&lt;/a&gt; apps from data hosted by &lt;a href=&#34;https://bioconductor.org/packages/ExperimentHub/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;ExperimentHub&lt;/code&gt;&lt;/a&gt;. We might need to make something like an &lt;code&gt;spatialLIBDhub&lt;/code&gt; for our datasets.&lt;/p&gt;
+&lt;p&gt;If I were to start today, I would use the organization that I tested at 
+ using only &lt;code&gt;HDF5Array&lt;/code&gt; objects to take advantage of the memory savings and faster app load times you get with those objects compared to &lt;code&gt;dgCMatrix&lt;/code&gt; objects (it takes several dozen seconds more to load a ~10 GB object compared to a 500 MB one). With just these changes, I think that our users will be happier with the apps. Simply being able to visualize our largest datasets would be a great win for us.&lt;/p&gt;
+&lt;p&gt;Of course, I don&amp;rsquo;t have pricing information for &lt;code&gt;Posit Connect&lt;/code&gt; yet. But we have reached the limits of what the best 
+ accounts offer. I believe that other options exist, but I haven&amp;rsquo;t tested them yet. Though from what I&amp;rsquo;ve seen, &lt;code&gt;Posit Connect&lt;/code&gt; works and I&amp;rsquo;m very confident that we could teach our team members and collaborators on how to use it effectively.&lt;/p&gt;
+&lt;p&gt;Regardless of where our apps are deployed, we also need to work on a way to document them all and make it easier for others to find them. I&amp;rsquo;m aware of 
+&amp;rsquo;s existence which makes an app that launches 
+ apps from data hosted by 
+. We might need to make something like an &lt;code&gt;spatialLIBDhub&lt;/code&gt; for our datasets.&lt;/p&gt;
 &lt;p&gt;PS. The two members from Posit with whom I interacted with for this test were very friendly and helpful. Thanks again!&lt;/p&gt;
 </description>
     </item>
@@ -162,15 +181,25 @@
 &lt;a href=&#34;https://giphy.com/gifs/disneystudios-disney-frozen-2-5dY4XX5ZCvjZ3AENUu&#34;&gt;via GIPHY&lt;/a&gt;
 &lt;/p&gt;
 &lt;p&gt;The unknown is scary and as the lyrics say:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;I’ve had my adventure, I don’t need something new
+
+
+
+  
+  &lt;blockquote class=&#34;border-l-4 border-neutral-300 dark:border-neutral-600 pl-4 italic text-neutral-600 dark:text-neutral-400 my-6&#34;&gt;
+    &lt;p&gt;I’ve had my adventure, I don’t need something new
 I’m afraid of what I’m risking if I follow you
 Into the unknown&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;All of us have been building our careers with other types of data and/or experiments, and taking on a new type of data knowing we had an &lt;a href=&#34;https://www.biospace.com/article/10x-genomics-begins-shipments-of-visium-spatial-gene-expression-solution/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;early access advantage&lt;/a&gt; over others was quite the challenge. I don’t know about my co-authors, but maybe some of them shared thoughts like mine that were along the lines: can I do this? can I make it work? do my analysis choices make sense? what will experts think of doing once they have access to this data? All while racing against time, even if it was just an illusion in our minds.&lt;/p&gt;
-&lt;p&gt;But it’s not my first adventure and I’ve picked up skills and confidence along the way. In particular, I’ve written &lt;a href=&#34;https://bioconductor.org&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bioconductor&lt;/a&gt; R packages, dealt with &lt;code&gt;pkgdown&lt;/code&gt;/&lt;code&gt;travis&lt;/code&gt; issues like &lt;a href=&#34;https://github.com/r-lib/pkgdown/issues/1206&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;#1206&lt;/a&gt;, made &lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=shiny&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;shiny&lt;/a&gt;&lt;/em&gt; web applications, analyzed large RNA-seq data, &lt;a href=&#34;http://lcolladotor.github.io/2019/04/02/how-to-write-academic-documents-with-googledocs/#.XlnnqJNKg0o&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;written papers using GoogleDocs&lt;/a&gt;, gotten better at asking for help, among other skills.&lt;/p&gt;
-&lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p lang=&#34;en&#34; dir=&#34;ltr&#34;&gt;It&amp;#39;s Thurs but here&amp;#39;s the &amp;quot;more&amp;quot; I promised &lt;a href=&#34;https://t.co/4gahvWDbWE&#34;&gt;https://t.co/4gahvWDbWE&lt;/a&gt; &lt;a href=&#34;https://x.com/travisci?ref_src=twsrc%5Etfw&#34;&gt;@travisci&lt;/a&gt; &lt;a href=&#34;https://x.com/hashtag/pkgdown?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#pkgdown&lt;/a&gt;&lt;br&gt;&lt;br&gt;+my fam of &lt;a href=&#34;https://x.com/hashtag/rstats?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#rstats&lt;/a&gt; issues today &lt;a href=&#34;https://t.co/iGFfHLtasM&#34;&gt;https://t.co/iGFfHLtasM&lt;/a&gt; &lt;a href=&#34;https://t.co/M8DZEHryJZ&#34;&gt;https://t.co/M8DZEHryJZ&lt;/a&gt; &lt;a href=&#34;https://t.co/FU8qq3f5p6&#34;&gt;https://t.co/FU8qq3f5p6&lt;/a&gt;&lt;br&gt;&lt;br&gt;I&amp;#39;m the pest that visits your GH issues here &amp;amp; there😅Nah, I put lots of 👨🏾‍💻into them!😊 &lt;a href=&#34;https://t.co/1G0nd5ZwUJ&#34;&gt;https://t.co/1G0nd5ZwUJ&lt;/a&gt;&lt;/p&gt;&amp;mdash; 🇲🇽 Leonardo Collado-Torres (@lcolladotor) &lt;a href=&#34;https://x.com/lcolladotor/status/1233186931590123522?ref_src=twsrc%5Etfw&#34;&gt;February 28, 2020&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src=&#34;https://platform.x.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
+
+  &lt;/blockquote&gt;
+
+&lt;p&gt;All of us have been building our careers with other types of data and/or experiments, and taking on a new type of data knowing we had an 
+ over others was quite the challenge. I don’t know about my co-authors, but maybe some of them shared thoughts like mine that were along the lines: can I do this? can I make it work? do my analysis choices make sense? what will experts think of doing once they have access to this data? All while racing against time, even if it was just an illusion in our minds.&lt;/p&gt;
+&lt;p&gt;But it’s not my first adventure and I’ve picked up skills and confidence along the way. In particular, I’ve written 
+ R packages, dealt with &lt;code&gt;pkgdown&lt;/code&gt;/&lt;code&gt;travis&lt;/code&gt; issues like 
+, made &lt;em&gt;
+&lt;/em&gt; web applications, analyzed large RNA-seq data, 
+, gotten better at asking for help, among other skills.&lt;/p&gt;
+&lt;blockquote class=&#34;twitter-tweet&#34; data-dnt=&#34;true&#34;&gt;&lt;a href=&#34;https://twitter.com/lcolladotor/status/1233186931590123522&#34;&gt;View this post by @lcolladotor on X&lt;/a&gt;&lt;/blockquote&gt;
 &lt;p&gt;I’ve also gotten more comfortable with the idea that I can’t do it all. Others will shortly develop new methods for this type of data, or proper infrastructure to handle this data, or faster visualizations, and so goes on the list. But I’m proud and really happy to say that we built quite the robust prototype. Plus maybe we’ll be involved in shaping this future.&lt;/p&gt;
 &lt;p&gt;And you noticed that I mentioned &lt;em&gt;we&lt;/em&gt;. That’s because I have been learning over the years how to foster collaborations. This particular project involved working with two other members of my workplace who are awesome and that I didn’t know that well. It also involved a new collaboration with someone I’ve known for a while now (we initially met through Twitter in 2014) but hadn’t had the chance to work with. Thus we dove into the unknown together 👩‍🚀🧑‍🚀.&lt;/p&gt;
 &lt;iframe src=&#34;https://giphy.com/embed/Ph0nUfRpbMcQvA7ue8&#34; width=&#34;480&#34; height=&#34;199&#34; frameBorder=&#34;0&#34; class=&#34;giphy-embed&#34; allowFullScreen&gt;
@@ -179,27 +208,39 @@ Into the unknown&lt;/p&gt;
 &lt;a href=&#34;https://giphy.com/gifs/disneystudios-disney-frozen-2-Ph0nUfRpbMcQvA7ue8&#34;&gt;via GIPHY&lt;/a&gt;
 &lt;/p&gt;
 &lt;p&gt;I feel like we complemented each other quite well and all I can confidently say that our new adventure so far has been very stimulating, even it cost me some sleep.&lt;/p&gt;
-&lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p lang=&#34;en&#34; dir=&#34;ltr&#34;&gt;Woke up at 3:30 am dreaming about code 👨🏻‍💻 😴 and on an off till 5:30. Gave up and went to work early... hopefully I can remember the dreams 😅&lt;a href=&#34;https://x.com/hashtag/CodeWhileDreaming?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#CodeWhileDreaming&lt;/a&gt; &lt;a href=&#34;https://x.com/hashtag/RestFuelsIdeas?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#RestFuelsIdeas&lt;/a&gt; &lt;a href=&#34;https://t.co/h0mYHAaL5W&#34;&gt;pic.twitter.com/h0mYHAaL5W&lt;/a&gt;&lt;/p&gt;&amp;mdash; 🇲🇽 Leonardo Collado-Torres (@lcolladotor) &lt;a href=&#34;https://x.com/lcolladotor/status/1230107491372912641?ref_src=twsrc%5Etfw&#34;&gt;February 19, 2020&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src=&#34;https://platform.x.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
+&lt;blockquote class=&#34;twitter-tweet&#34; data-dnt=&#34;true&#34;&gt;&lt;a href=&#34;https://twitter.com/lcolladotor/status/1230107491372912641&#34;&gt;View this post by @lcolladotor on X&lt;/a&gt;&lt;/blockquote&gt;
 &lt;h3 id=&#34;spatial-transcriptomics&#34;&gt;Spatial transcriptomics&lt;/h3&gt;
 &lt;p&gt;So, where does &lt;em&gt;spatial transcriptomics&lt;/em&gt; come into play and what does it mean? I work with gene &lt;em&gt;activity&lt;/em&gt; data which we formally refer to as &lt;em&gt;gene expression&lt;/em&gt; 🧬. That is, we measure 🔍🧮 the activity levels of genes for a particular biological condition or tissue sample. For several years now (about since 2007-2009) we have been able to measure many genes from a tissue sample, called bulk RNA-sequencing and abbreviated as RNA-seq.&lt;/p&gt;
 &lt;p&gt;That’s great! But biology is complicated and a single tissue sample is composed of multiple cells of various types. For example, in the brain there are cells that send signals around (neurons) and others that give structure to the brain. That is why technologies for measuring the gene expression at the single cell level were developed, abbreviated as scRNA-seq. scRNA-seq has been used widely to study mouse brains to live tissue samples.&lt;/p&gt;
-&lt;p&gt;In recent years I’ve been working with data from the human brain 🧠. The &lt;a href=&#34;http://libd.org&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Lieber Institute for Brain Development&lt;/a&gt; has about two thousand brain samples. To preserve them for years to come, the brains are frozen 🥶. Cells are a bit fragile and freezing them breaks them. This fact has made it challenging to study data from frozen human brains. Several of my colleagues work on adapting research protocols to handle frozen human brain tissue. The research field overall has been able to generate single nucleus RNA sequencing (snRNA-seq) data and we are all generating some more.&lt;/p&gt;
-&lt;p&gt;snRNA-seq and scRNA-seq are great because you can measure what genes (pieces of the cell) are active, classify them into groups, and use prior knowledge to label these groups. However, you lose information about what part of the tissue they come from. That’s where technologies for &lt;em&gt;spatial transcriptomics&lt;/em&gt;, that is, measuring gene expression 🧬 as close a possible to the single cell level yet retaining spatial coordinates are being actively developed. Thus, you end up with two main sources of data: the gene expression measurements but also images from the tissue (&lt;em&gt;histology&lt;/em&gt; information). &lt;a href=&#34;https://doi.org/10.1038/s41386-019-0484-7&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;My coworkers anticipated&lt;/a&gt; what could these technologies be used for and what type of research questions they help us answer.&lt;/p&gt;
-&lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p lang=&#34;en&#34; dir=&#34;ltr&#34;&gt;oh hey, that&amp;#39;s us! stay tuned for a biorxiv preprint!  &lt;a href=&#34;https://x.com/LieberInstitute?ref_src=twsrc%5Etfw&#34;&gt;@LieberInstitute&lt;/a&gt; &lt;a href=&#34;https://x.com/martinowk?ref_src=twsrc%5Etfw&#34;&gt;@martinowk&lt;/a&gt; &lt;a href=&#34;https://x.com/kr_maynard?ref_src=twsrc%5Etfw&#34;&gt;@kr_maynard&lt;/a&gt; &lt;a href=&#34;https://x.com/fellgernon?ref_src=twsrc%5Etfw&#34;&gt;@fellgernon&lt;/a&gt; &lt;a href=&#34;https://x.com/stephaniehicks?ref_src=twsrc%5Etfw&#34;&gt;@stephaniehicks&lt;/a&gt; &lt;a href=&#34;https://x.com/lmwebr?ref_src=twsrc%5Etfw&#34;&gt;@lmwebr&lt;/a&gt; &lt;a href=&#34;https://t.co/uYpwQu52pS&#34;&gt;https://t.co/uYpwQu52pS&lt;/a&gt;&lt;/p&gt;&amp;mdash; Andrew Jaffe (@andrewejaffe) &lt;a href=&#34;https://x.com/andrewejaffe/status/1232009768006344704?ref_src=twsrc%5Etfw&#34;&gt;February 24, 2020&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src=&#34;https://platform.x.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
+&lt;p&gt;In recent years I’ve been working with data from the human brain 🧠. The 
+ has about two thousand brain samples. To preserve them for years to come, the brains are frozen 🥶. Cells are a bit fragile and freezing them breaks them. This fact has made it challenging to study data from frozen human brains. Several of my colleagues work on adapting research protocols to handle frozen human brain tissue. The research field overall has been able to generate single nucleus RNA sequencing (snRNA-seq) data and we are all generating some more.&lt;/p&gt;
+&lt;p&gt;snRNA-seq and scRNA-seq are great because you can measure what genes (pieces of the cell) are active, classify them into groups, and use prior knowledge to label these groups. However, you lose information about what part of the tissue they come from. That’s where technologies for &lt;em&gt;spatial transcriptomics&lt;/em&gt;, that is, measuring gene expression 🧬 as close a possible to the single cell level yet retaining spatial coordinates are being actively developed. Thus, you end up with two main sources of data: the gene expression measurements but also images from the tissue (&lt;em&gt;histology&lt;/em&gt; information). 
+ what could these technologies be used for and what type of research questions they help us answer.&lt;/p&gt;
+&lt;blockquote class=&#34;twitter-tweet&#34; data-dnt=&#34;true&#34;&gt;&lt;a href=&#34;https://twitter.com/andrewejaffe/status/1232009768006344704&#34;&gt;View this post by @andrewejaffe on X&lt;/a&gt;&lt;/blockquote&gt;
 &lt;h3 id=&#34;our-projects-history&#34;&gt;Our project’s history&lt;/h3&gt;
-&lt;p&gt;My coworkers got early access to a specific new type of spatial transcriptomics technology called &lt;a href=&#34;https://wp.10xgenomics.com/spatial-transcriptomics/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Visium from the 10x Genomics company&lt;/a&gt; and started piloting it on human brain tissue. They recruited me to their project in early November 2019 (11th) and I recruited more colleagues in early December (4th). Today on February 28th 2020 we made public our research advances, code, and software we built for this project.&lt;/p&gt;
+&lt;p&gt;My coworkers got early access to a specific new type of spatial transcriptomics technology called 
+ and started piloting it on human brain tissue. They recruited me to their project in early November 2019 (11th) and I recruited more colleagues in early December (4th). Today on February 28th 2020 we made public our research advances, code, and software we built for this project.&lt;/p&gt;
 &lt;p&gt;Given that we have many potential websites others can find us through, we decided to unify as much as possible the documentation even if that meant repeating it. The basic start of our documentation is included further below.&lt;/p&gt;
 &lt;h3 id=&#34;spatiallibd&#34;&gt;&lt;code&gt;spatialLIBD&lt;/code&gt;&lt;/h3&gt;
 &lt;img src=&#34;http://research.libd.org/spatialLIBD/reference/figures/logo.png&#34; align=&#34;right&#34; /&gt;
 &lt;p&gt;Welcome to the &lt;code&gt;spatialLIBD&lt;/code&gt; project! It is composed of:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;a &lt;a href=&#34;https://shiny.rstudio.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;shiny&lt;/a&gt; web application that we are hosting at &lt;a href=&#34;http://spatial.libd.org/spatialLIBD/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;spatial.libd.org/spatialLIBD/&lt;/a&gt; that can handle a &lt;a href=&#34;https://github.com/LieberInstitute/spatialLIBD/issues/2&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;limited&lt;/a&gt; set of concurrent users,&lt;/li&gt;
-&lt;li&gt;a Bioconductor package at &lt;a href=&#34;http://bioconductor.org/packages/spatialLIBD&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;bioconductor.org/packages/spatialLIBD&lt;/a&gt; (or from &lt;a href=&#34;http://research.libd.org/spatialLIBD/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;) that lets you analyze the data and run a local version of our web application (with our data or yours),&lt;/li&gt;
-&lt;li&gt;and a &lt;a href=&#34;https://doi.org/10.1038/s41593-020-00787-0&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;research article&lt;/a&gt; with the scientific knowledge we drew from this dataset. The analysis code for our project is available &lt;a href=&#34;https://github.com/LieberInstitute/HumanPilot/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt; and the high quality figures for the manuscript are available through &lt;a href=&#34;https://doi.org/10.6084/m9.figshare.13623902.v1&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Figshare&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;a 
+ web application that we are hosting at 
+ that can handle a 
+ set of concurrent users,&lt;/li&gt;
+&lt;li&gt;a Bioconductor package at 
+ (or from 
+) that lets you analyze the data and run a local version of our web application (with our data or yours),&lt;/li&gt;
+&lt;li&gt;and a 
+ with the scientific knowledge we drew from this dataset. The analysis code for our project is available 
+ and the high quality figures for the manuscript are available through 
+.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;The web application allows you to browse the LIBD human dorsolateral pre-frontal cortex (DLPFC) spatial transcriptomics data generated with the 10x Genomics Visium platform. Through the &lt;a href=&#34;https://bioconductor.org/packages/spatialLIBD&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;R/Bioconductor package&lt;/a&gt; you can also download the data as well as visualize your own datasets using this web application. Please check the &lt;a href=&#34;https://doi.org/10.1038/s41593-020-00787-0&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;manuscript&lt;/a&gt; or &lt;a href=&#34;https://www.biorxiv.org/content/10.1101/2020.02.28.969931v1&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;bioRxiv pre-print&lt;/a&gt; for more details about this project.&lt;/p&gt;
+&lt;p&gt;The web application allows you to browse the LIBD human dorsolateral pre-frontal cortex (DLPFC) spatial transcriptomics data generated with the 10x Genomics Visium platform. Through the 
+ you can also download the data as well as visualize your own datasets using this web application. Please check the 
+ or 
+ for more details about this project.&lt;/p&gt;
 &lt;p&gt;If you tweet about this website, the data or the R package please use the &lt;code&gt;#spatialLIBD&lt;/code&gt; hashtag. You can find previous tweets that way as shown &lt;a href=&#34;https://twitter.com/search?q=%23spatialLIBD&amp;src=typed_query&#34;&gt;here&lt;/a&gt;. Thank you! &lt;a href=&#34;https://twitter.com/intent/tweet?button_hashtag=spatialLIBD&amp;ref_src=twsrc%5Etfw&#34; class=&#34;twitter-hashtag-button&#34; data-show-count=&#34;false&#34;&gt;Tweet #spatialLIBD&lt;/a&gt;&lt;/p&gt;
 &lt;script async src=&#34;https://platform.twitter.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
 &lt;h3 id=&#34;study-design&#34;&gt;Study design&lt;/h3&gt;
@@ -207,19 +248,28 @@ Into the unknown&lt;/p&gt;
 &lt;img src=&#34;http://research.libd.org/spatialLIBD/reference/figures/paper_figure1.jpg&#34; align=&#34;center&#34; width=&#34;800px&#34; /&gt;
 &lt;h3 id=&#34;shiny-website-mirrors&#34;&gt;Shiny website mirrors&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;http://spatial.libd.org/spatialLIBD/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Main shiny application website&lt;/a&gt; (note that the link must have a trailing slash &lt;code&gt;/&lt;/code&gt; for it to work)&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://libd.shinyapps.io/spatialLIBD/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Shinyapps&lt;/a&gt; This version has less RAM memory but is typically deployed using the latest version of &lt;code&gt;spatialLIBD&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;
+ (note that the link must have a trailing slash &lt;code&gt;/&lt;/code&gt; for it to work)&lt;/li&gt;
+&lt;li&gt;
+ This version has less RAM memory but is typically deployed using the latest version of &lt;code&gt;spatialLIBD&lt;/code&gt;.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&#34;rbioconductor-package&#34;&gt;R/Bioconductor package&lt;/h3&gt;
 &lt;p&gt;The &lt;code&gt;spatialLIBD&lt;/code&gt; package contains functions for:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;Accessing the spatial transcriptomics data from the LIBD Human Pilot project (&lt;a href=&#34;https://github.com/LieberInstitute/HumanPilot&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;code on GitHub&lt;/a&gt;) generated with the Visium platform from 10x Genomics. The data is retrieved from &lt;a href=&#34;http://bioconductor.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bioconductor&lt;/a&gt;’s &lt;code&gt;ExperimentHub&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Accessing the spatial transcriptomics data from the LIBD Human Pilot project (
+) generated with the Visium platform from 10x Genomics. The data is retrieved from 
+’s &lt;code&gt;ExperimentHub&lt;/code&gt;.&lt;/li&gt;
 &lt;li&gt;Visualizing the spot-level spatial gene expression data and clusters.&lt;/li&gt;
-&lt;li&gt;Inspecting the data interactively either on your computer or through &lt;a href=&#34;http://spatial.libd.org/spatialLIBD/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;spatial.libd.org/spatialLIBD/&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Inspecting the data interactively either on your computer or through 
+.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;For more details, please check the &lt;a href=&#34;http://lieberinstitute.github.io/spatialLIBD&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;documentation website&lt;/a&gt; or the Bioconductor package landing page &lt;a href=&#34;https://bioconductor.org/packages/spatialLIBD&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;For more details, please check the 
+ or the Bioconductor package landing page 
+.&lt;/p&gt;
 &lt;h3 id=&#34;installation-instructions&#34;&gt;Installation instructions&lt;/h3&gt;
-&lt;p&gt;Get the latest stable &lt;code&gt;R&lt;/code&gt; release from &lt;a href=&#34;http://cran.r-project.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CRAN&lt;/a&gt;. Then install &lt;code&gt;spatialLIBD&lt;/code&gt; from &lt;a href=&#34;http://bioconductor.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bioconductor&lt;/a&gt; using the following code:&lt;/p&gt;
+&lt;p&gt;Get the latest stable &lt;code&gt;R&lt;/code&gt; release from 
+. Then install &lt;code&gt;spatialLIBD&lt;/code&gt; from 
+ using the following code:&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-r&#34; data-lang=&#34;r&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;kr&#34;&gt;if&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;!&lt;/span&gt;&lt;span class=&#34;nf&#34;&gt;requireNamespace&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;BiocManager&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;quietly&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;TRUE&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;))&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;nf&#34;&gt;install.packages&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;BiocManager&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
@@ -316,15 +366,23 @@ run this yourself to check for any updates on how to cite &lt;strong&gt;spatialL
 &lt;p&gt;&lt;a href=&#34;https://www.libd.org/&#34;&gt;&lt;img src=&#34;http://lcolladotor.github.io/media/LIBD_logo.jpg&#34; width=&#34;250px&#34;&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;h3 id=&#34;closing-remarks&#34;&gt;Closing remarks&lt;/h3&gt;
 &lt;p&gt;Overall, this project has everything that I like: R code, a Bioconductor package, challenging and interest biological data, excellent collaborator team, open communication, and so on.&lt;/p&gt;
-&lt;p&gt;Now, these are early days of the 10x Genomics Visium platform and there’s much we and others want to learn. So if you have the chance to hear anyone in our team talk more in detail about the project or you simply want to chat with them, here are some opportunities for you to do so as we’d love to collaborate with you or even hire you. Check &lt;a href=&#34;https://twitter.com/stephaniehicks/status/1229448057462382597?s=20&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Stephanie’s tweet&lt;/a&gt; and the &lt;a href=&#34;https://www.libd.org/careers&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LIBD career website&lt;/a&gt; for more details or simply get in touch with us.&lt;/p&gt;
+&lt;p&gt;Now, these are early days of the 10x Genomics Visium platform and there’s much we and others want to learn. So if you have the chance to hear anyone in our team talk more in detail about the project or you simply want to chat with them, here are some opportunities for you to do so as we’d love to collaborate with you or even hire you. Check 
+ and the 
+ for more details or simply get in touch with us.&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;Kristen R Maynard and me will present a &lt;a href=&#34;https://www.the-scientist.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;The Scientist&lt;/a&gt; webinar on March 19th&lt;/li&gt;
-&lt;li&gt;Keri Martinowich will be at &lt;a href=&#34;https://twitter.com/VirginiaNeuro/status/1214256625290240000&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CVCSN 2020&lt;/a&gt; March 26-27th&lt;/li&gt;
-&lt;li&gt;I’ll present a seminar at &lt;a href=&#34;https://twitter.com/LIIGH_UNAM&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LIIGH-UNAM&lt;/a&gt; on March 30th&lt;/li&gt;
+&lt;li&gt;Kristen R Maynard and me will present a 
+ webinar on March 19th&lt;/li&gt;
+&lt;li&gt;Keri Martinowich will be at 
+ March 26-27th&lt;/li&gt;
+&lt;li&gt;I’ll present a seminar at 
+ on March 30th&lt;/li&gt;
 &lt;li&gt;Kristen R Maynard will be at the 2020 Single Cell Symposium on April 20th&lt;/li&gt;
-&lt;li&gt;Likely Andrew E Jaffe and others will be at &lt;a href=&#34;https://meetings.cshl.edu/meetings.aspx?meet=GENOME&amp;amp;year=20&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;The Biology of Genomes 2020&lt;/a&gt; May 5-9th&lt;/li&gt;
-&lt;li&gt;Stephanie Hicks will present at &lt;a href=&#34;https://twitter.com/erum2020_conf&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;eRum 2020&lt;/a&gt; May 27-30&lt;/li&gt;
-&lt;li&gt;Likely some of us will attend &lt;a href=&#34;https://bioc2020.bioconductor.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;BioC2020&lt;/a&gt; July 29-31&lt;/li&gt;
+&lt;li&gt;Likely Andrew E Jaffe and others will be at 
+ May 5-9th&lt;/li&gt;
+&lt;li&gt;Stephanie Hicks will present at 
+ May 27-30&lt;/li&gt;
+&lt;li&gt;Likely some of us will attend 
+ July 29-31&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;
 
@@ -343,13 +401,12 @@ run this yourself to check for any updates on how to cite &lt;strong&gt;spatialL
 
 
 &lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://lcolladotor.github.io/post/2020-02-29-diving-together-into-the-unknown-world-of-spatial-transcriptomics_files/IMG_3284.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;div class=&#34;flex justify-center	&#34;&gt;
+    &lt;div class=&#34;w-full&#34; &gt;&lt;img src=&#34;http://lcolladotor.github.io/post/2020-02-29-diving-together-into-the-unknown-world-of-spatial-transcriptomics_files/IMG_3284.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;/p&gt;
 &lt;p&gt;Finally, here’s the pre-print twitter thread:&lt;/p&gt;
-&lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p lang=&#34;en&#34; dir=&#34;ltr&#34;&gt;🔥off the press! 👀 our &lt;a href=&#34;https://x.com/biorxivpreprint?ref_src=twsrc%5Etfw&#34;&gt;@biorxivpreprint&lt;/a&gt; on human 🧠brain &lt;a href=&#34;https://x.com/LieberInstitute?ref_src=twsrc%5Etfw&#34;&gt;@LieberInstitute&lt;/a&gt; spatial 🌌🔬transcriptomics data 🧬using Visium &lt;a href=&#34;https://x.com/10xGenomics?ref_src=twsrc%5Etfw&#34;&gt;@10xGenomics&lt;/a&gt;🎉&lt;a href=&#34;https://x.com/hashtag/spatialLIBD?src=hash&amp;amp;ref_src=twsrc%5Etfw&#34;&gt;#spatialLIBD&lt;/a&gt;&lt;br&gt;&lt;br&gt;🔍&lt;a href=&#34;https://t.co/RTW0VscUKR&#34;&gt;https://t.co/RTW0VscUKR&lt;/a&gt; &lt;br&gt;👩🏾‍💻&lt;a href=&#34;https://t.co/bsg04XKONr&#34;&gt;https://t.co/bsg04XKONr&lt;/a&gt;&lt;br&gt;📚&lt;a href=&#34;https://t.co/FJDOOzrAJ6&#34;&gt;https://t.co/FJDOOzrAJ6&lt;/a&gt;&lt;br&gt;📦&lt;a href=&#34;https://t.co/Au5jwADGhY&#34;&gt;https://t.co/Au5jwADGhY&lt;/a&gt;&lt;a href=&#34;https://t.co/PiWEDN9q2N&#34;&gt;https://t.co/PiWEDN9q2N&lt;/a&gt; &lt;a href=&#34;https://t.co/aWy0yLlR50&#34;&gt;pic.twitter.com/aWy0yLlR50&lt;/a&gt;&lt;/p&gt;&amp;mdash; 🇲🇽 Leonardo Collado-Torres (@lcolladotor) &lt;a href=&#34;https://x.com/lcolladotor/status/1233661576433061888?ref_src=twsrc%5Etfw&#34;&gt;February 29, 2020&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src=&#34;https://platform.x.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
+&lt;blockquote class=&#34;twitter-tweet&#34; data-dnt=&#34;true&#34;&gt;&lt;a href=&#34;https://twitter.com/lcolladotor/status/1233661576433061888&#34;&gt;View this post by @lcolladotor on X&lt;/a&gt;&lt;/blockquote&gt;
 &lt;p&gt;Thank you for getting this far!&lt;/p&gt;
 &lt;iframe src=&#34;https://giphy.com/embed/26FxykLpuDxQiFbnG&#34; width=&#34;480&#34; height=&#34;256&#34; frameBorder=&#34;0&#34; class=&#34;giphy-embed&#34; allowFullScreen&gt;
 &lt;/iframe&gt;
@@ -556,12 +613,16 @@ run this yourself to check for any updates on how to cite &lt;strong&gt;spatialL
       <link>https://lcolladotor.github.io/2017/01/20/easily-explore-a-table-with-shinycsv/</link>
       <pubDate>Fri, 20 Jan 2017 00:00:00 +0000</pubDate>
       <guid>https://lcolladotor.github.io/2017/01/20/easily-explore-a-table-with-shinycsv/</guid>
-      <description>&lt;p&gt;Have you ever had to explore a table with data? I believe the answer is &lt;em&gt;yes&lt;/em&gt; for most people that work at a computer or even just use it for communicating with their friends and family. Tables of data pop up everywhere, for example in personal finance. Websites like &lt;a href=&#34;https://www.mint.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Mint.com&lt;/a&gt; allow you to download your transactions in a &lt;a href=&#34;https://en.wikipedia.org/wiki/Comma-separated_values&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CSV&lt;/a&gt; file called &lt;code&gt;transactions.csv&lt;/code&gt;. CSV is one of the many formats for storing tables and most likely when you try to open the &lt;code&gt;transactions.csv&lt;/code&gt; file, it will open with Excel. Now, can you make a quick figure of one of your columns in your table?&lt;/p&gt;
+      <description>&lt;p&gt;Have you ever had to explore a table with data? I believe the answer is &lt;em&gt;yes&lt;/em&gt; for most people that work at a computer or even just use it for communicating with their friends and family. Tables of data pop up everywhere, for example in personal finance. Websites like 
+ allow you to download your transactions in a 
+ file called &lt;code&gt;transactions.csv&lt;/code&gt;. CSV is one of the many formats for storing tables and most likely when you try to open the &lt;code&gt;transactions.csv&lt;/code&gt; file, it will open with Excel. Now, can you make a quick figure of one of your columns in your table?&lt;/p&gt;
 &lt;p&gt;Some will answer yes, others no. The basic issue is that it&amp;rsquo;s not &lt;em&gt;super&lt;/em&gt; easy to explore your data in Excel or similar programs. Wait, shouldn&amp;rsquo;t it be easy? &amp;#x1f615;&lt;/p&gt;
 &lt;p&gt;What if you want to subset your data and want to re-make the plot? How about getting some simple statistics like the mean or frequency of some categories for a given variable? &amp;#x1f628; These are some of the immediate tasks that are helpful when exploring data. Visually, making figures with two variables is also very common.&lt;/p&gt;
 &lt;p&gt;Programmers and experts in Excel, Stata, &lt;code&gt;R&lt;/code&gt; among other options can perform these data explorations. It might take them a little bit of time to write the code or remember it or use the user interface menu of their program of choice. But what about everyone else?&lt;/p&gt;
-&lt;p&gt;At the &lt;a href=&#34;http://www.libd.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Lieber Institute for Brain Development&lt;/a&gt; where I work, it&amp;rsquo;s common for us to exchange data in tables, and thus explore data. That&amp;rsquo;s why we created &lt;code&gt;shinycsv&lt;/code&gt; &lt;a id=&#39;cite-shinycsv&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://github.com/LieberInstitute/shinycsv&#39;&gt;Collado-Torres, Semick, and Jaffe, 2016&lt;/a&gt;). It&amp;rsquo;s an R package &lt;a id=&#39;cite-cran&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://www.R-project.org/&#39;&gt;R Core Team, 2016&lt;/a&gt;) that contains a &lt;code&gt;shiny&lt;/code&gt; &lt;a id=&#39;cite-shiny&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=shiny&#39;&gt;Chang, Cheng, Allaire, Xie, et al., 2017&lt;/a&gt;) application that allows users to interactively explore a table.&lt;/p&gt;
-&lt;p&gt;Installing &lt;code&gt;R&lt;/code&gt; is a pretty high bar, that&amp;rsquo;s why we are hosting this application at &lt;a href=&#34;https://jhubiostatistics.shinyapps.io/shinycsv/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://jhubiostatistics.shinyapps.io/shinycsv/&lt;/a&gt;. Try it out!&lt;/p&gt;
+&lt;p&gt;At the 
+ where I work, it&amp;rsquo;s common for us to exchange data in tables, and thus explore data. That&amp;rsquo;s why we created &lt;code&gt;shinycsv&lt;/code&gt; &lt;a id=&#39;cite-shinycsv&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://github.com/LieberInstitute/shinycsv&#39;&gt;Collado-Torres, Semick, and Jaffe, 2016&lt;/a&gt;). It&amp;rsquo;s an R package &lt;a id=&#39;cite-cran&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://www.R-project.org/&#39;&gt;R Core Team, 2016&lt;/a&gt;) that contains a &lt;code&gt;shiny&lt;/code&gt; &lt;a id=&#39;cite-shiny&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=shiny&#39;&gt;Chang, Cheng, Allaire, Xie, et al., 2017&lt;/a&gt;) application that allows users to interactively explore a table.&lt;/p&gt;
+&lt;p&gt;Installing &lt;code&gt;R&lt;/code&gt; is a pretty high bar, that&amp;rsquo;s why we are hosting this application at 
+. Try it out!&lt;/p&gt;
 &lt;center&gt;
 &lt;a href=&#34;https://jhubiostatistics.shinyapps.io/shinycsv/&#34;&gt;&lt;img alt = &#39;shinycsv landing&#39; width=&#39;600&#39; src=&#39;http://lcolladotor.github.io/figs/2017-01-20-shinycsv/landing.png&#39; /&gt;&lt;/a&gt;
 &lt;/center&gt;
@@ -570,11 +631,13 @@ run this yourself to check for any updates on how to cite &lt;strong&gt;spatialL
 &lt;p&gt;The application shows the &lt;em&gt;&lt;strong&gt;raw data&lt;/strong&gt;&lt;/em&gt; in an interactive table that allows you to subset the observations by some criteria, search in the table, and sort in different ways. The &lt;em&gt;&lt;strong&gt;raw summary&lt;/strong&gt;&lt;/em&gt; tab shows quick statistical summaries which depend on the variable type (numerical, categorical, etc). If you interacted with the table in &lt;em&gt;raw data&lt;/em&gt; then the summaries at &lt;em&gt;raw summary&lt;/em&gt; will be based on the subset you selected.&lt;/p&gt;
 &lt;p&gt;The &lt;em&gt;&lt;strong&gt;one variable&lt;/strong&gt;&lt;/em&gt; and &lt;em&gt;&lt;strong&gt;two variables&lt;/strong&gt;&lt;/em&gt; tabs are for making figures based on one or two variables at a time. The code in &lt;code&gt;shinycsv&lt;/code&gt; tries to guess what&amp;rsquo;s the best figure for a given type of variable and in case that you are interested in learning R, it also shows the exact code you can use to reproduce the figure in your computer. We added this feature to excite users about learning R. And it&amp;rsquo;s useful for advanced users too that might want to customize the resulting figures. Hm&amp;hellip;, you don&amp;rsquo;t like the colors we chose for the figure? Well go to &lt;em&gt;&lt;strong&gt;plot colors&lt;/strong&gt;&lt;/em&gt;, choose another color, and come back to see your new figure with the color of your choosing. &amp;#x1f604;&lt;/p&gt;
 &lt;p&gt;Hm&amp;hellip; but what if you don&amp;rsquo;t have a CSV file? Well, &lt;code&gt;shinycsv&lt;/code&gt; can handle many different tables thanks to &lt;code&gt;rio&lt;/code&gt; &lt;a id=&#39;cite-rio&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;#bib-rio&#39;&gt;Chan, Chan, Leeper, and Becker, 2016&lt;/a&gt;). Even Excel sheets! &amp;#x1f609;&lt;/p&gt;
-&lt;p&gt;So, go ahead and test it out! We&amp;rsquo;ll be glad to hear your feedback at &lt;a href=&#34;https://github.com/LieberInstitute/shinycsv/issues&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LieberInstitute/shinycsv&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;So, go ahead and test it out! We&amp;rsquo;ll be glad to hear your feedback at 
+.&lt;/p&gt;
 &lt;h3 id=&#34;notes&#34;&gt;Notes&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;Note that when I referred to tables earlier, I referred to square tables with different variables (age, height, weight, etc) as columns as observations as rows. That is, Excel files with a single sheet with no comments or figures inside the Excel file.&lt;/li&gt;
-&lt;li&gt;Are you interested in learning more about &lt;code&gt;R&lt;/code&gt; and &lt;code&gt;shiny&lt;/code&gt;? Maybe you&amp;rsquo;ll want to take a look at the &lt;a href=&#34;https://jhubiostatistics.shinyapps.io/shinycsv-showcase/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;showcase mode version of the application&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Are you interested in learning more about &lt;code&gt;R&lt;/code&gt; and &lt;code&gt;shiny&lt;/code&gt;? Maybe you&amp;rsquo;ll want to take a look at the 
+.&lt;/li&gt;
 &lt;li&gt;If you use &lt;code&gt;shinycsv::explore()&lt;/code&gt; locally, the file size limit is increased to 500 MB. Although at that point you might want to consider using &lt;code&gt;R&lt;/code&gt; or another programming language.&lt;/li&gt;
 &lt;li&gt;What about casting variables? If you want to have fine control about casting the variables, save your data in a RData file. Sure, this requires an R user.&lt;/li&gt;
 &lt;/ul&gt;
@@ -652,7 +715,10 @@ R Foundation for Statistical Computing.
 Vienna, Austria, 2016.
 URL: &lt;a href=&#34;https://www.R-project.org/&#34;&gt;https://www.R-project.org/&lt;/a&gt;.&lt;/cite&gt;&lt;/p&gt;
 &lt;h3 id=&#34;want-more&#34;&gt;Want more?&lt;/h3&gt;
-&lt;p&gt;Check other &lt;a href=&#34;https://twitter.com/jhubiostat&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;@jhubiostat&lt;/a&gt; student blogs at &lt;a href=&#34;http://bmorebiostat.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bmore Biostats&lt;/a&gt; as well as topics on &lt;a href=&#34;https://twitter.com/search?q=%23rstats&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;#rstats&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Check other 
+ student blogs at 
+ as well as topics on 
+.&lt;/p&gt;
 </description>
     </item>
     
@@ -757,7 +823,8 @@ URL: &lt;a href=&#34;https://www.R-project.org/&#34;&gt;https://www.R-project.or
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;})&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nf&#34;&gt;ncol&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;valid_prof&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-fallback&#34; data-lang=&#34;fallback&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;## [1] 2847
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;You can search the interactive version &lt;a href=&#34;https://lcolladotor.shinyapps.io/materias/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt; to select only the options with a given instructor. For example, in my brother&amp;rsquo;s case there are 30 valid options once he decided to prioritize two instructors as shown in the non-interactive table below.&lt;/p&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;You can search the interactive version 
+ to select only the options with a given instructor. For example, in my brother&amp;rsquo;s case there are 30 valid options once he decided to prioritize two instructors as shown in the non-interactive table below.&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-r&#34; data-lang=&#34;r&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;## Ideally, this code would create an interactive table, but it doesn&amp;#39;t work for some reason:&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;#library(&amp;#39;DT&amp;#39;)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;#datatable(t(valid_prof), options = list(pagingType=&amp;#39;full_numbers&amp;#39;, pageLength=10), rownames = FALSE)&lt;/span&gt;
@@ -766,258 +833,258 @@ URL: &lt;a href=&#34;https://www.R-project.org/&#34;&gt;https://www.R-project.or
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;n&#34;&gt;top_options&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;&amp;lt;-&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;valid_prof[valid_prof[&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;m&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;]&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;==&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;&amp;#39;lucia eliana&amp;#39;&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;&amp;amp;&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;valid_prof[&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;m&#34;&gt;2&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;]&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;%in%&lt;/span&gt; &lt;span class=&#34;nf&#34;&gt;c&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#39;isaac reyes&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;&amp;#39;isaac reyes 2&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;),&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;]&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nf&#34;&gt;kable&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;top_options&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;format&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;&amp;#39;markdown&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;row.names&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;TRUE&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th style=&#34;text-align:left&#34;&gt;&lt;/th&gt;
-&lt;th style=&#34;text-align:left&#34;&gt;repro&lt;/th&gt;
-&lt;th style=&#34;text-align:left&#34;&gt;economia&lt;/th&gt;
-&lt;th style=&#34;text-align:left&#34;&gt;bacterianas&lt;/th&gt;
-&lt;th style=&#34;text-align:left&#34;&gt;parasitarias&lt;/th&gt;
-&lt;th style=&#34;text-align:left&#34;&gt;diagnosticas&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;5&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;jose luis gutierrez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;cintli martinez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;11&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;rodrigo mena&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;cintli martinez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;14&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;beatriz arellano&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;cintli martinez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;19&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;ramirez ortega&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;cintli martinez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;25&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;de la pena&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;cintli martinez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;31&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;efren diaz aparicio&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;cintli martinez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;37&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia del carmen favila&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;cintli martinez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;46&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;jose luis gutierrez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;osvaldo froylan&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;50&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;beatriz arellano&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;osvaldo froylan&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;58&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;ramirez ortega&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;osvaldo froylan&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;67&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;de la pena&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;osvaldo froylan&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;76&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;efren diaz aparicio&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;osvaldo froylan&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;85&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia del carmen favila&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;osvaldo froylan&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;123&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;jose luis gutierrez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 01&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;130&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;rodrigo mena&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 01&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;134&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;beatriz arellano&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 01&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;137&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;de la pena, ramirez ortega&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 01&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;144&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;de la pena&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 01&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;151&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;efren diaz aparicio&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 01&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;158&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia del carmen favila&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 01&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;209&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;jose luis gutierrez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 05&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;217&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;rodrigo mena&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 05&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;222&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;de la pena, ramirez ortega&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 05&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;232&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;de la pena&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 05&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;242&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;efren diaz aparicio&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 05&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;252&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia del carmen favila&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 05&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1701&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;872&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;jose luis gutierrez&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 05&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1704&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;885&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;de la pena&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 05&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1704&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;894&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;efren diaz aparicio&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 05&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1704&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;903&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia eliana&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;isaac reyes 2&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;lucia del carmen favila&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;guadarrama 05&lt;/td&gt;
-&lt;td style=&#34;text-align:left&#34;&gt;1704&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th style=&#34;text-align: left&#34;&gt;&lt;/th&gt;
+					&lt;th style=&#34;text-align: left&#34;&gt;repro&lt;/th&gt;
+					&lt;th style=&#34;text-align: left&#34;&gt;economia&lt;/th&gt;
+					&lt;th style=&#34;text-align: left&#34;&gt;bacterianas&lt;/th&gt;
+					&lt;th style=&#34;text-align: left&#34;&gt;parasitarias&lt;/th&gt;
+					&lt;th style=&#34;text-align: left&#34;&gt;diagnosticas&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;5&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;jose luis gutierrez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;cintli martinez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;11&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;rodrigo mena&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;cintli martinez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;14&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;beatriz arellano&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;cintli martinez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;19&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;ramirez ortega&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;cintli martinez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;25&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;de la pena&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;cintli martinez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;31&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;efren diaz aparicio&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;cintli martinez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;37&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia del carmen favila&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;cintli martinez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;46&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;jose luis gutierrez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;osvaldo froylan&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;50&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;beatriz arellano&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;osvaldo froylan&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;58&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;ramirez ortega&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;osvaldo froylan&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;67&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;de la pena&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;osvaldo froylan&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;76&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;efren diaz aparicio&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;osvaldo froylan&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;85&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia del carmen favila&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;osvaldo froylan&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;123&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;jose luis gutierrez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 01&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;130&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;rodrigo mena&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 01&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;134&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;beatriz arellano&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 01&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;137&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;de la pena, ramirez ortega&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 01&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;144&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;de la pena&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 01&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;151&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;efren diaz aparicio&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 01&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;158&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia del carmen favila&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 01&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;209&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;jose luis gutierrez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 05&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;217&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;rodrigo mena&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 05&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;222&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;de la pena, ramirez ortega&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 05&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;232&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;de la pena&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 05&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;242&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;efren diaz aparicio&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 05&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;252&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia del carmen favila&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 05&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1701&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;872&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;jose luis gutierrez&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 05&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1704&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;885&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;de la pena&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 05&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1704&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;894&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;efren diaz aparicio&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 05&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1704&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;903&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia eliana&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;isaac reyes 2&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;lucia del carmen favila&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;guadarrama 05&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;1704&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;h3 id=&#34;reproducibility&#34;&gt;Reproducibility&lt;/h3&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-r&#34; data-lang=&#34;r&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;## Reproducibility info&lt;/span&gt;
@@ -1047,7 +1114,10 @@ URL: &lt;a href=&#34;https://www.R-project.org/&#34;&gt;https://www.R-project.or
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;##  stringr     1.0.0   2015-04-30 CRAN (R 3.3.0)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;##  withr       1.0.2   2016-06-20 CRAN (R 3.3.1)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;want-more&#34;&gt;Want more?&lt;/h3&gt;
-&lt;p&gt;Check other &lt;a href=&#34;https://twitter.com/jhubiostat&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;@jhubiostat&lt;/a&gt; student blogs at &lt;a href=&#34;http://bmorebiostat.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bmore Biostats&lt;/a&gt; as well as topics on &lt;a href=&#34;https://twitter.com/search?q=%23rstats&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;#rstats&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Check other 
+ student blogs at 
+ as well as topics on 
+.&lt;/p&gt;
 </description>
     </item>
     
@@ -1056,54 +1126,91 @@ URL: &lt;a href=&#34;https://www.R-project.org/&#34;&gt;https://www.R-project.or
       <link>https://lcolladotor.github.io/2014/06/10/concerns-that-can-deter-potential-orders-for-developing-shiny-apps/</link>
       <pubDate>Tue, 10 Jun 2014 00:00:00 +0000</pubDate>
       <guid>https://lcolladotor.github.io/2014/06/10/concerns-that-can-deter-potential-orders-for-developing-shiny-apps/</guid>
-      <description>&lt;p&gt;A few weeks ago I was invited to a meeting where a group was interested in exploring options for replacing their contract with a propriety software. They invited me because they saw some resemblances between a &lt;a href=&#34;http://shiny.rstudio.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Shiny&lt;/a&gt; application I made and the features they need. It is a relatively small project and it seemed feasible to implement, but well, some details could have been tricky to code. During the meeting I explained what &lt;a href=&#34;http://shiny.rstudio.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Shiny&lt;/a&gt; is, showcased some of the &lt;a href=&#34;http://shiny.rstudio.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Shiny&lt;/a&gt; apps I&amp;rsquo;ve made, and proposed some options including a simple site password.&lt;/p&gt;
+      <description>&lt;p&gt;A few weeks ago I was invited to a meeting where a group was interested in exploring options for replacing their contract with a propriety software. They invited me because they saw some resemblances between a 
+ application I made and the features they need. It is a relatively small project and it seemed feasible to implement, but well, some details could have been tricky to code. During the meeting I explained what 
+ is, showcased some of the 
+ apps I&amp;rsquo;ve made, and proposed some options including a simple site password.&lt;/p&gt;
 &lt;p&gt;A few days after the meeting, they raised three concerns.&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;Privacy and security of their data. Specially with distribution of the site password.&lt;/li&gt;
 &lt;li&gt;Technical support. They wanted something more than community support.&lt;/li&gt;
 &lt;li&gt;Continuity of the project. Specially since their team might lack the technical expertise to support and modify the Shiny app after it is built.&lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;These are all valid concerns and they are not something I have dealt with or been concerned with other &lt;a href=&#34;http://shiny.rstudio.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Shiny&lt;/a&gt; apps I have deployed. Thus, I ended up finding more information and writing up a long reply which I am modifying into a post format here. If you identify other ways to approach these concerns that I missed, share the knowledge please!&lt;/p&gt;
+&lt;p&gt;These are all valid concerns and they are not something I have dealt with or been concerned with other 
+ apps I have deployed. Thus, I ended up finding more information and writing up a long reply which I am modifying into a post format here. If you identify other ways to approach these concerns that I missed, share the knowledge please!&lt;/p&gt;
 &lt;h2 id=&#34;shiny-overview&#34;&gt;Shiny overview&lt;/h2&gt;
 &lt;center&gt;
 &lt;a href=&#34;http://lcolladotor.github.io/figs/2014-06-10-shiny-orders/HelloShiny.png&#34;&gt;&lt;img src=&#34;http://lcolladotor.github.io/figs/2014-06-10-shiny-orders/HelloShiny.png&#34; alt=&#34;Workflow&#34; style=&#34;width: 458px;&#34;/&gt;&lt;/a&gt;
 &lt;/center&gt;
-&lt;p&gt;&lt;a href=&#34;http://shiny.rstudio.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Shiny&lt;/a&gt; is an &lt;code&gt;R&lt;/code&gt; package that allows creating web applications with &lt;code&gt;R&lt;/code&gt;. A user opens the app on their browser, specifies a given set of inputs, these are transmitted to an &lt;code&gt;R&lt;/code&gt; session, some code is evaluated with the input options, output is produced and transmitted back to the browser. Because it is so easy to use and useful, it has been very popular. That is the gist of it!&lt;/p&gt;
+&lt;p&gt;
+ is an &lt;code&gt;R&lt;/code&gt; package that allows creating web applications with &lt;code&gt;R&lt;/code&gt;. A user opens the app on their browser, specifies a given set of inputs, these are transmitted to an &lt;code&gt;R&lt;/code&gt; session, some code is evaluated with the input options, output is produced and transmitted back to the browser. Because it is so easy to use and useful, it has been very popular. That is the gist of it!&lt;/p&gt;
 &lt;h2 id=&#34;deploying-a-shiny-app&#34;&gt;Deploying a Shiny app&lt;/h2&gt;
-&lt;p&gt;Once you develop a &lt;a href=&#34;http://shiny.rstudio.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Shiny&lt;/a&gt; app, you have to deploy it on a server so users can access it through their browsers. Here I describe several options to do so.&lt;/p&gt;
-&lt;p&gt;The application itself needs &amp;ldquo;Shiny Server&amp;rdquo; to run. An implementation of Shiny Server is free via &lt;a href=&#34;http://shinyapps.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ShinyApps&lt;/a&gt; (&lt;strong&gt;option 1&lt;/strong&gt;) or if you have your own server you can install the open source version of Shiny Server (&lt;strong&gt;option 2&lt;/strong&gt;). Alternatively, you can pay for Shiny Server Pro and also install it in your own server (&lt;strong&gt;option 3&lt;/strong&gt;). Note that glimmer.rstudio.com is previous version of &lt;a href=&#34;http://shinyapps.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ShinyApps&lt;/a&gt; and you can no longer get accounts on this server.&lt;/p&gt;
-&lt;p&gt;Option 1 has the advantage of being completely free and that there is no need to pay for your own server. It does rely on &lt;a href=&#34;http://shinyapps.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ShinyApps&lt;/a&gt; being online, which should not be a main problem since it is hosted on the cloud. Meaning that it is supposed to be robust.&lt;/p&gt;
+&lt;p&gt;Once you develop a 
+ app, you have to deploy it on a server so users can access it through their browsers. Here I describe several options to do so.&lt;/p&gt;
+&lt;p&gt;The application itself needs &amp;ldquo;Shiny Server&amp;rdquo; to run. An implementation of Shiny Server is free via 
+ (&lt;strong&gt;option 1&lt;/strong&gt;) or if you have your own server you can install the open source version of Shiny Server (&lt;strong&gt;option 2&lt;/strong&gt;). Alternatively, you can pay for Shiny Server Pro and also install it in your own server (&lt;strong&gt;option 3&lt;/strong&gt;). Note that glimmer.rstudio.com is previous version of 
+ and you can no longer get accounts on this server.&lt;/p&gt;
+&lt;p&gt;Option 1 has the advantage of being completely free and that there is no need to pay for your own server. It does rely on 
+ being online, which should not be a main problem since it is hosted on the cloud. Meaning that it is supposed to be robust.&lt;/p&gt;
 &lt;p&gt;Option 2 has the advantage of having technical support for the server (not the app) from whoever is providing the server (could be a company or the school). However, you need to have someone capable of installing Shiny Server and updating it whenever it&amp;rsquo;s necessary to do so.&lt;/p&gt;
-&lt;p&gt;Option 3 allows you to have high level password security (via SSL) to any Shiny app you host. Plus &lt;a href=&#34;http://www.rstudio.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;RStudio&lt;/a&gt; provides technical support for Shiny. The server technical support would still have to come from whoever is providing the server. The main disadvantage is that this option is very expensive (even with the academic pricing discount).&lt;/p&gt;
+&lt;p&gt;Option 3 allows you to have high level password security (via SSL) to any Shiny app you host. Plus 
+ provides technical support for Shiny. The server technical support would still have to come from whoever is providing the server. The main disadvantage is that this option is very expensive (even with the academic pricing discount).&lt;/p&gt;
 &lt;p&gt;Here is some information you might be interested on checking about Shiny:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;http://www.rstudio.com/shiny/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Main site for Shiny&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;http://www.rstudio.com/shiny/server/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Description for Shiny Server and Shiny Server Pro&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;http://www.rstudio.com/shiny/commercial/academic-pricing&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Academic pricing for Shiny Server Pro&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;http://www.rstudio.com/shiny/hosted/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Description of ShinyApps&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;http://shiny.rstudio.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Site for learning how to code a web app using Shiny&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;http://shiny.rstudio.com/gallery/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Examples of Shiny apps&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id=&#34;concerns&#34;&gt;Concerns&lt;/h2&gt;
 &lt;h3 id=&#34;privacy&#34;&gt;Privacy&lt;/h3&gt;
-&lt;p&gt;Privacy issues in terms of password sharing can be limited by changing the password frequently. Privacy in terms of protection versus hacking is a different subject and I could implement something like &lt;a href=&#34;http://spark.rstudio.com/withr/authentication/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;this demo&lt;/a&gt; (username: withr, password: 12345678) as described in this &lt;a href=&#34;http://withr.me/blog/2014/02/14/encrypt-users-password-with-md5-for-you-shiny-app/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;blog post&lt;/a&gt;. However, if you want further protection vs hacking, you would need Shiny Server Pro. &lt;a href=&#34;http://shiny.rstudio.com/gallery/authentication-and-database.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Here is a demo&lt;/a&gt; of the security provided by Shiny Server Pro  (with multiple users too). I understand that hacking was not the main concern you had, but well, as I said password-sharing can be mitigated by frequent changes to the app site.&lt;/p&gt;
+&lt;p&gt;Privacy issues in terms of password sharing can be limited by changing the password frequently. Privacy in terms of protection versus hacking is a different subject and I could implement something like 
+ (username: withr, password: 12345678) as described in this 
+. However, if you want further protection vs hacking, you would need Shiny Server Pro. 
+ of the security provided by Shiny Server Pro  (with multiple users too). I understand that hacking was not the main concern you had, but well, as I said password-sharing can be mitigated by frequent changes to the app site.&lt;/p&gt;
 &lt;h3 id=&#34;technical-support&#34;&gt;Technical support&lt;/h3&gt;
 &lt;p&gt;I mostly answered the different options regarding technical support when I described the three options for deploying a Shiny app. As for getting support from IT, they would need to learn how to use Shiny.&lt;/p&gt;
 &lt;h3 id=&#34;continuity&#34;&gt;Continuity&lt;/h3&gt;
-&lt;p&gt;Shiny is one of the most important projects for &lt;a href=&#34;http://www.rstudio.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;RStudio&lt;/a&gt; so they invest a lot in it, the community provides great answers very quickly, and a lot of people are learning how to use it. If you need an R programmer later on instead of a student, you could describe the job at &lt;a href=&#34;http://www.r-users.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;R Users&lt;/a&gt; and employ someone that way. As far as the Biostats department is concerned, I know that several students are using Shiny and some have even published Shiny Apps in the academic literature. Here are some examples:&lt;/p&gt;
+&lt;p&gt;Shiny is one of the most important projects for 
+ so they invest a lot in it, the community provides great answers very quickly, and a lot of people are learning how to use it. If you need an R programmer later on instead of a student, you could describe the job at 
+ and employ someone that way. As far as the Biostats department is concerned, I know that several students are using Shiny and some have even published Shiny Apps in the academic literature. Here are some examples:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;http://spark.rstudio.com/mrosenblum/interAdapt/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;interAdapt&lt;/a&gt; is a Shiny app written by Aaron Fisher (Biostats student) and published &lt;a href=&#34;http://biostats.bepress.com/jhubiostat/paper262/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;shinymethyl, a shiny application developed by Jean-Philippe Fortin described &lt;a href=&#34;http://shinymethyl.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt; with a &lt;a href=&#34;http://spark.rstudio.com/jfortin/shinyMethyl/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;demo here&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://alyssafrazee.shinyapps.io/committees/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;committees&lt;/a&gt; is a Shiny app made by Alyssa Frazee for verifying your school oral and/or defense committees. It&amp;rsquo;s described in &lt;a href=&#34;http://alyssafrazee.com/committee-checker-2.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;this post&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://muschellij2.shinyapps.io/ENAR_2014&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ENAR 2014&lt;/a&gt; is a Shiny app made by John Muschelli for the ENAR2014 conference which allowed you to quickly identify talks you might be interested in. It&amp;rsquo;s described in &lt;a href=&#34;http://hopstat.wordpress.com/2014/03/12/enar-2014-searcher-enar2014/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;this post&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;
+ is a Shiny app written by Aaron Fisher (Biostats student) and published 
+.&lt;/li&gt;
+&lt;li&gt;shinymethyl, a shiny application developed by Jean-Philippe Fortin described 
+ with a 
+.&lt;/li&gt;
+&lt;li&gt;
+ is a Shiny app made by Alyssa Frazee for verifying your school oral and/or defense committees. It&amp;rsquo;s described in 
+.&lt;/li&gt;
+&lt;li&gt;
+ is a Shiny app made by John Muschelli for the ENAR2014 conference which allowed you to quickly identify talks you might be interested in. It&amp;rsquo;s described in 
+.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&#34;branding&#34;&gt;Branding&lt;/h3&gt;
-&lt;p&gt;Regarding branding, a Shiny App can be embedded on a website. For illustrating this, I embedded two apps I made &lt;a href=&#34;http://www.biostat.jhsph.edu/~lcollado/testShiny.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Regarding branding, a Shiny App can be embedded on a website. For illustrating this, I embedded two apps I made 
+.&lt;/p&gt;
 &lt;h2 id=&#34;conclusions&#34;&gt;Conclusions&lt;/h2&gt;
-&lt;p&gt;In the end, this group decided to use something else instead of a &lt;a href=&#34;http://shiny.rstudio.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Shiny&lt;/a&gt; app for now. I do not know exactly why they made that decision, but I can see that their concerns are probably shared with other potential &lt;a href=&#34;http://shiny.rstudio.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Shiny&lt;/a&gt; users. These concerns are a challenge &lt;a href=&#34;http://www.rstudio.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;RStudio&lt;/a&gt; must be dealing with and I am curious to know how they would have approached them.&lt;/p&gt;
+&lt;p&gt;In the end, this group decided to use something else instead of a 
+ app for now. I do not know exactly why they made that decision, but I can see that their concerns are probably shared with other potential 
+ users. These concerns are a challenge 
+ must be dealing with and I am curious to know how they would have approached them.&lt;/p&gt;
 &lt;h4 id=&#34;want-more&#34;&gt;Want more?&lt;/h4&gt;
-&lt;p&gt;Check other &lt;a href=&#34;https://twitter.com/jhubiostat&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;@jhubiostat&lt;/a&gt; student blogs at &lt;a href=&#34;http://bmorebiostat.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bmore Biostats&lt;/a&gt; as well as topics on &lt;a href=&#34;https://twitter.com/search?q=%23rstats&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;#rstats&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;This post is part of the summer 2014 &lt;a href=&#34;http://bmorebiostat.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bmore Biostats&lt;/a&gt;&amp;rsquo; iron blogger challenge.&lt;/p&gt;
+&lt;p&gt;Check other 
+ student blogs at 
+ as well as topics on 
+.&lt;/p&gt;
+&lt;p&gt;This post is part of the summer 2014 
+&amp;rsquo; iron blogger challenge.&lt;/p&gt;
 </description>
     </item>
     
@@ -1116,12 +1223,17 @@ URL: &lt;a href=&#34;https://www.R-project.org/&#34;&gt;https://www.R-project.or
 &lt;p&gt;One of the aspects you have to evaluate when considering a loan such as a mortgage is how much interest you will be charged and how long the loan will be. Those two determine your monthly payment.&lt;/p&gt;
 &lt;h2 id=&#34;comparing-loans&#34;&gt;Comparing loans&lt;/h2&gt;
 &lt;p&gt;That is, given the loan amount, you can compare different loans that offer different rates and/or loan lengths. There are many tools out there that allow you to do so and are generally called mortgage calculators. Although the more detailed term is amortization calculator. From wikipedia(&lt;span class=&#34;showtooltip&#34; title=&#34;(2014). &#39;Amortization calculator - Wikipedia, the free encyclopedia.&#39; .&#34;&gt;&lt;a href=&#34;http://en.wikipedia.org/wiki/Amortization_calculator&#34;&gt;&amp;lsquo;Amortization calculator&amp;rsquo; entry&lt;/a&gt;&lt;/span&gt;) we find the so called annuity formula which helps you calculate your monthly payment.&lt;/p&gt;
-&lt;p&gt;Several such mortgage calculators have been features in &lt;a href=&#34;http://www.r-bloggers.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;R Bloggers&lt;/a&gt; before such as (&lt;span class=&#34;showtooltip&#34; title=&#34;C (2010). &#39;Mortgage Calculator (and Amortization Charts) with R.&#39; .&#34;&gt;&lt;a href=&#34;http://www.r-chart.com/2010/11/mortgage-calculator-and-amortization.html&#34;&gt;C, 2010&lt;/a&gt;&lt;/span&gt;) and (&lt;span class=&#34;showtooltip&#34; title=&#34;BioStatMatt (2014). &#39;Mortgage Refinance Calculator | BioStatMatt.&#39; .&#34;&gt;&lt;a href=&#34;http://biostatmatt.com/archives/1908&#34;&gt;BioStatMatt&lt;/a&gt;&lt;/span&gt;). Plus there are many other alternatives on the web.&lt;/p&gt;
+&lt;p&gt;Several such mortgage calculators have been features in 
+ before such as (&lt;span class=&#34;showtooltip&#34; title=&#34;C (2010). &#39;Mortgage Calculator (and Amortization Charts) with R.&#39; .&#34;&gt;&lt;a href=&#34;http://www.r-chart.com/2010/11/mortgage-calculator-and-amortization.html&#34;&gt;C, 2010&lt;/a&gt;&lt;/span&gt;) and (&lt;span class=&#34;showtooltip&#34; title=&#34;BioStatMatt (2014). &#39;Mortgage Refinance Calculator | BioStatMatt.&#39; .&#34;&gt;&lt;a href=&#34;http://biostatmatt.com/archives/1908&#34;&gt;BioStatMatt&lt;/a&gt;&lt;/span&gt;). Plus there are many other alternatives on the web.&lt;/p&gt;
 &lt;h2 id=&#34;my-use-case&#34;&gt;My use case&lt;/h2&gt;
 &lt;p&gt;However, a month or so ago I got curious about comparing some loans which had a different twist than normal. Given some circumstances, I wanted to compare some loans where the loaner is willing to receive payments every few months yet with interests being compounded (that is, calculated) on a different time frame. Obviously, the easiest would be to compound interest at the same frequency as payments are made. Plus, probably most banks would not offer such flexible loans.&lt;/p&gt;
 &lt;p&gt;Digging around, I did find modifications to the annuity formula that allow non-monthly payments (&lt;span class=&#34;showtooltip&#34; title=&#34;(2014). &#39;Compound Interest Calculator.&#39; .&#34;&gt;&lt;a href=&#34;http://www.calculator.net/compound-interest-calculator.html&#34;&gt;Compound Interest Formula&lt;/a&gt;&lt;/span&gt;) and (&lt;span class=&#34;showtooltip&#34; title=&#34;(2014). &#39;Compound Interest.&#39; .&#34;&gt;&lt;a href=&#34;http://math.about.com/library/weekly/aa042002a.htm&#34;&gt;What is compound interest?&lt;/a&gt;&lt;/span&gt;).&lt;/p&gt;
 &lt;h2 id=&#34;shiny-app&#34;&gt;shiny app&lt;/h2&gt;
-&lt;p&gt;Being interested in &lt;code&gt;R&lt;/code&gt; code, &lt;a href=&#34;http://www.rstudio.com/shiny/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;shiny&lt;/a&gt; (&lt;span class=&#34;showtooltip&#34; title=&#34;RStudio and Inc. (2014). shiny: Web Application Framework for R. R package version 0.9.1.&#34;&gt;&lt;a href=&#34;http://CRAN.R-project.org/package=shiny&#34;&gt;RStudio Inc.&lt;/a&gt;&lt;/span&gt;) apps and trying out integrating &lt;a href=&#34;http://rcharts.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;rCharts&lt;/a&gt; (&lt;span class=&#34;showtooltip&#34; title=&#34;Vaidyanathan R (2013). rCharts: Interactive Charts using Polycharts.js. R package version 0.4.2.&#34;&gt;&lt;a href=&#34;&#34;&gt;Vaidyanathan, 2013&lt;/a&gt;&lt;/span&gt;) with shiny, I ended up coding my own mortgage calculator which you can find &lt;a href=&#34;http://glimmer.rstudio.com/lcolladotor/mortgage/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt; (&lt;span class=&#34;showtooltip&#34; title=&#34;(2014). &#39;Simple Mortgage Calculator.&#39; .&#34;&gt;&lt;a href=&#34;http://glimmer.rstudio.com/lcolladotor/mortgage/&#34;&gt;Simple Mortage Calculator&lt;/a&gt;&lt;/span&gt;). The code is publicly available at &lt;a href=&#34;https://github.com/lcolladotor/mortgage&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;GitHub&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Being interested in &lt;code&gt;R&lt;/code&gt; code, 
+ (&lt;span class=&#34;showtooltip&#34; title=&#34;RStudio and Inc. (2014). shiny: Web Application Framework for R. R package version 0.9.1.&#34;&gt;&lt;a href=&#34;http://CRAN.R-project.org/package=shiny&#34;&gt;RStudio Inc.&lt;/a&gt;&lt;/span&gt;) apps and trying out integrating 
+ (&lt;span class=&#34;showtooltip&#34; title=&#34;Vaidyanathan R (2013). rCharts: Interactive Charts using Polycharts.js. R package version 0.4.2.&#34;&gt;&lt;a href=&#34;&#34;&gt;Vaidyanathan, 2013&lt;/a&gt;&lt;/span&gt;) with shiny, I ended up coding my own mortgage calculator which you can find 
+ (&lt;span class=&#34;showtooltip&#34; title=&#34;(2014). &#39;Simple Mortgage Calculator.&#39; .&#34;&gt;&lt;a href=&#34;http://glimmer.rstudio.com/lcolladotor/mortgage/&#34;&gt;Simple Mortage Calculator&lt;/a&gt;&lt;/span&gt;). The code is publicly available at 
+.&lt;/p&gt;
 &lt;p&gt;It has a couple of simple inputs:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Amount to borrow&lt;/li&gt;
@@ -1139,25 +1251,38 @@ URL: &lt;a href=&#34;https://www.R-project.org/&#34;&gt;https://www.R-project.or
 &lt;/center&gt;
 &lt;p&gt;Next, the information is shown in more detail as an interactive data table (&lt;span class=&#34;showtooltip&#34; title=&#34;(2014). &#39;DataTables (table plug-in for jQuery).&#39; .&#34;&gt;&lt;a href=&#34;https://datatables.net/&#34;&gt;DataTables&lt;/a&gt;&lt;/span&gt;) 12 months at a time. The interactive part makes it very easy to search for a specific month and look at the state of the loan.&lt;/p&gt;
 &lt;p&gt;Finally, you can download the amortization table in CSV format for your records.&lt;/p&gt;
-&lt;p&gt;PS You can also access the app via shinyapps at this &lt;a href=&#34;https://lcolladotor.shinyapps.io/mortgage2/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;url&lt;/a&gt;. It is the first time I&amp;rsquo;ve deployed an app there as I wanted to test shinyapps out.&lt;/p&gt;
+&lt;p&gt;PS You can also access the app via shinyapps at this 
+. It is the first time I&amp;rsquo;ve deployed an app there as I wanted to test shinyapps out.&lt;/p&gt;
 &lt;h2 id=&#34;conclusions&#34;&gt;Conclusions&lt;/h2&gt;
-&lt;p&gt;The experience of coding the &lt;a href=&#34;http://glimmer.rstudio.com/lcolladotor/mortgage/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;shiny app&lt;/a&gt; (&lt;span class=&#34;showtooltip&#34; title=&#34;(2014). &#39;Simple Mortgage Calculator.&#39; .&#34;&gt;&lt;a href=&#34;http://glimmer.rstudio.com/lcolladotor/mortgage/&#34;&gt;Simple Mortage Calculator&lt;/a&gt;&lt;/span&gt;) was interesting as I did learn a couple of new things. The same was true for figuring out the calculations for the more flexible options.&lt;/p&gt;
+&lt;p&gt;The experience of coding the 
+ (&lt;span class=&#34;showtooltip&#34; title=&#34;(2014). &#39;Simple Mortgage Calculator.&#39; .&#34;&gt;&lt;a href=&#34;http://glimmer.rstudio.com/lcolladotor/mortgage/&#34;&gt;Simple Mortage Calculator&lt;/a&gt;&lt;/span&gt;) was interesting as I did learn a couple of new things. The same was true for figuring out the calculations for the more flexible options.&lt;/p&gt;
 &lt;p&gt;Finally, but not least, the shiny app was useful for my use case and was informative for comparing different loan options. Hopefully it will be useful for other users!&lt;/p&gt;
 &lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
 &lt;p&gt;Citations made with &lt;code&gt;knitcitations&lt;/code&gt; (&lt;span class=&#34;showtooltip&#34; title=&#34;Boettiger C (2014). knitcitations: Citations for knitr markdown files. R package version 0.5-0.&#34;&gt;&lt;a href=&#34;http://CRAN.R-project.org/package=knitcitations&#34;&gt;Boettiger, 2014&lt;/a&gt;&lt;/span&gt;).&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;Mortgage loan - Wikipedia, the free encyclopedia.  &lt;em&gt;Wikipedia&lt;/em&gt;  &lt;a href=&#34;http://en.wikipedia.org/wiki/Mortgage_loan&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;http://en.wikipedia.org/wiki/Mortgage_loan&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Amortization calculator - Wikipedia, the free encyclopedia.  &lt;em&gt;Wikipedia&lt;/em&gt;  &lt;a href=&#34;http://en.wikipedia.org/wiki/Amortization_calculator&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;http://en.wikipedia.org/wiki/Amortization_calculator&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;C,   (2010) Mortgage Calculator (and Amortization Charts) with R.  &lt;em&gt;R-Chart&lt;/em&gt;  &lt;a href=&#34;http://www.r-chart.com/2010/11/mortgage-calculator-and-amortization.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;http://www.r-chart.com/2010/11/mortgage-calculator-and-amortization.html&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;BioStatMatt,  Mortgage Refinance Calculator | BioStatMatt.  &lt;em&gt;BioStatMatt&lt;/em&gt;  &lt;a href=&#34;http://biostatmatt.com/archives/1908&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;http://biostatmatt.com/archives/1908&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Compound Interest Calculator.  &lt;a href=&#34;http://www.calculator.net/compound-interest-calculator.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;http://www.calculator.net/compound-interest-calculator.html&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Compound Interest.  &lt;a href=&#34;http://math.about.com/library/weekly/aa042002a.htm&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;http://math.about.com/library/weekly/aa042002a.htm&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Simple Mortgage Calculator.  &lt;a href=&#34;http://glimmer.rstudio.com/lcolladotor/mortgage/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;http://glimmer.rstudio.com/lcolladotor/mortgage/&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Novus Partners,  Line Chart With View Finder - NVD3.  &lt;a href=&#34;http://nvd3.org//examples/lineWithFocus.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;http://nvd3.org//examples/lineWithFocus.html&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;DataTables (table plug-in for jQuery).  &lt;em&gt;DataTables (jQuery plug-in)&lt;/em&gt;  &lt;a href=&#34;https://datatables.net/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://datatables.net/&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Carl Boettiger,   (2014) knitcitations: Citations for knitr markdown files.  &lt;a href=&#34;http://CRAN.R-project.org/package=knitcitations&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;http://CRAN.R-project.org/package=knitcitations&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Mortgage loan - Wikipedia, the free encyclopedia.  &lt;em&gt;Wikipedia&lt;/em&gt;  
+&lt;/li&gt;
+&lt;li&gt;Amortization calculator - Wikipedia, the free encyclopedia.  &lt;em&gt;Wikipedia&lt;/em&gt;  
+&lt;/li&gt;
+&lt;li&gt;C,   (2010) Mortgage Calculator (and Amortization Charts) with R.  &lt;em&gt;R-Chart&lt;/em&gt;  
+&lt;/li&gt;
+&lt;li&gt;BioStatMatt,  Mortgage Refinance Calculator | BioStatMatt.  &lt;em&gt;BioStatMatt&lt;/em&gt;  
+&lt;/li&gt;
+&lt;li&gt;Compound Interest Calculator.  
+&lt;/li&gt;
+&lt;li&gt;Compound Interest.  
+&lt;/li&gt;
+&lt;li&gt;Simple Mortgage Calculator.  
+&lt;/li&gt;
+&lt;li&gt;Novus Partners,  Line Chart With View Finder - NVD3.  
+&lt;/li&gt;
+&lt;li&gt;DataTables (table plug-in for jQuery).  &lt;em&gt;DataTables (jQuery plug-in)&lt;/em&gt;  
+&lt;/li&gt;
+&lt;li&gt;Carl Boettiger,   (2014) knitcitations: Citations for knitr markdown files.  
+&lt;/li&gt;
 &lt;li&gt;Ramnath Vaidyanathan,   (2013) rCharts: Interactive Charts using Polycharts.js.&lt;/li&gt;
-&lt;li&gt;RStudio , Inc. ,   (2014) shiny: Web Application Framework for R.  &lt;a href=&#34;http://CRAN.R-project.org/package=shiny&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;http://CRAN.R-project.org/package=shiny&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;RStudio , Inc. ,   (2014) shiny: Web Application Framework for R.  
+&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&#34;reproducibility&#34;&gt;Reproducibility&lt;/h3&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-r&#34; data-lang=&#34;r&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nf&#34;&gt;sessionInfo&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;()&lt;/span&gt;
@@ -1177,7 +1302,10 @@ URL: &lt;a href=&#34;https://www.R-project.org/&#34;&gt;https://www.R-project.or
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;##  [1] codetools_0.2-8 digest_0.6.4    evaluate_0.5.3  formatR_0.10   &lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;##  [5] httr_0.3        RCurl_1.95-4.1  stringr_0.6.2   tools_3.1.0    &lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;##  [9] XML_3.98-1.1    xtable_1.7-3&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Check other &lt;a href=&#34;https://twitter.com/jhubiostat&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;@jhubiostat&lt;/a&gt; student blogs at &lt;a href=&#34;http://bmorebiostat.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bmore Biostats&lt;/a&gt; as well as topics on &lt;a href=&#34;https://twitter.com/search?q=%23rstats&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;#rstats&lt;/a&gt;.&lt;/p&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Check other 
+ student blogs at 
+ as well as topics on 
+.&lt;/p&gt;
 </description>
     </item>
     

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>tutorial | L. Collado-Torres</title>
+    <title>Tutorial | L. Collado-Torres</title>
     <link>https://lcolladotor.github.io/tag/tutorial/</link>
       <atom:link href="https://lcolladotor.github.io/tag/tutorial/index.xml" rel="self" type="application/rss+xml" />
-    <description>tutorial</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Wed, 18 Sep 2019 00:00:00 +0000</lastBuildDate>
+    <description>Tutorial</description>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 18 Sep 2019 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://lcolladotor.github.io/media/icon_hu2b32c4ab415f12f472f73c7b0301b0d1_19400_512x512_fill_lanczos_center_3.png</url>
-      <title>tutorial</title>
+      <url>https://lcolladotor.github.io/media/logo_hu_658310d2c2bab7bd.png</url>
+      <title>Tutorial</title>
       <link>https://lcolladotor.github.io/tag/tutorial/</link>
     </image>
     
@@ -19,22 +19,31 @@
       <guid>https://lcolladotor.github.io/2019/09/18/windows-user-space-issues-with-installing-r-packages/</guid>
       <description>&lt;p&gt;Are you a Microsoft Windows &lt;code&gt;R&lt;/code&gt; user? Does your Windows username include a space? Like &lt;code&gt;Firstname Lastname&lt;/code&gt;. Then you might occassionally run into issues installing packages due to spaces.&lt;/p&gt;
 &lt;h3 id=&#34;solutions&#34;&gt;Solutions&lt;/h3&gt;
-&lt;p&gt;You could either re-install Windows with a username that has no spaces such as &lt;code&gt;Lastname&lt;/code&gt; ^[This is the case in the Bioconductor Windows build machine where the username is &lt;code&gt;biocbuild&lt;/code&gt; as you can see &lt;a href=&#34;http://bioconductor.org/checkResults/release/bioc-LATEST/recount/tokay2-install.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.], but that&amp;rsquo;s probably not an easy option. Or you can:&lt;/p&gt;
+&lt;p&gt;You could either re-install Windows with a username that has no spaces such as &lt;code&gt;Lastname&lt;/code&gt; ^[This is the case in the Bioconductor Windows build machine where the username is &lt;code&gt;biocbuild&lt;/code&gt; as you can see 
+.], but that&amp;rsquo;s probably not an easy option. Or you can:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;Edit your &lt;code&gt;TMP&lt;/code&gt; and &lt;code&gt;TEMP&lt;/code&gt; environment variables to a location with no spaces, like &lt;code&gt;C:\TEMP&lt;/code&gt; following instructions like &lt;a href=&#34;https://www.howtogeek.com/285710/how-to-move-windows-temporary-folders-to-another-drive/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;these ones&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Edit your &lt;code&gt;TMP&lt;/code&gt; and &lt;code&gt;TEMP&lt;/code&gt; environment variables to a location with no spaces, like &lt;code&gt;C:\TEMP&lt;/code&gt; following instructions like 
+.&lt;/li&gt;
 &lt;li&gt;Preferably install &lt;code&gt;R&lt;/code&gt; at a location with no spaces, like &lt;code&gt;C:\R&lt;/code&gt;, instead of the default &lt;code&gt;C:\Program Files&lt;/code&gt; ^[In the Bioconductor Windows build machines there are again no spaces in the path to the R installation and the library where packages are installed.].&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&#34;backstory&#34;&gt;Backstory&lt;/h3&gt;
-&lt;p&gt;A co-worker wanted to install the &lt;em&gt;&lt;a href=&#34;https://bioconductor.org/packages/3.17/clusterprofiler&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;clusterprofiler&lt;/a&gt;&lt;/em&gt; Bioconductor package which depends on the &lt;em&gt;&lt;a href=&#34;https://bioconductor.org/packages/3.17/DO.db&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;DO.db&lt;/a&gt;&lt;/em&gt; Bioconductor package. This co-worker uses a Windows machine that has a username with a space. Let&amp;rsquo;s say it was me with &lt;code&gt;Leo Collado&lt;/code&gt; to keep them anonymous. The &lt;em&gt;&lt;a href=&#34;https://bioconductor.org/packages/3.17/DO.db&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;DO.db&lt;/a&gt;&lt;/em&gt; is only available as a &amp;ldquo;Source&amp;rdquo; package with no Windows binary as you can see &lt;a href=&#34;http://bioconductor.org/packages/release/data/annotation/html/DO.db.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;![](&lt;a href=&#34;http://lcolladotor.github.io/post/2019-09-18-windows-user-space-issues-with-installing-r-packages_files/Screen&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;http://lcolladotor.github.io/post/2019-09-18-windows-user-space-issues-with-installing-r-packages_files/Screen&lt;/a&gt; Shot 2019-09-17 at 10.33.47 PM.png){width=600px}&lt;/p&gt;
+&lt;p&gt;A co-worker wanted to install the &lt;em&gt;
+&lt;/em&gt; Bioconductor package which depends on the &lt;em&gt;
+&lt;/em&gt; Bioconductor package. This co-worker uses a Windows machine that has a username with a space. Let&amp;rsquo;s say it was me with &lt;code&gt;Leo Collado&lt;/code&gt; to keep them anonymous. The &lt;em&gt;
+&lt;/em&gt; is only available as a &amp;ldquo;Source&amp;rdquo; package with no Windows binary as you can see 
+.&lt;/p&gt;
+&lt;p&gt;![](
+ Shot 2019-09-17 at 10.33.47 PM.png){width=600px}&lt;/p&gt;
 &lt;p&gt;This means that &lt;code&gt;R&lt;/code&gt; has to:&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;download a &lt;code&gt;tar.gz&lt;/code&gt; file,&lt;/li&gt;
 &lt;li&gt;uncompress it,&lt;/li&gt;
 &lt;li&gt;and then install it.&lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;In particular, we are talking about &lt;a href=&#34;http://bioconductor.org/packages/release/data/annotation/src/contrib/DO.db_2.9.tar.gz&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;DO.db_2.9.tar.gz&lt;/code&gt;&lt;/a&gt; in this case.&lt;/p&gt;
-&lt;p&gt;The installation instructions for &lt;em&gt;&lt;a href=&#34;https://bioconductor.org/packages/3.17/DO.db&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;DO.db&lt;/a&gt;&lt;/em&gt; are:&lt;/p&gt;
+&lt;p&gt;In particular, we are talking about 
+ in this case.&lt;/p&gt;
+&lt;p&gt;The installation instructions for &lt;em&gt;
+&lt;/em&gt; are:&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-r&#34; data-lang=&#34;r&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;kr&#34;&gt;if&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;!&lt;/span&gt;&lt;span class=&#34;nf&#34;&gt;requireNamespace&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;BiocManager&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;quietly&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;TRUE&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;))&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;nf&#34;&gt;install.packages&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;BiocManager&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
@@ -56,7 +65,8 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;n&#34;&gt;The&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;downloaded&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;source&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;packages&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;are&lt;/span&gt; &lt;span class=&#34;kr&#34;&gt;in&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;        ‘&lt;span class=&#34;n&#34;&gt;C&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;:&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;\Users\Leo&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;Collado\AppData\Local\Temp\RtmpqiBJ53\downloaded_packages&lt;/span&gt;’
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;If you search on Google the error message you&amp;rsquo;ll find links like &lt;a href=&#34;https://stackoverflow.com/questions/25487593/r-what-does-incomplete-block-on-file-mean&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;this one&lt;/a&gt; which hint towards an incomplete download. But the download works. You can even download the file and try to run &lt;code&gt;untar()&lt;/code&gt; manually and it will fail.&lt;/p&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;If you search on Google the error message you&amp;rsquo;ll find links like 
+ which hint towards an incomplete download. But the download works. You can even download the file and try to run &lt;code&gt;untar()&lt;/code&gt; manually and it will fail.&lt;/p&gt;
 &lt;p&gt;We were told to try installing R at a location with no spaces, so by this point, R was installed at &lt;code&gt;C:\R\R-3.6.0\&lt;/code&gt;, hence the &lt;code&gt;lib&lt;/code&gt; specification you see above, though it&amp;rsquo;s irrelevant for these errors.&lt;/p&gt;
 &lt;p&gt;Uncompressing the &lt;code&gt;tar.gz&lt;/code&gt; file is done by &lt;code&gt;utils::untar()&lt;/code&gt;. If you look at the code for &lt;code&gt;utils::untar()&lt;/code&gt; you&amp;rsquo;ll see:&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-r&#34; data-lang=&#34;r&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;## The function definition of utils::untar&lt;/span&gt;
@@ -102,13 +112,18 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;n&#34;&gt;installation&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;of&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;package&lt;/span&gt; ‘&lt;span class=&#34;n&#34;&gt;C&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;:/&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;R&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;/&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;DO.db&lt;/span&gt;’ &lt;span class=&#34;n&#34;&gt;had&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;non&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;-&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;zero&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;exit&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;status&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;o&#34;&gt;&amp;gt;&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Oh noes! It didn&amp;rsquo;t work 😖 What happened?&lt;/p&gt;
-&lt;p&gt;If you look closely, you&amp;rsquo;ll see that it says &lt;code&gt;ARGUMENT &#39;Collado\AppData\Local\Temp\Rtmp8EQDjB\Rin2ef05088650f&#39; __ignored__&lt;/code&gt;. Wait! &lt;code&gt;Collado&lt;/code&gt; is the &lt;code&gt;Lastname&lt;/code&gt; portion of the username! So we have another space issue ^[By the way, at this point I thought that the error was related to &lt;code&gt;Error: object &#39;ÿþ&#39; not found&lt;/code&gt; and maybe some encoding issues since the &lt;em&gt;&lt;a href=&#34;https://bioconductor.org/packages/3.17/DO.db&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;DO.db&lt;/a&gt;&lt;/em&gt; package has Chinese characters.]. That structure though looks very familiar, it&amp;rsquo;s from &lt;code&gt;base::tempdir()&lt;/code&gt;!&lt;/p&gt;
+&lt;p&gt;If you look closely, you&amp;rsquo;ll see that it says &lt;code&gt;ARGUMENT &#39;Collado\AppData\Local\Temp\Rtmp8EQDjB\Rin2ef05088650f&#39; __ignored__&lt;/code&gt;. Wait! &lt;code&gt;Collado&lt;/code&gt; is the &lt;code&gt;Lastname&lt;/code&gt; portion of the username! So we have another space issue ^[By the way, at this point I thought that the error was related to &lt;code&gt;Error: object &#39;ÿþ&#39; not found&lt;/code&gt; and maybe some encoding issues since the &lt;em&gt;
+&lt;/em&gt; package has Chinese characters.]. That structure though looks very familiar, it&amp;rsquo;s from &lt;code&gt;base::tempdir()&lt;/code&gt;!&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-r&#34; data-lang=&#34;r&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;o&#34;&gt;&amp;gt;&lt;/span&gt; &lt;span class=&#34;nf&#34;&gt;tempdir&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;()&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;n&#34;&gt;[1]&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;&amp;#34;C:\\Users\\Leo Collado\\AppData\\Local\\Temp\\RtmpqiBJ53&amp;#34;&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;The help file for &lt;code&gt;?tempdir&lt;/code&gt; contained the clues to solving this issue.&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;By default, tmpdir will be the directory given by tempdir().
+
+
+
+  
+  &lt;blockquote class=&#34;border-l-4 border-neutral-300 dark:border-neutral-600 pl-4 italic text-neutral-600 dark:text-neutral-400 my-6&#34;&gt;
+    &lt;p&gt;By default, tmpdir will be the directory given by tempdir().
 This will be a subdirectory of the per-session temporary directory
 found by the following rule when the R session is started.
 The environment variables TMPDIR, TMP and TEMP are checked in turn
@@ -117,8 +132,11 @@ if none succeeds ‘/tmp’ is used. The path should not contain spaces.
 Note that setting any of these environment variables in the R session
 has no effect on tempdir(): the per-session temporary directory is
 created before the interpreter is started.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;We can set the &lt;code&gt;TMPDIR&lt;/code&gt; environment variable which will be used by the R session spawned inside the installation of &lt;em&gt;&lt;a href=&#34;https://bioconductor.org/packages/3.17/DO.db&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;DO.db&lt;/a&gt;&lt;/em&gt; and&amp;hellip; it works!&lt;/p&gt;
+
+  &lt;/blockquote&gt;
+
+&lt;p&gt;We can set the &lt;code&gt;TMPDIR&lt;/code&gt; environment variable which will be used by the R session spawned inside the installation of &lt;em&gt;
+&lt;/em&gt; and&amp;hellip; it works!&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-r&#34; data-lang=&#34;r&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;o&#34;&gt;&amp;gt;&lt;/span&gt; &lt;span class=&#34;nf&#34;&gt;Sys.setenv&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;TMPDIR&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;&amp;#39;C:/R/tmp_leo&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;o&#34;&gt;&amp;gt;&lt;/span&gt; &lt;span class=&#34;nf&#34;&gt;Sys.getenv&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#39;TMPDIR&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;n&#34;&gt;[1]&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;&amp;#34;C:/R/tmp_leo&amp;#34;&lt;/span&gt;
@@ -157,7 +175,8 @@ created before the interpreter is started.&lt;/p&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;o&#34;&gt;*&lt;/span&gt; &lt;span class=&#34;nf&#34;&gt;DONE &lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;DO.db&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;n&#34;&gt;Making&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;&amp;#39;packages.html&amp;#39;&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;...&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;done&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h4 id=&#34;clusterprofiler-installation&#34;&gt;&lt;code&gt;clusterProfiler&lt;/code&gt; installation&lt;/h4&gt;
-&lt;p&gt;Now we can continue and install &lt;em&gt;&lt;a href=&#34;https://bioconductor.org/packages/3.17/clusterProfiler&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;clusterProfiler&lt;/a&gt;&lt;/em&gt;, right?&lt;/p&gt;
+&lt;p&gt;Now we can continue and install &lt;em&gt;
+&lt;/em&gt;, right?&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-r&#34; data-lang=&#34;r&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;o&#34;&gt;&amp;gt;&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;BiocManager&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;::&lt;/span&gt;&lt;span class=&#34;nf&#34;&gt;install&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#39;clusterProfiler&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;lib&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;&amp;#39;C:/R/R-3.6.0/library&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;n&#34;&gt;Bioconductor&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;version&lt;/span&gt; &lt;span class=&#34;m&#34;&gt;3.9&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;BiocManager&lt;/span&gt; &lt;span class=&#34;m&#34;&gt;1.30.4&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;),&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;R&lt;/span&gt; &lt;span class=&#34;m&#34;&gt;3.6.0&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;2019-04-26&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;n&#34;&gt;Installing&lt;/span&gt; &lt;span class=&#34;nf&#34;&gt;package&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;s&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;&amp;#39;clusterProfiler&amp;#39;&lt;/span&gt;
@@ -187,13 +206,19 @@ created before the interpreter is started.&lt;/p&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;n&#34;&gt;The&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;downloaded&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;source&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;packages&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;are&lt;/span&gt; &lt;span class=&#34;kr&#34;&gt;in&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;        ‘&lt;span class=&#34;n&#34;&gt;C&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;:&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;\Users\Leo&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;Collado\AppData\Local\Temp\RtmpqiBJ53\downloaded_packages&lt;/span&gt;’
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;The issue is again that &lt;code&gt;utils:::untar2()&lt;/code&gt; and thus &lt;code&gt;utils::untar()&lt;/code&gt; does not like spaces in the paths. If we look at where the packages were downloaded more closely, we can see a space there at &lt;code&gt;C:\Users\Leo Collado\AppData\Local\Temp\RtmpqiBJ53\downloaded_packages&lt;/code&gt;. If you check the help file for &lt;code&gt;utils::install.packages()&lt;/code&gt; you&amp;rsquo;ll see that &lt;code&gt;destdir&lt;/code&gt; controls this:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;destdir&lt;/p&gt;
+
+
+
+  
+  &lt;blockquote class=&#34;border-l-4 border-neutral-300 dark:border-neutral-600 pl-4 italic text-neutral-600 dark:text-neutral-400 my-6&#34;&gt;
+    &lt;p&gt;destdir&lt;/p&gt;
 &lt;p&gt;directory where downloaded packages are stored. If it is NULL
 (the default) a subdirectory downloaded_packages of the session
 temporary directory will be used (and the files will be deleted
 at the end of the session).&lt;/p&gt;
-&lt;/blockquote&gt;
+
+  &lt;/blockquote&gt;
+
 &lt;p&gt;If we dig into &lt;code&gt;utils::install.packages()&lt;/code&gt; we can see how this comes to play.&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-r&#34; data-lang=&#34;r&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;## Part of utils::install.packages()&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;kr&#34;&gt;if&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;nf&#34;&gt;is.null&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;destdir&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;&amp;amp;&amp;amp;&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;nonlocalrepos&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
@@ -202,8 +227,10 @@ at the end of the session).&lt;/p&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;nf&#34;&gt;stop&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;nf&#34;&gt;gettextf&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;unable to create temporary directory %s&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; 
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;      &lt;span class=&#34;nf&#34;&gt;sQuote&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;tmpd&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)),&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;domain&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;NA&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Setting the environment variable &lt;code&gt;TMPDIR&lt;/code&gt; doesn&amp;rsquo;t work here as the instructions for &lt;code&gt;tempdir()&lt;/code&gt; specify ^[Didn&amp;rsquo;t stop me from trying hehe. I tried using &lt;code&gt;usethis::edit_r_profile()&lt;/code&gt; and adding &lt;code&gt;Sys.setenv(TMPDIR = &#39;C:/R/tmp_leo&#39;)&lt;/code&gt; but that didn&amp;rsquo;t work.] although I now see that you can edit the &lt;code&gt;.Renviron&lt;/code&gt; file as instructed &lt;a href=&#34;https://stackoverflow.com/questions/17107206/change-temporary-directory&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;In any case, if we specify a &lt;code&gt;destdir&lt;/code&gt; without spaces we overide the need to control &lt;code&gt;tempdir()&lt;/code&gt;, enable &lt;code&gt;utils::untar()&lt;/code&gt; to work and we can finally install &lt;em&gt;&lt;a href=&#34;https://bioconductor.org/packages/3.17/clusterProfiler&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;clusterProfiler&lt;/a&gt;&lt;/em&gt; 🎉.&lt;/p&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Setting the environment variable &lt;code&gt;TMPDIR&lt;/code&gt; doesn&amp;rsquo;t work here as the instructions for &lt;code&gt;tempdir()&lt;/code&gt; specify ^[Didn&amp;rsquo;t stop me from trying hehe. I tried using &lt;code&gt;usethis::edit_r_profile()&lt;/code&gt; and adding &lt;code&gt;Sys.setenv(TMPDIR = &#39;C:/R/tmp_leo&#39;)&lt;/code&gt; but that didn&amp;rsquo;t work.] although I now see that you can edit the &lt;code&gt;.Renviron&lt;/code&gt; file as instructed 
+.&lt;/p&gt;
+&lt;p&gt;In any case, if we specify a &lt;code&gt;destdir&lt;/code&gt; without spaces we overide the need to control &lt;code&gt;tempdir()&lt;/code&gt;, enable &lt;code&gt;utils::untar()&lt;/code&gt; to work and we can finally install &lt;em&gt;
+&lt;/em&gt; 🎉.&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-r&#34; data-lang=&#34;r&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;o&#34;&gt;&amp;gt;&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;BiocManager&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;::&lt;/span&gt;&lt;span class=&#34;nf&#34;&gt;install&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#39;clusterProfiler&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;lib&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;&amp;#39;C:/R/R-3.6.0/library&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;destdir&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;&amp;#39;C:/R/dest_leo&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;n&#34;&gt;Bioconductor&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;version&lt;/span&gt; &lt;span class=&#34;m&#34;&gt;3.9&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;BiocManager&lt;/span&gt; &lt;span class=&#34;m&#34;&gt;1.30.4&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;),&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;R&lt;/span&gt; &lt;span class=&#34;m&#34;&gt;3.6.0&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;2019-04-26&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;n&#34;&gt;Installing&lt;/span&gt; &lt;span class=&#34;nf&#34;&gt;package&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;s&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;&amp;#39;clusterProfiler&amp;#39;&lt;/span&gt;
@@ -258,16 +285,21 @@ at the end of the session).&lt;/p&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;o&#34;&gt;*&lt;/span&gt; &lt;span class=&#34;nf&#34;&gt;DONE &lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;GO.db&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;n&#34;&gt;Making&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;&amp;#39;packages.html&amp;#39;&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;...&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;done&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;closing&#34;&gt;Closing&lt;/h3&gt;
-&lt;p&gt;All of the above seemed like too much. In addition, it seemed like &lt;code&gt;BiocManager::install(&#39;hypeR&#39;, destdir = &#39;C:/R/dest_leo&#39;)&lt;/code&gt; was not working ^[I would need to test this more before reporting it properly to Bioconductor.]. I likely missed something here earlier today. So controlling &lt;code&gt;utils::tempdir()&lt;/code&gt; seemed like the easiest solution such that the defaults of where a package gets downloaded, uncompressed, etc all worked. And the simplest solution we thought of was to create the &lt;code&gt;C:\TEMP&lt;/code&gt; directory and update the Windows environment variables &lt;code&gt;TMP&lt;/code&gt; and &lt;code&gt;TEMP&lt;/code&gt; to &lt;a href=&#34;https://www.howtogeek.com/285710/how-to-move-windows-temporary-folders-to-another-drive/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;point&lt;/a&gt; to that location. Then, the rest of the commands worked without having to specify &lt;code&gt;lib&lt;/code&gt; or &lt;code&gt;destdir&lt;/code&gt; or manually run &lt;code&gt;utils::untar()&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;All of the above seemed like too much. In addition, it seemed like &lt;code&gt;BiocManager::install(&#39;hypeR&#39;, destdir = &#39;C:/R/dest_leo&#39;)&lt;/code&gt; was not working ^[I would need to test this more before reporting it properly to Bioconductor.]. I likely missed something here earlier today. So controlling &lt;code&gt;utils::tempdir()&lt;/code&gt; seemed like the easiest solution such that the defaults of where a package gets downloaded, uncompressed, etc all worked. And the simplest solution we thought of was to create the &lt;code&gt;C:\TEMP&lt;/code&gt; directory and update the Windows environment variables &lt;code&gt;TMP&lt;/code&gt; and &lt;code&gt;TEMP&lt;/code&gt; to 
+ to that location. Then, the rest of the commands worked without having to specify &lt;code&gt;lib&lt;/code&gt; or &lt;code&gt;destdir&lt;/code&gt; or manually run &lt;code&gt;utils::untar()&lt;/code&gt;.&lt;/p&gt;
 &lt;p&gt;As a whole, remember to look for spaces in the error messages! This is specially relevant when you are having issues as a Microsoft Windows &lt;code&gt;R&lt;/code&gt; user.&lt;/p&gt;
 &lt;p&gt;If you have other solutions for Microsoft Windows &lt;code&gt;R&lt;/code&gt; users with usernames that have at least one space, please let us know in the comments! Thank you! 🙌🏽&lt;/p&gt;
 &lt;h3 id=&#34;acknowledgments&#34;&gt;Acknowledgments&lt;/h3&gt;
 &lt;p&gt;This blog post was made possible thanks to:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://bioconductor.org/packages/3.17/BiocStyle&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;BiocStyle&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Oles_2023&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bioconductor.org/packages/BiocStyle&#39;&gt;Oleś, 2023&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=blogdown&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;blogdown&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Xie_2017&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bookdown.org/yihui/blogdown/&#39;&gt;Xie, Hill, and Thomas, 2017&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=knitcitations&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;knitcitations&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Boettiger_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=knitcitations&#39;&gt;Boettiger, 2021&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=sessioninfo&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;sessioninfo&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Wickham_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=sessioninfo&#39;&gt;Wickham, Chang, Flight, Müller et al., 2021&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Oles_2023&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bioconductor.org/packages/BiocStyle&#39;&gt;Oleś, 2023&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Xie_2017&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bookdown.org/yihui/blogdown/&#39;&gt;Xie, Hill, and Thomas, 2017&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Boettiger_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=knitcitations&#39;&gt;Boettiger, 2021&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Wickham_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=sessioninfo&#39;&gt;Wickham, Chang, Flight, Müller et al., 2021&lt;/a&gt;)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
 &lt;p&gt;&lt;a id=&#39;bib-Boettiger_2021&#39;&gt;&lt;/a&gt;&lt;a href=&#34;#cite-Boettiger_2021&#34;&gt;[1]&lt;/a&gt;&lt;cite&gt;
@@ -362,15 +394,20 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
       <link>https://lcolladotor.github.io/2019/04/02/how-to-write-academic-documents-with-googledocs/</link>
       <pubDate>Tue, 02 Apr 2019 00:00:00 +0000</pubDate>
       <guid>https://lcolladotor.github.io/2019/04/02/how-to-write-academic-documents-with-googledocs/</guid>
-      <description>&lt;p&gt;These past months I’ve been mostly working on one &lt;em&gt;huge&lt;/em&gt; project which might be close to an end, hopefully! This project involves a massive manuscript with many supplementary figures and tables. Today we sent it out to other members in our team, and to celebrate, I’m now writing more 😅: though this is a blog post. I’m allowing myself to do so before I dive into the pile of tasks I haven’t completed&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. So I’m going to share with you the tools I’ve been using since 2018 or so for writing academic documents shared via &lt;a href=&#34;https://docs.google.com/document/u/0/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Google Docs&lt;/a&gt;. You can use these tools for manuscripts&lt;sup id=&#34;fnref:2&#34;&gt;&lt;a href=&#34;#fn:2&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;2&lt;/a&gt;&lt;/sup&gt;, capstone projects&lt;sup id=&#34;fnref:3&#34;&gt;&lt;a href=&#34;#fn:3&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;3&lt;/a&gt;&lt;/sup&gt;, and well, basically any document where you want to do any of the following:&lt;/p&gt;
+      <description>&lt;p&gt;These past months I’ve been mostly working on one &lt;em&gt;huge&lt;/em&gt; project which might be close to an end, hopefully! This project involves a massive manuscript with many supplementary figures and tables. Today we sent it out to other members in our team, and to celebrate, I’m now writing more 😅: though this is a blog post. I’m allowing myself to do so before I dive into the pile of tasks I haven’t completed&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. So I’m going to share with you the tools I’ve been using since 2018 or so for writing academic documents shared via 
+. You can use these tools for manuscripts&lt;sup id=&#34;fnref:2&#34;&gt;&lt;a href=&#34;#fn:2&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;2&lt;/a&gt;&lt;/sup&gt;, capstone projects&lt;sup id=&#34;fnref:3&#34;&gt;&lt;a href=&#34;#fn:3&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;3&lt;/a&gt;&lt;/sup&gt;, and well, basically any document where you want to do any of the following:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Automatic figure/table numbering&lt;/li&gt;
 &lt;li&gt;Insert math equations&lt;/li&gt;
 &lt;li&gt;Cite the literature&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Yes, you can do both with &lt;code&gt;LaTeX&lt;/code&gt; and you can collaborate with others using &lt;a href=&#34;https://www.overleaf.com&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Overleaf&lt;/a&gt;, but it’s really hard to convince others to use &lt;code&gt;LaTeX&lt;/code&gt; in my experience.&lt;/p&gt;
+&lt;p&gt;Yes, you can do both with &lt;code&gt;LaTeX&lt;/code&gt; and you can collaborate with others using 
+, but it’s really hard to convince others to use &lt;code&gt;LaTeX&lt;/code&gt; in my experience.&lt;/p&gt;
 &lt;h3 id=&#34;citations&#34;&gt;Citations&lt;/h3&gt;
-&lt;p&gt;There are many tools out there for you to organize the literature items you are reading or keeping tabs on. Some of them are &lt;a href=&#34;https://www.zotero.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Zotero&lt;/a&gt; and &lt;a href=&#34;https://www.mendeley.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Mendeley&lt;/a&gt;, which you might have heard about. The one that I highly recommend for writing documents with Google Docs is &lt;a href=&#34;https://f1000.com/work/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;F1000Workspace&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;There are many tools out there for you to organize the literature items you are reading or keeping tabs on. Some of them are 
+ and 
+, which you might have heard about. The one that I highly recommend for writing documents with Google Docs is 
+.&lt;/p&gt;
 &lt;h4 id=&#34;get-an-account&#34;&gt;Get an account&lt;/h4&gt;
 &lt;p&gt;First, you need to make an account. Worried about paying? Don’t worry, the accounts are &lt;strong&gt;free&lt;/strong&gt;&lt;sup id=&#34;fnref:4&#34;&gt;&lt;a href=&#34;#fn:4&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;4&lt;/a&gt;&lt;/sup&gt;!&lt;/p&gt;
 &lt;img src=&#34;http://lcolladotor.github.io/post/2019-04-02-how-to-write-academic-documents-with-googledocs_files/Screen%20Shot%202019-04-02%20at%205.37.26%20PM.png&#34; width=&#34;600&#34; /&gt;
@@ -381,9 +418,11 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;img src=&#34;http://lcolladotor.github.io/post/2019-04-02-how-to-write-academic-documents-with-googledocs_files/Screen%20Shot%202019-04-02%20at%205.36.54%20PM.png&#34; width=&#34;600&#34; /&gt;
 &lt;p&gt;Once you open your project page, at the top left you’ll see a big blue button called &lt;code&gt;Import References&lt;/code&gt;. Click on it.&lt;/p&gt;
 &lt;img src=&#34;http://lcolladotor.github.io/post/2019-04-02-how-to-write-academic-documents-with-googledocs_files/Screen%20Shot%202019-04-02%20at%205.43.57%20PM.png&#34; width=&#34;400&#34; /&gt;
-&lt;p&gt;As you can see, F1000Workspace allows you to import references from many different sources. I typically import using identifiers, either a &lt;code&gt;DOI&lt;/code&gt; or a &lt;code&gt;PMID&lt;/code&gt; one. They also have a browser add-on that you can use to import references into your library when using websites such as &lt;a href=&#34;https://www.ncbi.nlm.nih.gov/pubmed&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;PubMed&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;As you can see, F1000Workspace allows you to import references from many different sources. I typically import using identifiers, either a &lt;code&gt;DOI&lt;/code&gt; or a &lt;code&gt;PMID&lt;/code&gt; one. They also have a browser add-on that you can use to import references into your library when using websites such as 
+.&lt;/p&gt;
 &lt;h4 id=&#34;insert-references-into-a-google-doc&#34;&gt;Insert references into a Google Doc&lt;/h4&gt;
-&lt;p&gt;On your Google Chrome browser, install the F1000Workspace Google Docs add-on available &lt;a href=&#34;https://chrome.google.com/webstore/detail/f1000/daojhpgpccggokldfgfdmeckecckheej?utm_source=permalink&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;. Next, open up your Google Doc and you’ll see that &lt;code&gt;F1000&lt;/code&gt; appears in your toolbar. If you click on it, the F1000 interface will open on the right sidebar.&lt;/p&gt;
+&lt;p&gt;On your Google Chrome browser, install the F1000Workspace Google Docs add-on available 
+. Next, open up your Google Doc and you’ll see that &lt;code&gt;F1000&lt;/code&gt; appears in your toolbar. If you click on it, the F1000 interface will open on the right sidebar.&lt;/p&gt;
 &lt;img src=&#34;http://lcolladotor.github.io/post/2019-04-02-how-to-write-academic-documents-with-googledocs_files/Screen%20Shot%202019-04-02%20at%205.54.46%20PM.png&#34; width=&#34;300&#34; /&gt;
 &lt;p&gt;That interface lets you link your Google Doc to a particular F1000Workspace project, which I recommend doing. You can then go to &lt;code&gt;Insert citations&lt;/code&gt; and start searching your project citations. I typically search by name or by the identifier, which is particularly useful if I just added the reference to the project via the identifier on a separate browser tab.&lt;/p&gt;
 &lt;img src=&#34;http://lcolladotor.github.io/post/2019-04-02-how-to-write-academic-documents-with-googledocs_files/Screen%20Shot%202019-04-02%20at%205.54.10%20PM.png&#34; width=&#34;300&#34; /&gt;
@@ -395,19 +434,39 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;h4 id=&#34;notes&#34;&gt;Notes&lt;/h4&gt;
 &lt;p&gt;Well, not really. You’ll likely keep adding many citations as you keep working on your document. One thing that I’ve noticed is that the F1000Workspace add-on has a bit of trouble under “suggesting” mode or when the citation was inserted as a suggestion. So I recommend that you accept the suggestion first, then use “editing” mode for updating your bibliography file. It’s always good to keep an eye on what the add-on is doing so you can notice anything weird and undo it with ctrl + z (cmd + z in macOS).&lt;/p&gt;
 &lt;p&gt;And hey, did you know that F1000Workspace also works with Microsoft Word?&lt;/p&gt;
-&lt;p&gt;For more details, check the &lt;a href=&#34;https://f1000.com/work/#/faq/google-docs-add-on&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;FAQs&lt;/a&gt;.&lt;/p&gt;
-&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
-  &lt;iframe src=&#34;https://player.vimeo.com/video/153753002&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;vimeo video&#34; webkitallowfullscreen mozallowfullscreen allowfullscreen&gt;&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
-  &lt;iframe src=&#34;https://player.vimeo.com/video/141798183&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;vimeo video&#34; webkitallowfullscreen mozallowfullscreen allowfullscreen&gt;&lt;/iframe&gt;
-&lt;/div&gt;
+&lt;p&gt;For more details, check the 
+.&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;		&amp;lt;div
+				style=&amp;quot;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&amp;quot;&amp;gt;
+			&amp;lt;iframe
+				src=&amp;quot;https://player.vimeo.com/video/153753002?dnt=0&amp;quot;
+					style=&amp;quot;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&amp;quot; allow=&amp;quot;fullscreen&amp;quot;&amp;gt;
+			&amp;lt;/iframe&amp;gt;
+		&amp;lt;/div&amp;gt;
+
+
+
+		&amp;lt;div
+				style=&amp;quot;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&amp;quot;&amp;gt;
+			&amp;lt;iframe
+				src=&amp;quot;https://player.vimeo.com/video/141798183?dnt=0&amp;quot;
+					style=&amp;quot;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&amp;quot; allow=&amp;quot;fullscreen&amp;quot;&amp;gt;
+			&amp;lt;/iframe&amp;gt;
+		&amp;lt;/div&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;
 &lt;h3 id=&#34;automatic-figure-numbering&#34;&gt;Automatic figure numbering&lt;/h3&gt;
-&lt;p&gt;Now that we have figured out citations in Google Docs, lets learn how to cross reference figures, tables, equations, and whatever else you want. This is something that &lt;code&gt;LaTeX&lt;/code&gt; users are familiar with but that you can’t do out of the box in Google Docs or Microsoft Word (as far as I know). Luckily others have made add-ons that solve this problem. The one I use, and so do other 11,197 people as of today, is &lt;code&gt;Cross Reference&lt;/code&gt; available from the &lt;a href=&#34;https://chrome.google.com/webstore/detail/cross-reference/hknkaiempgninehdhkgekoeoilkapgob?utm_source=permalink&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Google Chrome Store&lt;/a&gt; for free.&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;This add-on allows the user to label equations, figures and tables and refer to them within the text. It now also allows users to create labels for any element. These elements are numbered automatically and references are updated to match. If their order changes, references update to match. If one is removed, references to it are highlighted in red in the text. The text and style of references and labels can be customised.&lt;/p&gt;
+&lt;p&gt;Now that we have figured out citations in Google Docs, lets learn how to cross reference figures, tables, equations, and whatever else you want. This is something that &lt;code&gt;LaTeX&lt;/code&gt; users are familiar with but that you can’t do out of the box in Google Docs or Microsoft Word (as far as I know). Luckily others have made add-ons that solve this problem. The one I use, and so do other 11,197 people as of today, is &lt;code&gt;Cross Reference&lt;/code&gt; available from the 
+ for free.&lt;/p&gt;
+
+
+
+  
+  &lt;blockquote class=&#34;border-l-4 border-neutral-300 dark:border-neutral-600 pl-4 italic text-neutral-600 dark:text-neutral-400 my-6&#34;&gt;
+    &lt;p&gt;This add-on allows the user to label equations, figures and tables and refer to them within the text. It now also allows users to create labels for any element. These elements are numbered automatically and references are updated to match. If their order changes, references update to match. If one is removed, references to it are highlighted in red in the text. The text and style of references and labels can be customised.&lt;/p&gt;
 &lt;p&gt;Insert labels and references as hyperlinks. Instead of a URL, add a code recognised by Cross Reference, then an underscore, then your choice of name.&lt;/p&gt;
-&lt;/blockquote&gt;
+
+  &lt;/blockquote&gt;
+
 &lt;h4 id=&#34;configuration&#34;&gt;Configuration&lt;/h4&gt;
 &lt;p&gt;Once you install &lt;code&gt;Cross Reference&lt;/code&gt;, you’ll see it listed under the &lt;code&gt;Add-ons&lt;/code&gt; menu in your Google Doc.&lt;/p&gt;
 &lt;img src=&#34;http://lcolladotor.github.io/post/2019-04-02-how-to-write-academic-documents-with-googledocs_files/Screen%20Shot%202019-04-02%20at%206.12.03%20PM.png&#34; width=&#34;400&#34; /&gt;
@@ -422,34 +481,34 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;p&gt;Then the same thing for the reference. In this case, the code for the reference is &lt;code&gt;#fig&lt;/code&gt;. The codes have to be at least 3 characters long for the references and 5 characters long for the labels.&lt;/p&gt;
 &lt;p&gt;In my documents I typically add configurations for supplementary figures and tables using:&lt;/p&gt;
 &lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;type&lt;/th&gt;
-&lt;th&gt;code: label&lt;/th&gt;
-&lt;th&gt;code: reference&lt;/th&gt;
-&lt;th&gt;text&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;Supplementary Figure&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;#sfigu&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;#sfi&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;Figure S&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;Supplementary Table&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;#stabl&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;#sta&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;Table S&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;Supplementary File&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;#supfi&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;#sup&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;Supplementary File&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;type&lt;/th&gt;
+					&lt;th&gt;code: label&lt;/th&gt;
+					&lt;th&gt;code: reference&lt;/th&gt;
+					&lt;th&gt;text&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;Supplementary Figure&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;#sfigu&lt;/code&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;#sfi&lt;/code&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;Figure S&lt;/code&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;Supplementary Table&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;#stabl&lt;/code&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;#sta&lt;/code&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;Table S&lt;/code&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;Supplementary File&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;#supfi&lt;/code&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;#sup&lt;/code&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;Supplementary File&lt;/code&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;h4 id=&#34;usage&#34;&gt;Usage&lt;/h4&gt;
 &lt;p&gt;Now that you have configured &lt;code&gt;Cross Reference&lt;/code&gt; you can start using it. Lets say that I want to write the text &lt;code&gt;We did many things (Figure S1)&lt;/code&gt; where &lt;code&gt;Figure S1&lt;/code&gt; links to my overview figure whose description starts &lt;code&gt;Figure S1. Overview of my project&lt;/code&gt;. Since we are talking about the overview figure, lets use &lt;code&gt;_overview&lt;/code&gt; as the unique identifier for this figure. As this is a supplementary figure, the label code is &lt;code&gt;#sfigu&lt;/code&gt; and the reference code is &lt;code&gt;#sfi&lt;/code&gt;. Meaning that we must write the label code once in the figure description using &lt;code&gt;#sfigu_overview&lt;/code&gt; and we can reference to it as many times as we want using &lt;code&gt;#sfi_overview&lt;/code&gt;.&lt;/p&gt;
@@ -461,10 +520,18 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;p&gt;The number used for the item your reference depends on what order the reference codes are listed in the Google Doc. To check that the numbering order is correct (Table S1 appears in the text before Table S2, etc), I recommend opening your google document in two separate tabs. In one tab, you start reading your document from the top. If you encounter items out of order, then on tab two you can switch them around. That way you don’t have to scroll around and waste time, which is a more cumbersome problem as the document gets longer.&lt;/p&gt;
 &lt;p&gt;Overall, this process that takes a bit of time and can break due to a typo. So I highly recommend that you update your cross references as soon as you make a new one, so you can easily trace any typos and fix them easily. If you don’t, then it can become very hard to track down what went wrong.&lt;/p&gt;
 &lt;h3 id=&#34;equations&#34;&gt;Equations&lt;/h3&gt;
-&lt;p&gt;Finally, lets say that you want to insert equations. You can insert some equations with Google Docs, but you might want more fine control. If you use &lt;code&gt;LaTeX&lt;/code&gt; I recommend the &lt;code&gt;Auto-LaTeX Equations&lt;/code&gt; add-on available from the &lt;a href=&#34;https://chrome.google.com/webstore/detail/auto-latex-equations/iaainhiejkciadlhlodaajgbffkebdog?utm_source=permalink&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Google Chrome Store&lt;/a&gt; for free.&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;This add-on lets you automatically convert every LaTeX equation in your document into beautiful images! Simply enclose your math equations within $$ &amp;hellip; $$ and click the button in the sidebar, and all of your equations will be rendered in LaTeX!&lt;/p&gt;
-&lt;/blockquote&gt;
+&lt;p&gt;Finally, lets say that you want to insert equations. You can insert some equations with Google Docs, but you might want more fine control. If you use &lt;code&gt;LaTeX&lt;/code&gt; I recommend the &lt;code&gt;Auto-LaTeX Equations&lt;/code&gt; add-on available from the 
+ for free.&lt;/p&gt;
+
+
+
+  
+  &lt;blockquote class=&#34;border-l-4 border-neutral-300 dark:border-neutral-600 pl-4 italic text-neutral-600 dark:text-neutral-400 my-6&#34;&gt;
+    &lt;p&gt;This add-on lets you automatically convert every LaTeX equation in your document into beautiful images! Simply enclose your math equations within &lt;/p&gt;
+$$ ... $$&lt;p&gt; and click the button in the sidebar, and all of your equations will be rendered in LaTeX!&lt;/p&gt;
+
+  &lt;/blockquote&gt;
+
 &lt;p&gt;It’s as simple as it sounds. What this add-on does is that it takes your &lt;code&gt;LaTeX&lt;/code&gt; equation code, renders an image with the equation, and then inserts it back into your Google Doc. It also enables you to restore the &lt;code&gt;LaTeX&lt;/code&gt; equation code so you can edit it if you find a typo.&lt;/p&gt;
 &lt;h3 id=&#34;wrapping-up&#34;&gt;Wrapping up&lt;/h3&gt;
 &lt;p&gt;I hope that you’ll find this blog post / tutorial useful when writing your own academic documents. These tools have saved me so much time when writing academic documents in collaboration with others. I don’t want to imagine having to re-number all the references manually whenever we added each of the 48 supplementary figures, 17 supplementary tables, and 11 equations to the project we are about to complete 😱.&lt;/p&gt;
@@ -472,10 +539,14 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;p&gt;The authors of F1000Workspace, Cross Reference and Auto-LaTeX equations add-ons have made my life much easier. THANK YOU!!!&lt;/p&gt;
 &lt;p&gt;This blog post was made possible thanks to:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://bioconductor.org/packages/3.17/BiocStyle&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;BiocStyle&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Oles_2023&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bioconductor.org/packages/BiocStyle&#39;&gt;Oleś, 2023&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=blogdown&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;blogdown&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Xie_2017&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bookdown.org/yihui/blogdown/&#39;&gt;Xie, Hill, and Thomas, 2017&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=knitcitations&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;knitcitations&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Boettiger_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=knitcitations&#39;&gt;Boettiger, 2021&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://CRAN.R-project.org/package=sessioninfo&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;sessioninfo&lt;/a&gt;&lt;/em&gt; &lt;a id=&#39;cite-Wickham_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=sessioninfo&#39;&gt;Wickham, Chang, Flight, Müller et al., 2021&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Oles_2023&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bioconductor.org/packages/BiocStyle&#39;&gt;Oleś, 2023&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Xie_2017&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://bookdown.org/yihui/blogdown/&#39;&gt;Xie, Hill, and Thomas, 2017&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Boettiger_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=knitcitations&#39;&gt;Boettiger, 2021&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;
+&lt;/em&gt; &lt;a id=&#39;cite-Wickham_2021&#39;&gt;&lt;/a&gt;(&lt;a href=&#39;https://CRAN.R-project.org/package=sessioninfo&#39;&gt;Wickham, Chang, Flight, Müller et al., 2021&lt;/a&gt;)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
 &lt;p&gt;
@@ -575,13 +646,17 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;hr&gt;
 &lt;ol&gt;
 &lt;li id=&#34;fn:1&#34;&gt;
-&lt;p&gt;Including answering some questions on the &lt;a href=&#34;https://support.bioconductor.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bioconductor support forum&lt;/a&gt;, finishing another manuscript, etc.&amp;#160;&lt;a href=&#34;#fnref:1&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Including answering some questions on the 
+, finishing another manuscript, etc.&amp;#160;&lt;a href=&#34;#fnref:1&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li id=&#34;fn:2&#34;&gt;
-&lt;p&gt;Like this &lt;a href=&#34;https://www.biorxiv.org/content/early/2018/09/26/426213&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;one&lt;/a&gt; or this other &lt;a href=&#34;https://www.biorxiv.org/content/early/2018/09/29/428391&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;one&lt;/a&gt;.&amp;#160;&lt;a href=&#34;#fnref:2&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Like this 
+ or this other 
+.&amp;#160;&lt;a href=&#34;#fnref:2&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li id=&#34;fn:3&#34;&gt;
-&lt;p&gt;Like my former student &lt;a href=&#34;https://amy-peterson.github.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Amy Peterson&lt;/a&gt; did in 2018.&amp;#160;&lt;a href=&#34;#fnref:3&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Like my former student 
+ did in 2018.&amp;#160;&lt;a href=&#34;#fnref:3&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li id=&#34;fn:4&#34;&gt;
 &lt;p&gt;For up to 3 projects.&amp;#160;&lt;a href=&#34;#fnref:4&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
@@ -600,13 +675,19 @@ URL: &lt;a href=&#34;https://bookdown.org/yihui/blogdown/&#34;&gt;https://bookdo
 &lt;p&gt;&lt;span&gt;The tutorial is very nicely formatted with code in bold highlighting  parts that change something in the plot. Overall, the tutorial explains how to use qplot() although it does have a longer example using ggplot() to make survival curves.&lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;Check it out!&lt;/p&gt;
 &lt;p&gt;&lt;a class=&#34;tumblr_blog&#34; href=&#34;http://unbiasedestimator.tumblr.com/post/26148780483/ggplot-tutorial&#34;&gt;unbiasedestimator&lt;/a&gt;:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;Good tutorial about the R package.&lt;/p&gt;
+
+
+
+  
+  &lt;blockquote class=&#34;border-l-4 border-neutral-300 dark:border-neutral-600 pl-4 italic text-neutral-600 dark:text-neutral-400 my-6&#34;&gt;
+    &lt;p&gt;Good tutorial about the R package.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;“ggplot2 is an R package for producing statistical, or data, graphics, but it is unlike most other graphics packages because it has a deep underlying grammar. [..]”&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt; - H.Wickham, ggplot2, Use R, DOI 10.1007/978-0-387-98141_1, © Springer Science+Business Media, LLC 2009 -&lt;img alt=&#34;image&#34; height=&#34;403&#34; src=&#34;http://slycoder.files.wordpress.com/2009/08/day-of-week.png&#34; width=&#34;691&#34;/&gt;&lt;/p&gt;
 &lt;p&gt;&lt;img alt=&#34;image&#34; height=&#34;461&#34; src=&#34;http://r.789695.n4.nabble.com/file/n1689957/plot1.jpeg&#34; width=&#34;462&#34;/&gt;&lt;/p&gt;
 &lt;p&gt;&lt;img alt=&#34;image&#34; height=&#34;309&#34; src=&#34;http://revolution-computing.typepad.com/.a/6a010534b1db25970b0120a55e3eab970b-500pi&#34; width=&#34;500&#34;/&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
+
+  &lt;/blockquote&gt;
+
 </description>
     </item>
     

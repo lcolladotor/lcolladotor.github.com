@@ -5,9 +5,9 @@
     <link>https://lcolladotor.github.io/category/jhu-biostat/</link>
       <atom:link href="https://lcolladotor.github.io/category/jhu-biostat/index.xml" rel="self" type="application/rss+xml" />
     <description>JHU Biostat</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Wed, 20 Nov 2013 00:00:00 +0000</lastBuildDate>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 20 Nov 2013 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://lcolladotor.github.io/media/icon_hu2b32c4ab415f12f472f73c7b0301b0d1_19400_512x512_fill_lanczos_center_3.png</url>
+      <url>https://lcolladotor.github.io/media/logo_hu_658310d2c2bab7bd.png</url>
       <title>JHU Biostat</title>
       <link>https://lcolladotor.github.io/category/jhu-biostat/</link>
     </image>
@@ -29,47 +29,59 @@
       <link>https://lcolladotor.github.io/2013/11/08/my-strategy-for-quickly-grading-homeworks/</link>
       <pubDate>Fri, 08 Nov 2013 00:00:00 +0000</pubDate>
       <guid>https://lcolladotor.github.io/2013/11/08/my-strategy-for-quickly-grading-homeworks/</guid>
-      <description>&lt;p&gt;For the past year and a half &lt;a href=&#34;http://www.biostat.jhsph.edu/~lcollado/teaching.html#.Un2BnJTF2Ql&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;I have been a teaching assistant&lt;/a&gt; (TA) for the Statistical Methods in Public Health I to IV (140.621 to 140.624) courses. As part of being a TA for these courses, we have to grade between 30 and 50 homeworks every two weeks or so: four problem sets per eight week terms. For example, I now have to grade 37 homeworks:&lt;/p&gt;
+      <description>&lt;p&gt;For the past year and a half 
+ (TA) for the Statistical Methods in Public Health I to IV (140.621 to 140.624) courses. As part of being a TA for these courses, we have to grade between 30 and 50 homeworks every two weeks or so: four problem sets per eight week terms. For example, I now have to grade 37 homeworks:&lt;/p&gt;
 &lt;center&gt;
 &lt;a href=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/list-to-grade.png&#34;&gt;&lt;img src=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/list-to-grade.png&#34; alt=&#34;HWs to grade&#34; style=&#34;width: 400px;&#34;/&gt;&lt;/a&gt;
 &lt;/center&gt;
 &lt;p&gt;These courses have been polished over time and the instructors do a great job organizing the TA group. For every problem set that we have to grade, we are given a full answer key that is later published in the course site so all the students can access it. As TAs we also receive general grading comments from the instructor; typically a two page document describing the key points that we should expect the students to be able to answer.&lt;/p&gt;
 &lt;p&gt;As part of the general grading comments, we are asked to give feedback beyond checkmarks such as &amp;ldquo;good job&amp;rdquo;. When the student completely misses the answer, we can simply refer them to the answer key: if they miss too many, we ask them to re-do the homework. Things get more complicated when the student misses part of the question and writing comments specific to that answer can get very time consuming. We can always use &amp;ldquo;More detailed discussion on results needed. See answer key.&amp;rdquo; but it can be nice for the student if we give them a hint on what they did wrong.&lt;/p&gt;
-&lt;p&gt;As a student &lt;a href=&#34;https://twitter.com/jhubiostat&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;@jhubiostat&lt;/a&gt; we agree to dedicate five hours per week to TA responsibilities. In the courses I have been a TA for, the responsibilities include getting familiar with the content, attending TA office hours (either general questions or STATA questions), attending the TA meetings, grading the exams, and grading the homeworks. It might sound like a lot, but I currently feel like I can it all done within the five hours per week. To do so, I obviously need to be efficient grading the homeworks.&lt;/p&gt;
+&lt;p&gt;As a student 
+ we agree to dedicate five hours per week to TA responsibilities. In the courses I have been a TA for, the responsibilities include getting familiar with the content, attending TA office hours (either general questions or STATA questions), attending the TA meetings, grading the exams, and grading the homeworks. It might sound like a lot, but I currently feel like I can it all done within the five hours per week. To do so, I obviously need to be efficient grading the homeworks.&lt;/p&gt;
 &lt;p&gt;Here is how I do it.&lt;/p&gt;
 &lt;h3 id=&#34;setup&#34;&gt;Setup&lt;/h3&gt;
 &lt;p&gt;Programs used:&lt;/p&gt;
 &lt;ol&gt;
-&lt;li&gt;&lt;a href=&#34;http://www.adobe.com/products/acrobatpro.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Adobe Acrobat Pro&lt;/a&gt; which I believe we can get through Hopkins for free.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;http://www.alfredapp.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alfred v2&lt;/a&gt; with &lt;a href=&#34;http://www.alfredapp.com/powerpack/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Powerpack&lt;/a&gt; purchased/installed.&lt;/li&gt;
+&lt;li&gt;
+ which I believe we can get through Hopkins for free.&lt;/li&gt;
+&lt;li&gt;
+ with 
+ purchased/installed.&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;Why Adobe Acrobat?&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;Adobe Acrobat allows you to post &amp;ldquo;stamps&amp;rdquo;. It already includes a checkmark and a red &lt;strong&gt;X&lt;/strong&gt;. I also imported some simple images I made to stamp the homework as: satisfactory, unsatisfactory, or incomplete. We have to clearly mark one of these options at the top of the graded homeworks.&lt;/li&gt;
-&lt;li&gt;Some of the PDF files we get are large, so I use the &lt;code&gt;Save as -&amp;gt; reduced size pdf&lt;/code&gt; tool from Adobe Acrobat to save space and make it easier for the course administrator to upload the graded homeworks to &lt;a href=&#34;http://courseplus.jhsph.edu/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CoursePlus&lt;/a&gt; (the tool the school uses for managing courses).&lt;/li&gt;
+&lt;li&gt;Some of the PDF files we get are large, so I use the &lt;code&gt;Save as -&amp;gt; reduced size pdf&lt;/code&gt; tool from Adobe Acrobat to save space and make it easier for the course administrator to upload the graded homeworks to 
+ (the tool the school uses for managing courses).&lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;Why &lt;a href=&#34;http://www.alfredapp.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alfred v2&lt;/a&gt;?&lt;/p&gt;
+&lt;p&gt;Why 
+?&lt;/p&gt;
 &lt;ol&gt;
-&lt;li&gt;For grading homeworks all I really need is a software that can remember my recent copy-pastes and make it easy for me to choose among them to paste them back. For example, &lt;a href=&#34;http://www.clipmenu.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ClipMenu&lt;/a&gt; can do the job.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;http://www.alfredapp.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alfred v2&lt;/a&gt; has a &lt;code&gt;Clipboard&lt;/code&gt; feature which does the above. Compared to &lt;a href=&#34;http://www.clipmenu.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ClipMenu&lt;/a&gt; it has the advantage of allowing you to search within the recent copy-pastes, making it easy to find the comment you want to paste.&lt;/li&gt;
+&lt;li&gt;For grading homeworks all I really need is a software that can remember my recent copy-pastes and make it easy for me to choose among them to paste them back. For example, 
+ can do the job.&lt;/li&gt;
+&lt;li&gt;
+ has a &lt;code&gt;Clipboard&lt;/code&gt; feature which does the above. Compared to 
+ it has the advantage of allowing you to search within the recent copy-pastes, making it easy to find the comment you want to paste.&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;If you are on Windows or Linux, there must be some programs that have this functionality.&lt;/p&gt;
 &lt;h3 id=&#34;grading-workflow&#34;&gt;Grading workflow&lt;/h3&gt;
 &lt;h4 id=&#34;most-used-comment-good-job&#34;&gt;Most used comment: Good job!&lt;/h4&gt;
 &lt;p&gt;Let me begin with a very simple case. Basically, you find a answer that is well done and you want to compliment the student for it.&lt;/p&gt;
 &lt;p&gt;In the homework I am currently grading, the students have to compute the 95 percent confidence interval for the difference in two proportions using the formula:&lt;/p&gt;
-&lt;p&gt;$$ \hat p_1 - \hat p_2 \pm 1.96 \times \sqrt{ \frac{ \hat p_1 (1 - \hat p_1)}{ n_1} + \frac{ \hat p_2 (1 - \hat p_2)}{ n_2} } $$&lt;/p&gt;
-&lt;p&gt;which leads to (0.00142, 0.00798) with the data they are using.&lt;/p&gt;
+$$ \hat p_1 - \hat p_2 \pm 1.96 \times \sqrt{ \frac{ \hat p_1 (1 - \hat p_1)}{ n_1} + \frac{ \hat p_2 (1 - \hat p_2)}{ n_2} } $$&lt;p&gt;which leads to (0.00142, 0.00798) with the data they are using.&lt;/p&gt;
 &lt;p&gt;An anonymous student (I tried to choose examples that are not identifiable) wrote an answer that has very similar numbers to those we expect. Since they included the STATA output I can recognize that they used rounded numbers (oddly only for sample 1 but not sample 2) which lead the student to slightly different values. That is not a big deal and I think it deserves the &amp;ldquo;good job!&amp;rdquo; comment. So using the &amp;ldquo;stamps&amp;rdquo;, I added a checkmark. Then I typed &amp;ldquo;Good job!&amp;rdquo; and finally, I copied it so I can paste it the next time I want to add this comment.&lt;/p&gt;
 &lt;p&gt;The image below shows the state at which I am copying the comment.&lt;/p&gt;
 &lt;center&gt;
 &lt;a href=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/goodjob1.png&#34;&gt;&lt;img src=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/goodjob1.png&#34; alt=&#34;Good job 1&#34; style=&#34;width: 500px;&#34;/&gt;&lt;/a&gt;
 &lt;/center&gt;
-&lt;p&gt;Moving on, I later found another student that has the correct answer presented in a different format. If &amp;ldquo;Good job!&amp;rdquo; is the most recent comment on my clipboard, I can simply paste it. If it is not, then I can use &lt;a href=&#34;http://www.alfredapp.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alfred v2&lt;/a&gt; to show me my recent &amp;ldquo;copies&amp;rdquo; and select &amp;ldquo;Good job!&amp;rdquo; from the list. In this case it is under &lt;code&gt;cmd + 2&lt;/code&gt;; you can also use the arrows and the return key, or the mouse. Although note that &lt;a href=&#34;http://www.alfredapp.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alfred v2&lt;/a&gt; is designed in such a way that you only have to use the keyboard to gain efficiency.&lt;/p&gt;
+&lt;p&gt;Moving on, I later found another student that has the correct answer presented in a different format. If &amp;ldquo;Good job!&amp;rdquo; is the most recent comment on my clipboard, I can simply paste it. If it is not, then I can use 
+ to show me my recent &amp;ldquo;copies&amp;rdquo; and select &amp;ldquo;Good job!&amp;rdquo; from the list. In this case it is under &lt;code&gt;cmd + 2&lt;/code&gt;; you can also use the arrows and the return key, or the mouse. Although note that 
+ is designed in such a way that you only have to use the keyboard to gain efficiency.&lt;/p&gt;
 &lt;center&gt;
 &lt;a href=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/goodjob2.png&#34;&gt;&lt;img src=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/goodjob2.png&#34; alt=&#34;Good job 2&#34; style=&#34;width: 500px;&#34;/&gt;&lt;/a&gt;
 &lt;/center&gt;
-&lt;p&gt;The end result is a green checkmark with the &amp;ldquo;Good job!&amp;rdquo; comment pasted into it. The next time I use &lt;code&gt;cmd + v&lt;/code&gt; (the regular paste shortcut in Mac), &amp;ldquo;Good job!&amp;rdquo; will be pasted. So you only really need to invoke &lt;a href=&#34;http://www.alfredapp.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alfred v2&lt;/a&gt; when you want to change comments.&lt;/p&gt;
+&lt;p&gt;The end result is a green checkmark with the &amp;ldquo;Good job!&amp;rdquo; comment pasted into it. The next time I use &lt;code&gt;cmd + v&lt;/code&gt; (the regular paste shortcut in Mac), &amp;ldquo;Good job!&amp;rdquo; will be pasted. So you only really need to invoke 
+ when you want to change comments.&lt;/p&gt;
 &lt;center&gt;
 &lt;a href=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/goodjob3.png&#34;&gt;&lt;img src=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/goodjob3.png&#34; alt=&#34;Good job 3&#34; style=&#34;width: 500px;&#34;/&gt;&lt;/a&gt;
 &lt;/center&gt;
@@ -84,11 +96,13 @@
 &lt;a href=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/ci2.png&#34;&gt;&lt;img src=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/ci2.png&#34; alt=&#34;CI 2&#34; style=&#34;width: 500px;&#34;/&gt;&lt;/a&gt;
 &lt;/center&gt;
 &lt;p&gt;Having copied both comments separately, I am now ready for cases where they forget to label the X axis, use the wrong confidence bands, or make both mistakes together.&lt;/p&gt;
-&lt;p&gt;Later on, I find another homework that has labels on the X axis. So instead of typing my comment, I simply invoke &lt;a href=&#34;http://www.alfredapp.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alfred v2&lt;/a&gt; and search the appropriate comment as shown below.&lt;/p&gt;
+&lt;p&gt;Later on, I find another homework that has labels on the X axis. So instead of typing my comment, I simply invoke 
+ and search the appropriate comment as shown below.&lt;/p&gt;
 &lt;center&gt;
 &lt;a href=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/ci3.png&#34;&gt;&lt;img src=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/ci3.png&#34; alt=&#34;CI 3&#34; style=&#34;width: 500px;&#34;/&gt;&lt;/a&gt;
 &lt;/center&gt;
-&lt;p&gt;If my comment list is getting long, using &lt;a href=&#34;http://www.alfredapp.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alfred v2&lt;/a&gt; I can easily search my clipboard history by typing keywords. In this particular case, I know that my comment had something to do with the &amp;ldquo;axis&amp;rdquo;, so typing it in I quickly find the comment I want to use.&lt;/p&gt;
+&lt;p&gt;If my comment list is getting long, using 
+ I can easily search my clipboard history by typing keywords. In this particular case, I know that my comment had something to do with the &amp;ldquo;axis&amp;rdquo;, so typing it in I quickly find the comment I want to use.&lt;/p&gt;
 &lt;center&gt;
 &lt;a href=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/ci4.png&#34;&gt;&lt;img src=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/ci4.png&#34; alt=&#34;CI 4&#34; style=&#34;width: 500px;&#34;/&gt;&lt;/a&gt;
 &lt;/center&gt;
@@ -97,11 +111,15 @@
 &lt;a href=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/ci5.png&#34;&gt;&lt;img src=&#34;http://lcolladotor.github.io/figs/2013-11-08-fast-grading/ci5.png&#34; alt=&#34;CI 5&#34; style=&#34;width: 500px;&#34;/&gt;&lt;/a&gt;
 &lt;/center&gt;
 &lt;h3 id=&#34;alternatives&#34;&gt;Alternatives&lt;/h3&gt;
-&lt;p&gt;An alternative implementation is to create a spreadsheet where you manually save the comments you are using while grading the homework. When you want to use them, you open the spreadsheet, select the comment, manually copy it, and then you are set to paste it. Using &lt;a href=&#34;http://www.alfredapp.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alfred v2&lt;/a&gt; basically makes this a bit faster, but the key point is to save the comments in a way that you can re-use them and combine them if necessary.&lt;/p&gt;
-&lt;p&gt;If you want more pointers on this alternative, ask &lt;a href=&#34;https://twitter.com/YennyWebbV&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;@YennyWebbV&lt;/a&gt; who is an expert at it.&lt;/p&gt;
+&lt;p&gt;An alternative implementation is to create a spreadsheet where you manually save the comments you are using while grading the homework. When you want to use them, you open the spreadsheet, select the comment, manually copy it, and then you are set to paste it. Using 
+ basically makes this a bit faster, but the key point is to save the comments in a way that you can re-use them and combine them if necessary.&lt;/p&gt;
+&lt;p&gt;If you want more pointers on this alternative, ask 
+ who is an expert at it.&lt;/p&gt;
 &lt;h3 id=&#34;wrap-up&#34;&gt;Wrap up&lt;/h3&gt;
 &lt;p&gt;I hope that others find this strategy useful. In my case, I went from taking 9-11 hours to grade homeworks when I first began as a TA to grading them in 3-4 hours.&lt;/p&gt;
-&lt;p&gt;If you are interested in reading more posts from students &lt;a href=&#34;https://twitter.com/jhubiostat&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;@jhubiostat&lt;/a&gt; check out &lt;a href=&#34;http://bmorebiostat.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;bmorebiostat.com&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;If you are interested in reading more posts from students 
+ check out 
+.&lt;/p&gt;
 &lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p&gt;&amp;quot;Bmore Biostats is born!&amp;quot; by Leonardo Collado Torres at &lt;a href=&#34;http://t.co/CXVuni60gh&#34;&gt;http://t.co/CXVuni60gh&lt;/a&gt; &lt;a href=&#34;http://t.co/uIovRg1bAP&#34;&gt;pic.twitter.com/uIovRg1bAP&lt;/a&gt;&lt;/p&gt;&amp;mdash; bmorebiostats (@bmorebiostats) &lt;a href=&#34;https://twitter.com/bmorebiostats/statuses/398917966676258816&#34;&gt;November 8, 2013&lt;/a&gt;&lt;/blockquote&gt;
 &lt;script async src=&#34;//platform.twitter.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
 </description>
@@ -112,10 +130,15 @@
       <link>https://lcolladotor.github.io/2013/11/07/bmore-biostats-is-born/</link>
       <pubDate>Thu, 07 Nov 2013 00:00:00 +0000</pubDate>
       <guid>https://lcolladotor.github.io/2013/11/07/bmore-biostats-is-born/</guid>
-      <description>&lt;p&gt;In recent weeks, I have met with a group of students &lt;a href=&#34;https://twitter.com/jhubiostat&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;@jhubiostat&lt;/a&gt; interested in blogging about their research, tutorials, pieces of R code, among plenty of other subjects. Within this group we had the idea to aggregate our blogs so it would be easier for others to follow us and to easily promote our own blogs to a much larger audience. Basically, do what &lt;a href=&#34;http://www.r-bloggers.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;R-bloggers&lt;/a&gt; does but focused on blogs from students at Johns Hopkins Biostatistics. Ideally, once a student publishes a new post, our site would pick it up and promote it.&lt;/p&gt;
-&lt;p&gt;A quick search revealed that making such a site was technically possible via several &lt;a href=&#34;http://wordpress.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;WordPress&lt;/a&gt; plugins available. We initally tried doing so via a wordpress.com account and quickly noticed that we needed a self-hosted wordpress account.&lt;/p&gt;
+      <description>&lt;p&gt;In recent weeks, I have met with a group of students 
+ interested in blogging about their research, tutorials, pieces of R code, among plenty of other subjects. Within this group we had the idea to aggregate our blogs so it would be easier for others to follow us and to easily promote our own blogs to a much larger audience. Basically, do what 
+ does but focused on blogs from students at Johns Hopkins Biostatistics. Ideally, once a student publishes a new post, our site would pick it up and promote it.&lt;/p&gt;
+&lt;p&gt;A quick search revealed that making such a site was technically possible via several 
+ plugins available. We initally tried doing so via a wordpress.com account and quickly noticed that we needed a self-hosted wordpress account.&lt;/p&gt;
 &lt;h3 id=&#34;paperli&#34;&gt;paper.li&lt;/h3&gt;
-&lt;p&gt;In the meantime, we also explored the possibility of creating a &lt;em&gt;paper&lt;/em&gt; using &lt;a href=&#34;http://paper.li/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;paper.li&lt;/a&gt; which resulted in the &lt;a href=&#34;bit.ly/BmoreBiostats&#34;&gt;BmoreBiostats paper&lt;/a&gt;. The free version allows you to select up to 25 RSS feeds (among other sources) as the source of new content that you either publish&lt;/p&gt;
+&lt;p&gt;In the meantime, we also explored the possibility of creating a &lt;em&gt;paper&lt;/em&gt; using 
+ which resulted in the 
+. The free version allows you to select up to 25 RSS feeds (among other sources) as the source of new content that you either publish&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;in the morning and afternoon,&lt;/li&gt;
 &lt;li&gt;daily,&lt;/li&gt;
@@ -124,29 +147,54 @@
 &lt;p&gt;This platform offers several options for promoting new content which we implemented. It can create posts to Twitter (see below), Facebook and LinkedIn.&lt;/p&gt;
 &lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p&gt;New posts from students &lt;a href=&#34;https://twitter.com/jhubiostat&#34;&gt;@jhubiostat&lt;/a&gt; &lt;a href=&#34;http://t.co/jnHXs7qRPJ&#34;&gt;http://t.co/jnHXs7qRPJ&lt;/a&gt;&lt;/p&gt;&amp;mdash; bmorebiostats (@bmorebiostats) &lt;a href=&#34;https://twitter.com/bmorebiostats/statuses/398439067689689088&#34;&gt;November 7, 2013&lt;/a&gt;&lt;/blockquote&gt;
 &lt;script async src=&#34;//platform.twitter.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
-&lt;p&gt;You can also embed it on a webpage just like &lt;a href=&#34;http://www.biostat.jhsph.edu/~lcollado/BmoreBiostats.html#.UnxMX5TF2Qn&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;I did in my own website&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The drawbacks are that customization is limited, specially if you do not like how it looks. It also does not provide you with a RSS feed. However, I did manage to get that to work via Facebook as you can notice &lt;a href=&#34;http://feeds.feedburner.com/BmoreBiostatsPaper&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;You can also embed it on a webpage just like 
+.&lt;/p&gt;
+&lt;p&gt;The drawbacks are that customization is limited, specially if you do not like how it looks. It also does not provide you with a RSS feed. However, I did manage to get that to work via Facebook as you can notice 
+.&lt;/p&gt;
 &lt;p&gt;We have also heard some comments about paper.li been associated with spammers. I agree with this if you set the paper to be published either twice per day or daily. Weekly wise, I do not see it as a spam generator. However, this is in contradiction with the original goal of promoting posts as soon as they are made, and &lt;strong&gt;only&lt;/strong&gt; when there are new posts.&lt;/p&gt;
-&lt;p&gt;Nevertheless, in my opinion, the paper.li alternative can work well as a weekly summary of the posts. Something like the &lt;a href=&#34;http://simplystatistics.org/?s=sunday&amp;#43;data&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Sunday data/statistics link roundoup&lt;/a&gt;s at &lt;a href=&#34;http://simplystatistics.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;SimplyStatistics&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Nevertheless, in my opinion, the paper.li alternative can work well as a weekly summary of the posts. Something like the 
+s at 
+.&lt;/p&gt;
 &lt;h3 id=&#34;planetakicom&#34;&gt;planetaki.com&lt;/h3&gt;
-&lt;p&gt;&lt;a href=&#34;http://biostat.jhsph.edu/~jmuschel/index.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;John&lt;/a&gt; found this resource and implemented a &lt;a href=&#34;http://www.planetaki.com/bmorestattest#start&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;quick test&lt;/a&gt;. It looks very simple, yet it includes full length posts and was very easy to setup. Note that the material there is deleted after 7 days since they assume that you check it more than once per week. We saw this as a potential negative feature, plus there is no native support for social media.&lt;/p&gt;
+&lt;p&gt;
+ found this resource and implemented a 
+. It looks very simple, yet it includes full length posts and was very easy to setup. Note that the material there is deleted after 7 days since they assume that you check it more than once per week. We saw this as a potential negative feature, plus there is no native support for social media.&lt;/p&gt;
 &lt;h3 id=&#34;bmorebiostatcom&#34;&gt;bmorebiostat.com&lt;/h3&gt;
-&lt;p&gt;&lt;a href=&#34;http://mandymejia.wordpress.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Amanda&lt;/a&gt; and &lt;a href=&#34;http://jfortinbiostats.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Jean-Philippe&lt;/a&gt; [thanks for trying out Wordpress__.com__!] figured out the WordPress solution, got us a hosted service and reserved the domain &lt;a href=&#34;http://bmorebiostat.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;bmorebiostat.com&lt;/a&gt;. Then it was just a matter of choosing a plugin to do the job: we are using &lt;a href=&#34;http://wordpress.org/plugins/feedwordpress/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;FeedWordPress&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;We split the work and some tweaked the layout and added nice pictures of the &lt;a href=&#34;http://bmorebiostat.com/contributors/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;six founding blog authors&lt;/a&gt;. Thanks to what I learnt making &lt;a href=&#34;http://bit.ly/FellBit&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Fellgernon Bit&lt;/a&gt; I added the social features: &lt;a href=&#34;http://www.addthis.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;AddThis&lt;/a&gt; Smart Layers, connections to social media, &lt;a href=&#34;http://disqus.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Disqus&lt;/a&gt; comments (they will not be used much), and &lt;a href=&#34;http://feedburner.google.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;FeedBurner&lt;/a&gt; RSS feeds.&lt;/p&gt;
+&lt;p&gt;
+ and 
+ [thanks for trying out Wordpress__.com__!] figured out the WordPress solution, got us a hosted service and reserved the domain 
+. Then it was just a matter of choosing a plugin to do the job: we are using 
+.&lt;/p&gt;
+&lt;p&gt;We split the work and some tweaked the layout and added nice pictures of the 
+. Thanks to what I learnt making 
+ I added the social features: 
+ Smart Layers, connections to social media, 
+ comments (they will not be used much), and 
+ RSS feeds.&lt;/p&gt;
 &lt;p&gt;I like how the site looks and it fully achieves our initial goal. Yay!&lt;/p&gt;
-&lt;p&gt;Currently, &lt;a href=&#34;bit.ly/BmoreBiostat&#34;&gt;BmoreBiostats&lt;/a&gt; is set up in a way that only the beginning of each post is shown. We can also set it up to contain full posts, but then the &lt;code&gt;R&lt;/code&gt; code highlighting needs to be polished out.&lt;/p&gt;
+&lt;p&gt;Currently, 
+ is set up in a way that only the beginning of each post is shown. We can also set it up to contain full posts, but then the &lt;code&gt;R&lt;/code&gt; code highlighting needs to be polished out.&lt;/p&gt;
 &lt;h3 id=&#34;current-implementation&#34;&gt;Current implementation&lt;/h3&gt;
 &lt;p&gt;The full current workflow is illustrated below:&lt;/p&gt;
 &lt;center&gt;
 &lt;a href=&#34;http://lcolladotor.github.io/figs/2013-11-07-bmorebiostats/BmoreBiostats-schema.png&#34;&gt;&lt;img src=&#34;http://lcolladotor.github.io/figs/2013-11-07-bmorebiostats/BmoreBiostats-schema.png&#34; alt=&#34;Workflow&#34; style=&#34;width: 900px;&#34;/&gt;&lt;/a&gt;
 &lt;/center&gt;
-&lt;p&gt;As a group we are now thinking of dropping the paper.li route. Well, the only option we might use is the weekly one. One strong argument in favor of dropping the paper.li route is that one site avoids any dilution given by having two. Furthermore, we do not want to be seen as spammers although some shameless self-promotion is not so bad either (something I learnt from &lt;a href=&#34;https://twitter.com/hspter&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;@hspter&lt;/a&gt;).&lt;/p&gt;
-&lt;p&gt;I guess that I am the only one still in favor of weekly summaries and using the feature of embeding the paper in a website (like &lt;a href=&#34;http://www.biostat.jhsph.edu/~lcollado/BmoreBiostats.html#.UnxMX5TF2Qn&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;). To minimize the dilution, all the paper.li links point to &lt;a href=&#34;http://bmorebiostat.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;bmorebiostat.com&lt;/a&gt;. You can also argue that there might be some interested only on the weekly summaries. Aka, we are just giving others options!&lt;/p&gt;
-&lt;p&gt;Maybe I am just reluctant to delete the &lt;a href=&#34;bit.ly/BmoreBiostats&#34;&gt;BmoreBiostats paper&lt;/a&gt; so soon after I finally completed it. However, some of the work involved is not going down the drain since the social media accounts needed for the paper are now being used by &lt;a href=&#34;http://bmorebiostat.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;bmorebiostat.com&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Note that we do not see much of a problem with the fact that &lt;a href=&#34;http://bmorebiostat.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;bmorebiostat.com&lt;/a&gt; involves monthly fees as we are hoping to get some department support (cross fingers!).&lt;/p&gt;
+&lt;p&gt;As a group we are now thinking of dropping the paper.li route. Well, the only option we might use is the weekly one. One strong argument in favor of dropping the paper.li route is that one site avoids any dilution given by having two. Furthermore, we do not want to be seen as spammers although some shameless self-promotion is not so bad either (something I learnt from 
+).&lt;/p&gt;
+&lt;p&gt;I guess that I am the only one still in favor of weekly summaries and using the feature of embeding the paper in a website (like 
+). To minimize the dilution, all the paper.li links point to 
+. You can also argue that there might be some interested only on the weekly summaries. Aka, we are just giving others options!&lt;/p&gt;
+&lt;p&gt;Maybe I am just reluctant to delete the 
+ so soon after I finally completed it. However, some of the work involved is not going down the drain since the social media accounts needed for the paper are now being used by 
+.&lt;/p&gt;
+&lt;p&gt;Note that we do not see much of a problem with the fact that 
+ involves monthly fees as we are hoping to get some department support (cross fingers!).&lt;/p&gt;
 &lt;h3 id=&#34;going-forward&#34;&gt;Going forward&lt;/h3&gt;
 &lt;p&gt;We are very excited that we have implemented the aggregator of student blogs from Johns Hopkins Biostatistics. We believe that it will be helpful to others including prosprective students. Now that the aggregator is practically finished, we can now move unto writing exciting posts!&lt;/p&gt;
-&lt;p&gt;If you are a student &lt;a href=&#34;https://twitter.com/jhubiostat&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;@jhubiostat&lt;/a&gt; &amp;ndash;or a former student&amp;ndash; and you have a Biostatistics blog that you want to add to &lt;a href=&#34;http://bmorebiostat.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;bmorebiostat.com&lt;/a&gt;, let us know! If you are a current student &lt;a href=&#34;https://twitter.com/jhubiostat&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;@jhubiostat&lt;/a&gt; and need help getting started, contact us!&lt;/p&gt;
+&lt;p&gt;If you are a student 
+ &amp;ndash;or a former student&amp;ndash; and you have a Biostatistics blog that you want to add to 
+, let us know! If you are a current student 
+ and need help getting started, contact us!&lt;/p&gt;
 &lt;p&gt;Be sure to follow us! Here is a hint why:&lt;/p&gt;
 &lt;blockquote class=&#34;twitter-tweet&#34;&gt;&lt;p&gt;It seems clear that &lt;a href=&#34;https://twitter.com/jhubiostat&#34;&gt;@jhubiostat&lt;/a&gt; is just dominating all the social media &lt;a href=&#34;https://twitter.com/bmorebiostats&#34;&gt;@bmorebiostats&lt;/a&gt;&lt;/p&gt;&amp;mdash; Simply Statistics (@simplystats) &lt;a href=&#34;https://twitter.com/simplystats/statuses/398625668851716096&#34;&gt;November 8, 2013&lt;/a&gt;&lt;/blockquote&gt;
 &lt;script async src=&#34;//platform.twitter.com/widgets.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;
@@ -346,19 +394,31 @@
       <description>&lt;p&gt;Have you heard of online education? If you are in the US or Mexico I&amp;#8217;m sure that you have seen some ads about online universities. Well, that&amp;#8217;s not the type of education I&amp;#8217;m talking about. I&amp;#8217;m talking about free high-quality education. &lt;/p&gt;
 &lt;p&gt;For some years, the top option has been the &lt;strong&gt;O&lt;/strong&gt;pen &lt;strong&gt;C&lt;/strong&gt;ourse&lt;strong&gt;w&lt;/strong&gt;are (OCW) organized under the &lt;a href=&#34;http://www.ocwconsortium.org/&#34;&gt;Open Courseware Consortium&lt;/a&gt; (OCWC). Back in 2009 I was pushed my undergrad (LCG-UNAM) to design and teach OCW-compliant courses. I even taught a &lt;a href=&#34;http://www.lcg.unam.mx/~lcollado/B/index_en.html&#34;&gt;course on R/Bioconductor&lt;/a&gt; and thought of it as a pilot OCW course. The first seven classes were video recorded. But that project hit a wall because many of the biology professors used slides that heavily relied on copyrighted material. For OCW courses you have to own the copyright of the material that you use (or get permission), so just the idea of having to re-do all the diagrams and figures was overwhelming. This hasn&amp;#8217;t stopped some big universities like &lt;a href=&#34;http://ocw.mit.edu/index.htm&#34;&gt;MIT from publishing OCW-compliant courses&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Recently there&amp;#8217;s been talk of the new horse in the race: &lt;a href=&#34;https://www.coursera.org/&#34;&gt;Coursera&lt;/a&gt;. What is it? Well, &lt;a href=&#34;https://www.coursera.org/about&#34;&gt;according to themselves&lt;/a&gt;:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;We are a social entrepreneurship company that partners with the top universities in the world to offer courses online for anyone to take, for free. We envision a future where the top universities are educating not only thousands of students, but millions. Our technology enables the best professors to teach tens or hundreds of thousands of students.&lt;/p&gt;
+
+
+
+  
+  &lt;blockquote class=&#34;border-l-4 border-neutral-300 dark:border-neutral-600 pl-4 italic text-neutral-600 dark:text-neutral-400 my-6&#34;&gt;
+    &lt;p&gt;We are a social entrepreneurship company that partners with the top universities in the world to offer courses online for anyone to take, for free. We envision a future where the top universities are educating not only thousands of students, but millions. Our technology enables the best professors to teach tens or hundreds of thousands of students.&lt;/p&gt;
 &lt;p&gt;Through this, we hope to give everyone access to the world-class education that has so far been available only to a select few. We want to empower people with education that will improve their lives, the lives of their families, and the communities they live in.&lt;/p&gt;
-&lt;/blockquote&gt;
+
+  &lt;/blockquote&gt;
+
 &lt;p&gt;So far, the motivation is similar to the OCW movement. However, one very big difference is that Coursera &lt;strong&gt;does offer certificates&lt;/strong&gt;. Something which OCW courses do not. For example, &lt;a href=&#34;http://ocw.mit.edu/about/&#34;&gt;MIT-OCW&lt;/a&gt; says:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;ul&gt;
+
+
+
+  
+  &lt;blockquote class=&#34;border-l-4 border-neutral-300 dark:border-neutral-600 pl-4 italic text-neutral-600 dark:text-neutral-400 my-6&#34;&gt;
+    &lt;ul&gt;
 &lt;li&gt;OCW is not an MIT education.&lt;/li&gt;
 &lt;li&gt;OCW does not grant degrees or certificates.&lt;/li&gt;
 &lt;li&gt;OCW does not provide access to MIT faculty.&lt;/li&gt;
 &lt;li&gt;Materials may not reflect entire content of the course.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;/blockquote&gt;
+
+  &lt;/blockquote&gt;
+
 &lt;p&gt;Coursera courses do provide the entire content of the course. Well, this is slightly tricky since some professors use the same base material in the university-in-class courses but expand it beyond what is available through Coursera. Thus in a sense Coursera are more accesible courses with lesser requirements than the in-class versions. But compared to OCW, you have homeworks (which are graded) and can communicate with the faculty through the use of forums.&lt;/p&gt;
 &lt;p&gt;One advantage of OCW courses is that you can look at them whenever you want. For Coursera ones you have to sign up (and thus register to their system) and they are open for certain periods of time.&lt;/p&gt;
 &lt;p&gt;Currently, the Biostatistics Department at JHSPH is offering three courses through Coursera. These are &lt;a href=&#34;https://www.coursera.org/course/compdata&#34;&gt;Computing for Data Analysis&lt;/a&gt; by &lt;a href=&#34;http://www.biostat.jhsph.edu/~rpeng/&#34;&gt;Roger D. Peng&lt;/a&gt;, &lt;a href=&#34;https://www.coursera.org/course/biostats&#34;&gt;Mathematical Biostatistics Boot Camp&lt;/a&gt; by &lt;a href=&#34;http://www.bcaffo.com/&#34;&gt;Brian Caffo&lt;/a&gt;, and &lt;a href=&#34;https://www.coursera.org/course/dataanalysis&#34;&gt;Data Analysis&lt;/a&gt; by &lt;a href=&#34;http://www.biostat.jhsph.edu/~jleek/&#34;&gt;Jeffrey Leek&lt;/a&gt;. The first two are introductory courses to using R and Biostatistics, respectively. I&amp;#8217;m taking the in-class versions and highly recommend them to anyone that wants to get started in either topic. They both involve youtube videos and practice exercises. The videos themselves are great since they rehearse what they are going to say, used a high-quality audio recording room, tuned the audio, and included highlights in the slides so you can follow them easily. &lt;strong&gt;Right now you can go and sign up for these two courses!&lt;/strong&gt;&lt;/p&gt;

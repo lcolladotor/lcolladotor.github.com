@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>cluster | L. Collado-Torres</title>
+    <title>Cluster | L. Collado-Torres</title>
     <link>https://lcolladotor.github.io/tag/cluster/</link>
       <atom:link href="https://lcolladotor.github.io/tag/cluster/index.xml" rel="self" type="application/rss+xml" />
-    <description>cluster</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Wed, 11 Dec 2013 00:00:00 +0000</lastBuildDate>
+    <description>Cluster</description>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 11 Dec 2013 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://lcolladotor.github.io/media/icon_hu2b32c4ab415f12f472f73c7b0301b0d1_19400_512x512_fill_lanczos_center_3.png</url>
-      <title>cluster</title>
+      <url>https://lcolladotor.github.io/media/logo_hu_658310d2c2bab7bd.png</url>
+      <title>Cluster</title>
       <link>https://lcolladotor.github.io/tag/cluster/</link>
     </image>
     
@@ -17,8 +17,10 @@
       <link>https://lcolladotor.github.io/2013/12/11/login-to-the-cluster-request-a-node-and-change-to-your-project-directory-in-a-single-command/</link>
       <pubDate>Wed, 11 Dec 2013 00:00:00 +0000</pubDate>
       <guid>https://lcolladotor.github.io/2013/12/11/login-to-the-cluster-request-a-node-and-change-to-your-project-directory-in-a-single-command/</guid>
-      <description>&lt;p&gt;To be able to do RNA-seq research work in large multi-sample studies you have to be able to analyze large files and thus frequently use a powerful computing environment. In my case, this means that I have to login to a &lt;a href=&#34;http://en.wikipedia.org/wiki/Computer_cluster&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;computing cluster&lt;/a&gt; frequently. This is a common task for other biostatisticians (like those that do brain imagining studies) and many other people. When I am working on a project, I generally have to login to the cluster and then change the directory to the location where I have my project files.&lt;/p&gt;
-&lt;p&gt;A local cluster is normally composed of a login machine (enigma2 in my case) from where you can request to work on a node. There are several options for controlling this process of requesting a node, and in our institution we use a &lt;a href=&#34;http://en.wikipedia.org/wiki/Oracle_Grid_Engine&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Sun/Oracle Grid Engine&lt;/a&gt;. When a cluster has a lot of users, you want to dedicate the login machine as much as possible to handling login requests and assigning nodes for people to use. This means that you want to minimize doing any other kind of operations on the login machine, such as input/output operations.&lt;/p&gt;
+      <description>&lt;p&gt;To be able to do RNA-seq research work in large multi-sample studies you have to be able to analyze large files and thus frequently use a powerful computing environment. In my case, this means that I have to login to a 
+ frequently. This is a common task for other biostatisticians (like those that do brain imagining studies) and many other people. When I am working on a project, I generally have to login to the cluster and then change the directory to the location where I have my project files.&lt;/p&gt;
+&lt;p&gt;A local cluster is normally composed of a login machine (enigma2 in my case) from where you can request to work on a node. There are several options for controlling this process of requesting a node, and in our institution we use a 
+. When a cluster has a lot of users, you want to dedicate the login machine as much as possible to handling login requests and assigning nodes for people to use. This means that you want to minimize doing any other kind of operations on the login machine, such as input/output operations.&lt;/p&gt;
 &lt;h2 id=&#34;basic-workflow&#34;&gt;Basic workflow&lt;/h2&gt;
 &lt;p&gt;This means that the steps I normally follow before getting to work on my project are:&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
@@ -33,7 +35,8 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nb&#34;&gt;cd&lt;/span&gt; projectDir
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;## Done!&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;For a long time I have used an &lt;a href=&#34;http://en.wikipedia.org/wiki/Alias_%5c%28command%5c%29&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;alias&lt;/a&gt; for the login step. I have this alias in my local &lt;code&gt;.bashrc&lt;/code&gt; file:&lt;/p&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;For a long time I have used an 
+ for the login step. I have this alias in my local &lt;code&gt;.bashrc&lt;/code&gt; file:&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;## In local .bashrc file&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nb&#34;&gt;alias&lt;/span&gt; &lt;span class=&#34;nv&#34;&gt;enigma&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;ssh username@enigma2.etc.edu&amp;#34;&lt;/span&gt;
@@ -57,7 +60,10 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;pdir
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;using-ssh-config&#34;&gt;Using ssh config&lt;/h2&gt;
 &lt;p&gt;This section was added after Kasper Hansen&amp;rsquo;s comment.&lt;/p&gt;
-&lt;p&gt;You can edit the ~.ssh/config file (check &lt;a href=&#34;http://www.howtogeek.com/75007/stupid-geek-tricks-use-your-ssh-config-file-to-create-aliases-for-hosts/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;how to set it up&lt;/a&gt;, &lt;a href=&#34;http://nerderati.com/2011/03/simplify-your-life-with-an-ssh-config-file/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;explained differently&lt;/a&gt; and the &lt;a href=&#34;http://linux.die.net/man/5/ssh_config&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;manual&lt;/a&gt;) to make things even better. This is how mine looks like:&lt;/p&gt;
+&lt;p&gt;You can edit the ~.ssh/config file (check 
+, 
+ and the 
+) to make things even better. This is how mine looks like:&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;Host enigma
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	User username
@@ -78,8 +84,10 @@
 Enigma2 is a *single machine* with many people trying to use it to gain access to the cluster.
 Even for tar commands, cp commands, wc commands ... first qrsh to a node.
 &lt;/code&gt;&lt;/pre&gt;
-&lt;h2 id=&#34;profiles-in-iterm2httpwwwiterm2com&#34;&gt;Profiles in &lt;a href=&#34;http://www.iterm2.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;iTerm2&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Just a few days after we got this reminder, I decided to take a look at the &lt;a href=&#34;http://www.iterm2.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;iTerm2&lt;/a&gt; profile menu. There are plenty of options for customizing your terminal, but the ones I mainly ended up using are:&lt;/p&gt;
+&lt;h2 id=&#34;profiles-in-iterm2&#34;&gt;Profiles in 
+&lt;/h2&gt;
+&lt;p&gt;Just a few days after we got this reminder, I decided to take a look at the 
+ profile menu. There are plenty of options for customizing your terminal, but the ones I mainly ended up using are:&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;&lt;code&gt;Working directory&lt;/code&gt; -&amp;gt; &lt;code&gt;Directory :&lt;/code&gt; -&amp;gt; choose a directory in my laptop. Generally the location of my &lt;code&gt;git&lt;/code&gt; repository for version controlling the code of a given project.&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;Command&lt;/code&gt; -&amp;gt; &lt;code&gt;Send text at start&lt;/code&gt; -&amp;gt; an alias from my local &lt;code&gt;.bashrc&lt;/code&gt; file as shown in the image below (the alias is &lt;strong&gt;qr&lt;/strong&gt;).&lt;/li&gt;
@@ -89,7 +97,8 @@ Even for tar commands, cp commands, wc commands ... first qrsh to a node.
 &lt;/center&gt;
 &lt;p&gt;The first case above is nice, but the real power comes from the second case. Since I can pretty much evaluate any command, I asked myself if I could set up a profile that automatically logs in to the cluster? Can it also request a node interactively? And even go to my project directory?&lt;/p&gt;
 &lt;h2 id=&#34;cluster-qr-alias&#34;&gt;cluster &lt;code&gt;qr&lt;/code&gt; alias&lt;/h2&gt;
-&lt;p&gt;I then remembered that &lt;a href=&#34;https://github.com/syounkin&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Samuel Younkin&lt;/a&gt; explained to us how to set up &lt;strong&gt;qrsh&lt;/strong&gt; to automatically change the directory to the directory from which you invoked &lt;strong&gt;qrsh&lt;/strong&gt; (&lt;span class=&#34;showtooltip&#34; title=&#34;(2013). &#39;BiocHopkins.&#39; .&#34;&gt;&lt;a href=&#34;http://bit.ly/19zLZeD&#34;&gt;Younkin, 2013&lt;/a&gt;&lt;/span&gt;). I modified things a little bit and saved this qrsh version as the &lt;code&gt;qr&lt;/code&gt; alias on the cluster:&lt;/p&gt;
+&lt;p&gt;I then remembered that 
+ explained to us how to set up &lt;strong&gt;qrsh&lt;/strong&gt; to automatically change the directory to the directory from which you invoked &lt;strong&gt;qrsh&lt;/strong&gt; (&lt;span class=&#34;showtooltip&#34; title=&#34;(2013). &#39;BiocHopkins.&#39; .&#34;&gt;&lt;a href=&#34;http://bit.ly/19zLZeD&#34;&gt;Younkin, 2013&lt;/a&gt;&lt;/span&gt;). I modified things a little bit and saved this qrsh version as the &lt;code&gt;qr&lt;/code&gt; alias on the cluster:&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;## In cluster .bashrc file&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
@@ -119,7 +128,8 @@ Even for tar commands, cp commands, wc commands ... first qrsh to a node.
 &lt;li&gt;then changes the directory to the project directory,&lt;/li&gt;
 &lt;li&gt;loads the necessary setup files so &lt;strong&gt;qrsh&lt;/strong&gt; can be found on the path,&lt;/li&gt;
 &lt;li&gt;creates the temporary &lt;strong&gt;.bash_pwd&lt;/strong&gt; file (you could even make this more concise by echoing the directory of interest to the temp file),&lt;/li&gt;
-&lt;li&gt;saves the command history as recommended by &lt;a href=&#34;https://github.com/syounkin&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Samuel Younkin&lt;/a&gt;,&lt;/li&gt;
+&lt;li&gt;saves the command history as recommended by 
+,&lt;/li&gt;
 &lt;li&gt;requests an interactive node (with your default settings) by executing &lt;strong&gt;qrsh&lt;/strong&gt;.&lt;/li&gt;
 &lt;/ol&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
@@ -129,8 +139,10 @@ Even for tar commands, cp commands, wc commands ... first qrsh to a node.
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nb&#34;&gt;alias&lt;/span&gt; &lt;span class=&#34;nv&#34;&gt;qr&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;ssh -t enigma &amp;#39;cd /very/complicated/path/to/projectDir/; source /etc/profile; echo \&amp;#34;cd \$PWD\&amp;#34; &amp;gt; ~/.bash_pwd; qrsh&amp;#39;&amp;#34;&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Note the use of the backslash to delay the execution of &lt;code&gt;$PWD&lt;/code&gt;. I want it to be executed on the cluster, not on my local machine.&lt;/p&gt;
 &lt;h2 id=&#34;glory&#34;&gt;Glory!&lt;/h2&gt;
-&lt;p&gt;So now using &lt;a href=&#34;http://www.iterm2.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;iTerm2&lt;/a&gt; I can simply use the shortcut for my &lt;em&gt;cluster&lt;/em&gt; profile which runs the local &lt;code&gt;qr&lt;/code&gt; alias and the next thing I have is a terminal with an interactive session on the cluster and located in my project directory. Sweet! =)&lt;/p&gt;
-&lt;p&gt;Plus I also have the cluster &lt;code&gt;qr&lt;/code&gt; alias for doing what &lt;a href=&#34;https://github.com/syounkin&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Samuel Younkin&lt;/a&gt; previously described.&lt;/p&gt;
+&lt;p&gt;So now using 
+ I can simply use the shortcut for my &lt;em&gt;cluster&lt;/em&gt; profile which runs the local &lt;code&gt;qr&lt;/code&gt; alias and the next thing I have is a terminal with an interactive session on the cluster and located in my project directory. Sweet! =)&lt;/p&gt;
+&lt;p&gt;Plus I also have the cluster &lt;code&gt;qr&lt;/code&gt; alias for doing what 
+ previously described.&lt;/p&gt;
 &lt;h3 id=&#34;can-do-it-better&#34;&gt;Can do it better?&lt;/h3&gt;
 &lt;p&gt;If you have suggestions on how to improve this, let me know!&lt;/p&gt;
 &lt;h3 id=&#34;extra-aliases&#34;&gt;Extra aliases&lt;/h3&gt;
@@ -156,14 +168,18 @@ it is all the same on both locations.&lt;/p&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
 &lt;p&gt;Citations made with &lt;code&gt;knitcitations&lt;/code&gt; (&lt;span class=&#34;showtooltip&#34; title=&#34;Boettiger C (2013). knitcitations: Citations for knitr markdown files. R package version 0.4-7.&#34;&gt;&lt;a href=&#34;http://CRAN.R-project.org/package=knitcitations&#34;&gt;Boettiger, 2013&lt;/a&gt;&lt;/span&gt;).&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;Frosty,   (2009) How can I ssh directly to a particular directory?.  &lt;em&gt;How can I ssh directly to a particular directory? - Stack Overflow&lt;/em&gt;  &lt;a href=&#34;http://stackoverflow.com/questions/626533/how-can-i-ssh-directly-to-a-particular-directory&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;http://stackoverflow.com/questions/626533/how-can-i-ssh-directly-to-a-particular-directory&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;BiocHopkins.  &lt;em&gt;GitHub&lt;/em&gt;  &lt;a href=&#34;http://bit.ly/19zLZeD&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;http://bit.ly/19zLZeD&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Carl Boettiger,   (2013) knitcitations: Citations for knitr markdown files.  &lt;a href=&#34;http://CRAN.R-project.org/package=knitcitations&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;http://CRAN.R-project.org/package=knitcitations&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Frosty,   (2009) How can I ssh directly to a particular directory?.  &lt;em&gt;How can I ssh directly to a particular directory? - Stack Overflow&lt;/em&gt;  
+&lt;/li&gt;
+&lt;li&gt;BiocHopkins.  &lt;em&gt;GitHub&lt;/em&gt;  
+&lt;/li&gt;
+&lt;li&gt;Carl Boettiger,   (2013) knitcitations: Citations for knitr markdown files.  
+&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&#34;recap&#34;&gt;Recap&lt;/h3&gt;
 &lt;p&gt;If you got lost, these are the basic modifications you need to make to your local and cluster &lt;code&gt;.bashrc&lt;/code&gt; files.&lt;/p&gt;
 &lt;script src=&#34;https://gist.github.com/lcolladotor/7897221.js&#34;&gt;&lt;/script&gt;
-&lt;p&gt;Check the history of this post &lt;a href=&#34;https://github.com/lcolladotor/lcolladotor.github.com/commits/master/_posts/2013-12-11-quick-cluster-login-to-interactive-session.md&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Check the history of this post 
+.&lt;/p&gt;
 </description>
     </item>
     
@@ -264,7 +280,7 @@ http://CRAN.R-project.org/package=doMC.&#34;&gt;&lt;a href=&#34;http://CRAN.R-pr
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;## 6     C   M 43.81 10.72&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;In case that you are interested, here is a short shell script for knitting an Rmd file in the cluster and specifying the appropriate number of cores to then use &lt;code&gt;plyr&lt;/code&gt; and &lt;code&gt;doMC&lt;/code&gt;.&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;cp&#34;&gt;#!/bin/bash 
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;cp&#34;&gt;&lt;/span&gt;&lt;span class=&#34;c1&#34;&gt;# To run it in the current working directory&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;# To run it in the current working directory&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;#$ -cwd &lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;# To get an email after the job is done&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;#$ -m e &lt;/span&gt;
