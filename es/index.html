@@ -7158,7 +7158,7 @@
 
   
     
-    <link href="/css/custom.min.1b1f4473ad5f5c4ff9bde1eaf9e1acb4bc888b3218ec65a051f38bbae8c05d8e.css" rel="stylesheet" />
+    <link href="/css/custom.min.807da693a90b8658058bcc650d8d34cb27dc0d407bb6886aadbfc2b8ff15b0e9.css" rel="stylesheet" />
   
 
   <script src="/js/hb-head.min.e9ff67ddf77122b225756bf5a926e24420bea2586199fddcb3b1813a009f4ee5.js" integrity="sha256-6f9n3fdxIrIldWv1qSbiRCC&#43;olhhmf3cs7GBOgCfTuU=" crossorigin="anonymous"></script>
@@ -22695,8 +22695,9 @@
   
 
   
-  <div class="prose prose-slate lg:prose-xl dark:prose-invert max-w-prose"><p>Visitantes de este sitio web por país, según Google Analytics.</p>
-<iframe class="ga-visitor-map" src="https://datastudio.google.com/embed/reporting/7a89c4c8-70f0-4be9-b96b-9ecf1b5f1ad0/page/U2eFG" title="Mapa de visitantes del sitio web por país" loading="lazy" frameborder="0" allowfullscreen sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe></div>
+  <div class="prose prose-slate lg:prose-xl dark:prose-invert max-w-prose">Visitantes de este sitio web por país, según Google Analytics.</p>
+<div class="ga-map" data-src="https://datastudio.google.com/embed/reporting/7a89c4c8-70f0-4be9-b96b-9ecf1b5f1ad0/page/U2eFG" data-title="Mapa de visitantes del sitio web por país"></div>
+<p class="ga-map-link"><a href="https://datastudio.google.com/reporting/7a89c4c8-70f0-4be9-b96b-9ecf1b5f1ad0/page/U2eFG" target="_blank" rel="noopener">Abrir el informe completo en Data Studio ↗</a></div>
 </div>
 
   </section>
@@ -22871,6 +22872,78 @@
 
 
 
+  
+    
+      
+        
+        
+
+<script>
+(function () {
+  var CANVAS = { w: 1000, h: 449 };
+  var PARTS = [
+    { name: "map", x: 15, y: 30, w: 552, h: 400 },
+    { name: "table", x: 567, y: 30, w: 400, h: 400 }
+  ];
+  var NARROW = 760;
+  var SANDBOX = "allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox";
+
+  function frame(el, title) {
+    var f = document.createElement("iframe");
+    f.src = el.dataset.src;
+    f.title = title;
+    f.loading = "lazy";
+    f.setAttribute("frameborder", "0");
+    f.setAttribute("sandbox", SANDBOX);
+    return f;
+  }
+
+  function fit(el) {
+    el.querySelectorAll(".ga-map-crop iframe").forEach(function (f) {
+      var s = f.parentElement.clientWidth / Number(f.dataset.w);
+      f.style.transform = "scale(" + s + ") translate(" + -f.dataset.x + "px, " + -f.dataset.y + "px)";
+    });
+  }
+
+  function draw(el) {
+    var mode = el.clientWidth < NARROW ? "narrow" : "wide";
+    if (el.dataset.mode !== mode) {
+      el.dataset.mode = mode;
+      el.textContent = "";
+      if (mode === "wide") {
+        var f = frame(el, el.dataset.title);
+        f.className = "ga-map-full";
+        el.appendChild(f);
+      } else {
+        PARTS.forEach(function (p) {
+          var box = document.createElement("div");
+          box.className = "ga-map-crop";
+          box.style.aspectRatio = p.w + " / " + p.h;
+          var f = frame(el, el.dataset.title + " (" + p.name + ")");
+          f.style.width = CANVAS.w + "px";
+          f.style.height = CANVAS.h + "px";
+          f.dataset.x = p.x;
+          f.dataset.y = p.y;
+          f.dataset.w = p.w;
+          box.appendChild(f);
+          el.appendChild(box);
+        });
+      }
+    }
+    if (mode === "narrow") fit(el);
+  }
+
+  document.querySelectorAll(".ga-map[data-src]").forEach(function (el) {
+    draw(el);
+    if (window.ResizeObserver) new ResizeObserver(function () { draw(el); }).observe(el);
+  });
+})();
+</script>
+
+
+        
+      
+    
   
 
 
